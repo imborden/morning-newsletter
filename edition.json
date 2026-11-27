@@ -1,80 +1,80 @@
 {
  "date": "2026-11-26",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:07 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:16 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+     "title": "FCC approves SpaceX plan to put AI data centers in space",
+     "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
      "source": "TechCrunch",
-     "take": "Nvidia told partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as Washington tightens its push to keep AI chips out of China."
+     "take": "The FCC cleared SpaceX to put AI data centers in space, dismissing opponents' research concerns as outside its authority \u2014 orbital compute just got a green light."
     },
     {
-     "title": "Is Alice Huang a spy or not?",
-     "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+     "title": "S&P considers Nvidia credit downgrade over governance and \u2018key man\u2019 risks",
+     "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
      "source": "TechCrunch",
-     "take": "The spy claim at the center of the Nvidia scandal \u2014 against former Megaspeed exec Alice Huang \u2014 is still unproven, and TechCrunch walks through what is actually known."
+     "take": "S&P is weighing a Nvidia downgrade to AA- over governance and 'key man' risk around Jensen Huang \u2014 the AI boom's central figure is now a credit question."
     },
     {
-     "title": "X finally gets parental controls after 20 years",
-     "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+     "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+     "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
      "source": "TechCrunch",
-     "take": "Two decades in, X adds parental controls for teens, giving guardians a way to manage what kids see on the platform."
+     "take": "OpenAI will put ChatGPT on a single usage meter as it merges Chat and Work \u2014 heavy users may hit limits sooner."
     },
     {
-     "title": "A month with the iPhone Duo has changed how I use my phone",
-     "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+     "title": "Anthropic\u2019s Dario Amodei calls accusations of surrendering human control to AI \u2018absurd\u2019",
+     "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
      "source": "TechCrunch",
-     "take": "A month with Apple's foldable: more books read, less mindless scrolling \u2014 the Duo changed daily routines in ways the reviewer did not expect."
+     "take": "Anthropic CEO Dario Amodei calls claims he wants to surrender human control to AI 'absurd,' pushing back on rivals as labs automate more of their own research."
     },
     {
-     "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-     "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-     "source": "Wired",
-     "take": "The UK financial watchdog says Meta would not share its Muse ad/product system for testing \u2014 a fresh fight over regulator access to AI systems."
+     "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
+     "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
+     "source": "Ars Technica",
+     "take": "A jury convicted Huawei of stealing T-Mobile and Cisco trade secrets and evading Iran sanctions \u2014 steep penalties now loom, and prosecutors say the theft was barely hidden."
     },
     {
-     "title": "AI is straining America\u2019s open records systems",
-     "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-     "source": "MIT Tech Review",
-     "take": "AI-generated records requests are swamping public-records offices, slowing answers for everyone else."
+     "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
+     "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
+     "source": "TechCrunch",
+     "take": "Hackers broke into 1Password's internal systems via an employee account and took some customer information \u2014 the company says customer passwords are safe."
     }
    ]
   },
   {
-   "name": "Marketing",
+   "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "Dick\u2019s Sporting Goods is turning youth sports into a premium ad business",
-     "url": "https://digiday.com/marketing/dicks-sporting-goods-is-turning-youth-sports-into-a-premium-ad-business/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "title": "Brands race to systematize how to know what makes creator content worth paying for",
+     "url": "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Dick's is packaging youth sports as premium ad inventory \u2014 reach parents where they already spend weekends."
+     "take": "Brands like General Mills are scoring creator posts for shareability to decide what is worth paying for \u2014 the race is to systematize creator value before trends move on."
     },
     {
-     "title": "In Graphic Detail: The GTA 6 creator industrial complex",
-     "url": "https://digiday.com/media/in-graphic-detail-the-gta-6-creator-industrial-complex/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "GTA 6 has spawned a full creator economy before launch; Digiday charts the money and the channels."
-    },
-    {
-     "title": "Brands turn to handmade craft, handfuls of creators for holiday season",
-     "url": "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
-     "source": "Marketing Dive",
-     "take": "Holiday playbook this year: handmade craft and a small, trusted set of creators over mass AI polish."
-    },
-    {
-     "title": "How Hershey strategized its brand film to be more than a 90-minute ad",
-     "url": "https://www.marketingdive.com/news/how-hershey-strategized-its-brand-film-to-be-more-than-a-90-minute-ad/875365/",
-     "source": "Marketing Dive",
-     "take": "Hershey built its brand film to earn attention as entertainment first \u2014 the ad has to survive as a movie."
-    },
-    {
-     "title": "The Aflac Duck Finally Meets Its Match in Ben Affleck",
-     "url": "https://www.adweek.com/creativity/the-aflac-duck-finally-meets-its-match-in-ben-affleck/",
+     "title": "Want to Sell an Agency? Launch a Creator Marketing Firm",
+     "url": "https://www.adweek.com/agencies/creator-influencer-agency-mergers-acquisitions-2026/",
      "source": "Adweek",
-     "take": "Ben Affleck vs. the Aflac Duck: a celebrity-mascot face-off built for shareability."
+     "take": "Creator marketing firms are the hot M&A target: new buyers and a fragmented market made 2026 the busiest year on record for creator agency deals."
+    },
+    {
+     "title": "Marvel\u2019s Avengers: Doomsday poster gets roasted by graphic designers",
+     "url": "https://www.creativebloq.com/news/marvels-avengers-doomsday-poster-gets-roasted-by-graphic-designers",
+     "source": "Creative Bloq",
+     "take": "Graphic designers are roasting Marvel's Avengers: Doomsday poster \u2014 one quipped about running a design degree through the shredder."
+    },
+    {
+     "title": "After the NYT Photoshop ban, there's an obvious way for Adobe to recover trust",
+     "url": "https://www.creativebloq.com/news/after-the-nyt-photoshop-ban-theres-an-obvious-way-for-adobe-to-recover-trust",
+     "source": "Creative Bloq",
+     "take": "After the NYT's Photoshop ban, Creative Bloq argues Adobe has an obvious trust fix \u2014 if it will give users the switch."
+    },
+    {
+     "title": "Wait, the Grand Theft Auto logo is based on a free font inspired by a game show?",
+     "url": "https://www.creativebloq.com/news/yes-the-gta-logo-is-based-on-a-free-font-inspired-by-a-game-show-heres-where-to-get-it",
+     "source": "Creative Bloq",
+     "take": "Yes, the GTA logo traces to a free font inspired by a game show \u2014 a small design-history gem hiding in plain sight for decades."
     }
    ]
   },
@@ -82,34 +82,34 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "NBA Power Rankings: One player, coach or exec for whom each team is most thankful",
-     "url": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
+     "title": "LeBron dusts 'off the cape' to save 76ers with triple-double",
+     "url": "https://www.espn.com/nba/story/_/id/50601303/lebron-dusts-cape-save-76ers-triple-double",
      "source": "ESPN NBA",
-     "take": "Thanksgiving edition of the rankings: the one person each team should be most thankful for right now."
+     "take": "LeBron, soon 42, put the 76ers on his back with a 25-point triple-double in Wednesday's NBA Cup win over Miami."
     },
     {
-     "title": "Updated NBA championship, MVP odds: Spurs remain favorites; Wemby odds-on MVP fave",
-     "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds",
+     "title": "Reaves rejoins Lakers for full practice, status for Spurs matchup TBD",
+     "url": "https://www.espn.com/nba/story/_/id/50597465/austin-reaves-rejoins-lakers-full-practice-tbd-face-spurs",
      "source": "ESPN NBA",
-     "take": "Spurs stay the title favorites and Wembanyama is the odds-on MVP pick in the latest odds update."
+     "take": "Austin Reaves returned to full practice after a left heel bruise, but his status for Friday against the Spurs is still TBD \u2014 a key Lakers question for the weekend."
     },
     {
-     "title": "Grading every NBA lottery pick from 2026 Draft: Yaxel Lendeborg gets an A+, plus which rookies need more time",
-     "url": "https://www.cbssports.com/nba/news/2026-nba-draft-lottery-pick-grades-yaxel-lendeborg-caleb-wilson-aj-dybantsa-cam-boozer/",
+     "title": "Timberwolves' Ball limps off in win after hurting left ankle",
+     "url": "https://www.espn.com/nba/story/_/id/50601570/timberwolves-lamelo-ball-limps-hurting-left-ankle",
+     "source": "ESPN NBA",
+     "take": "LaMelo Ball limped off late in Minnesota's win over Oklahoma City with a left ankle injury, and the Timberwolves had no update after the game."
+    },
+    {
+     "title": "NBA, amid push for Europe league, launches $11B arena initiative",
+     "url": "https://www.espn.com/nba/story/_/id/50592672/nba-reveals-11b-initiative-arena-development-europe",
+     "source": "ESPN NBA",
+     "take": "The NBA unveiled a plan targeting nearly $11 billion for arena development and renovation across Europe \u2014 its backed European league moved a big step closer."
+    },
+    {
+     "title": "NBA Power Rankings: Knicks making their move as Karl-Anthony Towns has taken center stage",
+     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-knicks-karl-anthony-towns/",
      "source": "CBS Sports NBA",
-     "take": "Early lottery grades are in: Yaxel Lendeborg earns an A+, while a few fellow rookies clearly need more time."
-    },
-    {
-     "title": "NBA rumors: Latest on Knicks and Karl-Anthony Towns, plus Wizards' Anthony Davis plan, a Nets trade candidate",
-     "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-karl-anthony-towns-wizards-anthony-davis-nets-michael-porter-jr/",
-     "source": "CBS Sports NBA",
-     "take": "Rumor roundup: the Knicks and Towns, Washington's plan for Anthony Davis, and a Nets name to watch on the trade market."
-    },
-    {
-     "title": "Winning time: Tracy Morgan bought Knicks Rolexes after Finals victory",
-     "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
-     "source": "ESPN NBA",
-     "take": "Tracy Morgan celebrated the Knicks' Finals win by buying the team Rolexes \u2014 peak superfan spending."
+     "take": "CBS's rankings: the Knicks are making their move behind Karl-Anthony Towns, the Spurs reclaim the top spot, and Boston plummets."
     }
    ]
   },
@@ -117,122 +117,116 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
-     "url": "https://www.espn.com/mlb/story/_/id/50575214/free-agent-class-superlatives",
+     "title": "Mets brass 'thrilled' to have Skubal in rotation for 'years to come'",
+     "url": "https://www.espn.com/mlb/story/_/id/50599216/mets-owners-steve-alex-cohen-thrilled-impressive-skubal-rotation",
      "source": "ESPN MLB",
-     "take": "Handing out superlatives for this free-agent class, from Brandon Lowe to the newly signed Kevin Gausman."
+     "take": "Tarik Skubal finalized a record $450 million, nine-year deal with the Mets, and ownership says it expects him atop the rotation for years to come."
     },
     {
-     "title": "MLB execs predict the offseason: With Skubal off the board, where will other top free agents land?",
-     "url": "https://www.espn.com/mlb/story/_/id/50552449/offseason-survey-free-agents-trades",
+     "title": "Sources: Tigers stay busy, reach 1-year, $25M deal with RHP Gausman",
+     "url": "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
      "source": "ESPN MLB",
-     "take": "With Skubal a Met, executives predict where the rest of the top free agents land this winter."
+     "take": "Detroit stayed busy, landing Kevin Gausman on a one-year, $25 million deal pending a physical."
     },
     {
-     "title": "Sources: Twins, reliever Ginkel agree to 2-year, $18 million deal",
-     "url": "https://www.espn.com/mlb/story/_/id/50602024/twins-kevin-ginkel-agree-2-year-18-million-deal",
+     "title": "Reports: Guardians bring back Griffin on $48 million, 3-year deal",
+     "url": "https://www.espn.com/mlb/story/_/id/50600391/foster-griffin-agrees-3-year-48-million-deal-stay-guardians",
      "source": "ESPN MLB",
-     "take": "Minnesota adds bullpen help: Kevin Ginkel agrees to two years and $18 million with the Twins."
+     "take": "Foster Griffin returns to Cleveland on a three-year, $48 million deal, per multiple reports."
     },
     {
-     "title": "Sources: Orioles to bring OF Robert back on 1-year deal",
-     "url": "https://www.espn.com/mlb/story/_/id/50599469/sources-orioles-luis-robert-jr-agree-1-year-12m-deal",
-     "source": "ESPN MLB",
-     "take": "Luis Robert Jr. returns to Baltimore on a one-year deal reported at $12 million."
+     "title": "MLB CBA negotiations timeline: League, MLBPA trade new proposals over revenue sharing as Dec. 1 deadline nears",
+     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+     "source": "CBS Sports MLB",
+     "take": "League and players traded new revenue-sharing proposals as the Dec. 1 CBA deadline nears \u2014 a work stoppage still looms over the hot stove."
     },
     {
-     "title": "Free agent Bohm reaches 2-year deal with Royals, reports say",
-     "url": "https://www.espn.com/mlb/story/_/id/50594322/reports-free-agent-alec-bohm-reaches-2-year-royals",
-     "source": "ESPN MLB",
-     "take": "Alec Bohm lands in Kansas City on a two-year deal as the pre-Thanksgiving frenzy keeps rolling."
+     "title": "2026-27 MLB free agent tracker: Pre-Thanksgiving frenzy finds new homes for Skubal, Rogers, Peralta, more",
+     "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
+     "source": "CBS Sports MLB",
+     "take": "The pre-Thanksgiving frenzy found new homes for Skubal, Rogers, Peralta and more \u2014 CBS's tracker has every move in one place."
     }
    ]
   },
   {
-   "name": "National",
+   "name": "National news",
    "stories": [
     {
-     "title": "Trump alleges \u2018fake\u2019 economic figures released before US midterms but doesn\u2019t provide evidence",
-     "url": "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
-     "source": "Guardian US",
-     "take": "In a Thanksgiving post, Trump again alleges \u2014 without evidence \u2014 that pre-midterm economic figures were fake and demands an investigation; the Q3 GDP revision to 4.3% was larger than usual but not unprecedented."
+     "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed",
+     "url": "https://www.npr.org/2026/11/26/nx-s1-6054079/storms-expected-on-both-coasts-as-millions-travel-for-thanksgiving",
+     "source": "NPR News",
+     "take": "Storms on both coasts disrupted Thanksgiving travel for an estimated 81.5 million people, with strong winds, high tides, heavy rain and flooding \u2014 and Macy's parade postponed."
+    },
+    {
+     "title": "Trump calls GDP figures 'fake' and demands an investigation of Commerce Department",
+     "url": "https://www.pbs.org/newshour/politics/trump-calls-gdp-figures-fake-and-demands-an-investigation-of-commerce-department",
+     "source": "PBS NewsHour",
+     "take": "Trump accused his own Commerce Department of issuing 'fake' GDP figures before the midterms and demanded an investigation \u2014 without providing evidence."
+    },
+    {
+     "title": "Judge blocks FCC from early license review for ABC, which network says has had a chilling effect",
+     "url": "https://www.pbs.org/newshour/nation/judge-blocks-fcc-from-early-license-review-for-abc-which-network-says-has-had-a-chilling-effect",
+     "source": "PBS NewsHour",
+     "take": "A federal judge blocked the FCC's early review of ABC's licenses, agreeing the move chilled the network's free-speech rights; a related ruling said the FCC violated ABC's speech rights."
+    },
+    {
+     "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
+     "url": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture",
+     "source": "PBS NewsHour",
+     "take": "Kim Jong Un toured nuclear-material facilities and vowed to build more nuclear weapons, days after ignoring Trump's offer to meet during his Asia trip."
+    },
+    {
+     "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
+     "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
+     "source": "NPR News",
+     "take": "Congo's Ebola outbreak hit 12,000 cases as fighting between rebels and the army disrupted containment and some responders evacuated."
     },
     {
      "title": "US Senate \u2018permitting bill\u2019 threatens clean water protections to speed up energy projects",
      "url": "https://www.theguardian.com/us-news/2026/nov/26/senate-permitting-bill-clean-water",
      "source": "Guardian US",
-     "take": "The Senate-passed permitting bill now in the House would gut key clean-water protections to speed energy projects, critics say."
-    },
-    {
-     "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
-     "url": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
-     "source": "Guardian US",
-     "take": "Gaza's ministry says Israeli strikes have killed at least 16 schoolchildren in November, including two sisters, 15 and 13, in Gaza City."
-    },
-    {
-     "title": "Zelenskyy warns of imminent major Russian attack on Ukraine's power grid",
-     "url": "https://www.pbs.org/newshour/world/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid",
-     "source": "PBS NewsHour",
-     "take": "Zelenskyy warns a major Russian strike on Ukraine's power grid is imminent as winter sets in."
-    },
-    {
-     "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories",
-     "url": "https://www.pbs.org/newshour/politics/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories",
-     "source": "PBS NewsHour",
-     "take": "Trump's Arizona trip next week centers on a high-stakes expansion of TSMC's chip factories."
-    },
-    {
-     "title": "US army calls detonation of bomb chemicals in Iowa a success after fears of toxic plume",
-     "url": "https://www.theguardian.com/us-news/2026/nov/26/iowa-chemical-lead-bomb-detonation-toxic-dust-fears",
-     "source": "Guardian US",
-     "take": "The Army says blowing up the nation's entire lead azide stockpile in Iowa succeeded, after fears of a toxic plume."
-    },
-    {
-     "title": "Water levels fell sharply in world\u2019s rivers and lakes in two hottest years on record, study finds",
-     "url": "https://www.theguardian.com/environment/2026/nov/26/water-levels-fall-rivers-lakes-reservoirs-global-study",
-     "source": "Guardian US",
-     "take": "Extreme heat drove an unprecedented drop in river, lake and reservoir levels worldwide, worst in South America."
+     "take": "A Senate-passed, industry-backed permitting bill now in the House would gut key clean-water protections while doing little to speed energy projects, critics say."
     }
    ]
   },
   {
-   "name": "California",
+   "name": "California news",
    "stories": [
+    {
+     "title": "Pier collapses, seawalls breached, homes flooded as big waves, historic high tides hit California",
+     "url": "https://www.latimes.com/california/story/2026-11-25/historic-king-tides-come-to-california-coast",
+     "source": "LA Times California",
+     "take": "Historic king tides hammered the coast: in Pacifica, waves streamed down city blocks and collapsed part of the historic pier, with seawalls breached and homes flooded statewide."
+    },
+    {
+     "title": "One flood threat eases as another looms: Heavy rain takes aim at Southern California",
+     "url": "https://www.latimes.com/california/story/2026-11-26/coastal-flood-warnings-extended-in-california-amid-high-tides",
+     "source": "LA Times California",
+     "take": "The worst king tides are over, but coastal warnings run through at least Saturday and forecasters warn a potentially massive storm takes aim at Southern California next week."
+    },
     {
      "title": "Appeals court temporarily pauses order disqualifying L.A.'s top federal prosecutor",
      "url": "https://www.latimes.com/california/story/2026-11-26/appeals-court-temporarily-pauses-order-disqualifying-l-a-s-top-federal-prosecutor",
      "source": "LA Times California",
-     "take": "An appeals court pauses the order disqualifying Bill Essayli, whom a judge ruled is unlawfully serving as L.A.'s top federal prosecutor."
+     "take": "An appeals court paused the order disqualifying Bill Essayli as L.A.'s top federal prosecutor \u2014 a judge had ruled he is serving unlawfully, but that ruling has not taken effect."
     },
     {
-     "title": "Ex-Marine admits to stealing millions of rounds of ammunition from Camp Pendleton",
-     "url": "https://www.latimes.com/california/story/2026-11-26/ex-marine-admits-to-stealing-millions-of-rounds-of-ammunition-from-camp-pendleton",
-     "source": "LA Times California",
-     "take": "An ex-Marine admits stealing 1\u20132 million rounds from Camp Pendleton \u2014 plus rocket launchers and several Javelin missile systems."
+     "title": "California presenta demanda para bloquear la norma de Trump que niega la ayuda a familias con estatus migratorio mixto",
+     "url": "https://calmatters.org/calmatters-en-espanol/2026/11/california-presenta-demanda-estatus-migratorio-mixto/?utm_medium=rss&utm_campaign=feed",
+     "source": "CalMatters",
+     "take": "California sued to block a Trump HUD rule denying housing aid to mixed-status families \u2014 about 7,000 California families could lose subsidized housing."
     },
     {
-     "title": "The truth behind Thanksgiving 405 Freeway gridlock",
-     "url": "https://www.latimes.com/california/story/2026-11-26/truth-behind-thanksgiving-405-freeway-gridlock",
+     "title": "Walmart delivery drones are set to touch down in Los Angeles",
+     "url": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
      "source": "LA Times California",
-     "take": "A Times analysis: Tuesday of Thanksgiving week is actually the worst 405 traffic day, then Monday and Wednesday, easing by the weekend."
+     "take": "Wing, Alphabet's drone company, brings Walmart delivery drones to Los Angeles next year \u2014 about three pounds per load at up to 60 mph."
     },
     {
      "title": "After vandalism at UCLA, USC band won't perform at pregame and halftime",
      "url": "https://www.latimes.com/california/story/2026-11-26/after-alleged-vandalism-at-ucla-usc-band-wont-perform-at-pregame-halftime",
      "source": "LA Times California",
-     "take": "After alleged vandalism at UCLA, USC's band will skip pregame and halftime performances at the rivalry game."
-    },
-    {
-     "title": "More California seniors are working \u2014 only some of them want to",
-     "url": "https://calmatters.org/newsletter/more-seniors-working/?utm_medium=rss&utm_campaign=feed",
-     "source": "CalMatters",
-     "take": "More California seniors stay on the job \u2014 some by choice, many because they cannot afford to stop."
-    },
-    {
-     "title": "The research center that stands to gain $4 billion from a ballot initiative doesn\u2019t have a CEO",
-     "url": "https://calmatters.org/health/2026/11/prop-38-california-2/?utm_medium=rss&utm_campaign=feed",
-     "source": "CalMatters",
-     "take": "A research center in line for $4 billion from a ballot initiative currently has no CEO \u2014 CalMatters digs into the gap."
+     "take": "After alleged vandalism at UCLA, USC's band will not perform at pregame or halftime of the rivalry game; USC says any student found responsible faces discipline."
     }
    ]
   },
@@ -240,23 +234,23 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "How Democrats could shift AI policy | Machine Gods",
-     "url": "https://podcasts.apple.com/us/podcast/how-democrats-could-shift-ai-policy-machine-gods/id1057255460?i=1000803821496&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "Answer first: an AI safety bill could move by next November, but 2027 compute is already built \u2014 the real crunch is 2028 \u2022 Texas flipped on data centers: Hinojosa beat Abbott on a moratorium, Talarico beat Paxton, and Ohio passed at least 14 local bans or restrictions \u2022 Guest Rob Flaherty: voters link data centers to affordability and corruption \u2014 AI-training data centers poll at -23 \u2014 and more projects will win approval only after a public process with real community benefits"
+     "title": "King tides hit SoCal, Metrolink riders weigh in on recent cuts, LAUSD falls short on reporting kids' dental health \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/king-tides-hit-socal-metrolink-riders-weigh-in-on-recent/id1508035189?i=1000804294209&uo=4",
+     "source": "The LA Report",
+     "take": "King tides flooded PCH in Huntington Beach and ran a foot above forecast after a record Port of LA tide; Orange County coastal flood warning runs through Friday \u2022 E-bike batteries submerged in salt water can ignite \u2014 move bikes out of flood-prone garages \u2022 Metrolink riders face higher prices and fewer trains; a $20M state bailout averted deeper cuts \u2022 State auditor: LAUSD's dental-screening data errors skewed statewide analysis; district promises staff training"
     },
     {
-     "title": "A 2027 oil glut? It's maybe possible",
-     "url": "https://podcasts.apple.com/us/podcast/a-2027-oil-glut-its-maybe-possible/id201853034?i=1000804261384&uo=4",
-     "source": "Marketplace",
-     "take": "Answer first: yes, possibly in 2027 \u2014 IEA shows supply already ahead of demand, U.S. output at a record, weak demand growth; prices hold only on reserve refills and a ~$10 geopolitical premium \u2022 Gas averaged $3.55 on Thanksgiving, down from $4.29 a month ago \u2022 Toy sales jumped 20% Jan\u2013Sep, with 55% of first-half sales to adult-only 'kidult' households \u2022 Alabama data-center runoff threatens the newly identified Birmingham darter fish"
+     "title": "USC v. UCLA football, LA Zoo turns 60, The Hunger Games: Sunrise on the Reaping brings in millions at the box office\u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/usc-v-ucla-football-la-zoo-turns-60-the-hunger-games/id1508035189?i=1000804264562&uo=4",
+     "source": "The LA Report",
+     "take": "Saturday at the Rose Bowl: 10-1 UCLA vs. 8-3 USC (USC favored); a UCLA win means its first College Football Playoff berth, 75,000+ tickets sold, 12:30 p.m. on CBS \u2022 LA Zoo turns 60 with $19.66 tickets Fri\u2013Sun, a nod to 1966 \u2022 Hunger Games prequel Sunrise on the Reaping opened to $119M in the U.S. and Canada, centered on young Haymitch Abernathy"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-11-26T13:09:05.746745-08:00",
+  "fetched_at": "2026-11-26T20:16:48.471654-08:00",
   "dates": [
    "2025-11-26",
    "2025-11-28",

@@ -1,45 +1,39 @@
 {
  "date": "2026-11-29",
- "updated_label": "MORNING EDITION \u00b7 9:04 AM PT",
+ "updated_label": "AFTERNOON UPDATE \u00b7 1:04 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+     "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
      "source": "TechCrunch",
-     "take": "Anthropic pushes back on claims its model is built to undermine users \u2014 a trust fight every AI lab now has to win in public."
+     "take": "SpaceX says reports that Iran's military used Starlink against the US are wrong \u2014 and Musk, per TechCrunch, was not happy when he heard them."
     },
     {
-     "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-     "source": "TechCrunch",
-     "take": "The OpenAI-Apple fight escalates into court, with vendors caught in the middle of the platform war."
-    },
-    {
-     "title": "College Board says hackers likely used AI to access student accounts",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-     "source": "NPR News",
-     "take": "AI-assisted account break-ins hit student data \u2014 a concrete, unglamorous security risk schools now have to plan for."
-    },
-    {
-     "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-     "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-     "source": "Wired",
-     "take": "Governments worldwide are tightening rules on camera glasses; privacy law is catching up to wearable AI."
-    },
-    {
-     "title": "Who will reap the riches of the AI Gilded Age?",
-     "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+     "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
      "source": "Guardian US",
-     "take": "The Anthropic IPO question underneath: AI productivity gains are real, but who captures the money is still wide open."
+     "take": "House intelligence committee Democrats want Nvidia's CEO to explain what he told Alice Huang, amid fears China got access to America's best chips."
     },
     {
-     "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+     "title": "TechCrunch Mobility: Uber and Nuro enter Waymo\u2019s turf",
+     "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
      "source": "TechCrunch",
-     "take": "Another vibe-coding rival folds \u2014 the AI app-builder market is consolidating fast around a few winners."
+     "take": "Uber and Nuro are pushing into robotaxi territory Waymo has owned \u2014 the autonomous race is now a turf war, not a tech demo."
+    },
+    {
+     "title": "Trump-backed crypto token takes another dive",
+     "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+     "source": "TechCrunch",
+     "take": "The Trump-backed WLFI token has now fallen more than 90% from its all-time high \u2014 the political premium keeps evaporating."
+    },
+    {
+     "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+     "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+     "source": "Guardian US",
+     "take": "AI is cracking problems mathematicians spent careers on, and the field is split between grief and defiance about what their work means now."
     }
    ]
   },
@@ -47,34 +41,34 @@
    "name": "Marketing",
    "stories": [
     {
-     "title": "For Macy\u2019s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons",
-     "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
-     "source": "Adweek",
-     "take": "Macy's 100th parade is a brand-equity play as much as a broadcast \u2014 heritage as marketing, after a historic postponement."
+     "title": "Is the newsletter business slowing down?",
+     "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+     "source": "TechCrunch",
+     "take": "Substack, Beehiiv and everyone else are fighting over crowded inboxes as the newsletter boom matures and AI floods the channel."
     },
     {
-     "title": "Visa\u2019s unpretentious brand refresh nails simple design",
-     "url": "https://www.creativebloq.com/news/visas-unpretentious-brand-refresh-nails-simple-design",
-     "source": "Creative Bloq",
-     "take": "Visa's quiet refresh is the design story of the day: restraint, clarity, and no theatrics."
+     "title": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
+     "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
+     "source": "PBS NewsHour",
+     "take": "Black Friday sales rose 5.8% year over year excluding autos and gas, per Mastercard SpendingPulse \u2014 shoppers showed up, but hunted deals hard."
     },
     {
-     "title": "From drab to dazzling: How Spotify's ads department found its sense of fun",
-     "url": "https://www.creativebloq.com/news/from-drab-to-dazzling-how-spotifys-ads-department-found-its-sense-of-fun",
-     "source": "Creative Bloq",
-     "take": "Spotify's ad team loosened up its creative \u2014 a useful case study in B2B marketing that stopped being boring."
+     "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+     "source": "NPR News",
+     "take": "High prices are pushing holiday shoppers into thrift stores \u2014 'Thriftmas' is becoming a real retail channel, not just a budget workaround."
     },
     {
-     "title": "\"A universe in which AI replaces folks? I don't see it\": how Adobe is protecting its creatives",
-     "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
+     "title": "New Shrek 5 character designs look like \"bootleg game animation,\" fans complain",
+     "url": "https://www.creativebloq.com/news/new-shrek-5-character-designs-look-like-bootleg-mobile-game-animation-fans-complain",
      "source": "Creative Bloq",
-     "take": "Adobe positions itself as the protector of creatives while selling AI tools \u2014 the tension at the heart of its brand."
+     "take": "Fans are calling the Shrek 5 redesigns unrecognisable \u2014 the Three Little Pigs especially \u2014 a rough start for a nostalgia-driven sequel."
     },
     {
-     "title": "Everyone's saying the same thing about the Tesla logo \u2013 again",
-     "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-the-tesla-logo-again",
+     "title": "Looks like Tesla's flying car just got some competition",
+     "url": "https://www.creativebloq.com/news/looks-like-teslas-flying-car-just-got-some-surprising-competition",
      "source": "Creative Bloq",
-     "take": "The Tesla logo discourse is back; brand marks this famous become Rorschach tests whether the company wants it or not."
+     "take": "Tesla's long-promised flying car has a rival that, as Creative Bloq puts it, actually flies."
     }
    ]
   },
@@ -82,40 +76,22 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Wizards fire head coach Keefe after latest blowout loss",
-     "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
-     "source": "ESPN NBA",
-     "take": "Washington fires Brian Keefe after 10 losses in 13 \u2014 a rebuild that lost patience with its coach."
-    },
-    {
-     "title": "Thunder falter vs. Bucks, continue freefall with 4th straight loss",
-     "url": "https://www.espn.com/nba/story/_/id/50629974/thunder-falter-vs-bucks-lose-fourth-straight-game",
-     "source": "ESPN NBA",
-     "take": "OKC drops its fourth straight to Milwaukee \u2014 the defending power suddenly looks mortal."
-    },
-    {
-     "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
-     "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
-     "source": "ESPN NBA",
-     "take": "San Antonio teaches the Lakers a co-star lesson: Luka alone isn't enough against Wemby's supporting cast."
-    },
-    {
-     "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
-     "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
-     "source": "ESPN NBA",
-     "take": "LeBron scores 21 as Philly cruises into the NBA Cup knockouts \u2014 the 76ers are quietly rolling."
-    },
-    {
-     "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
-     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
+     "title": "Wizards coaching candidates: Where Washington could turn next after firing Brian Keefe",
+     "url": "https://www.cbssports.com/nba/news/wizards-coaching-candidates-brian-keefe-fired/",
      "source": "CBS Sports NBA",
-     "take": "Curry is close to returning, and Golden State badly needs him \u2014 the Warriors have been treading water without their star."
+     "take": "Adam Caporn steps in as interim after Keefe's firing, but Washington \u2014 losers of 10 of 13 \u2014 is already weighing permanent options."
     },
     {
-     "title": "NBA Cup bracket, group stage winners and losers: West filled with surprises; Knicks, Lakers flame out",
-     "url": "https://www.cbssports.com/nba/news/2026-nba-cup-bracket-schedule-group-stage-winners-and-losers/",
-     "source": "CBS Sports NBA",
-     "take": "NBA Cup group stage ends with surprises out West, and both the Knicks and Lakers flame out."
+     "title": "Luka shoved by fan after tossing wristband into stands following Lakers' loss",
+     "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
+     "source": "ESPN NBA",
+     "take": "Doncic was shoved by a fan after tossing his wristband into the stands following the Spurs loss; he chalked it up to a postgame ritual gone awry."
+    },
+    {
+     "title": "NBA Cup: Quarterfinal preview, updates and more",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "source": "ESPN NBA",
+     "take": "The Cup group stage is done \u2014 ESPN previews the quarterfinals of the fourth annual in-season tournament and who's actually built for it."
     }
    ]
   },
@@ -123,34 +99,28 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "Sources: Left-hander Imanaga, Rangers agree to 3-year contract",
-     "url": "https://www.espn.com/mlb/story/_/id/50632981/imanaga-join-rangers-pitching-staff-3-year-deal-sources-say",
-     "source": "ESPN MLB",
-     "take": "Shota Imanaga lands in Texas on a three-year, $51M deal \u2014 the AL West finally joins the free-agency board."
-    },
-    {
-     "title": "Sources: Reliever Morejon, Blue Jays reach 5-year, $115M contract",
-     "url": "https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract",
-     "source": "ESPN MLB",
-     "take": "Toronto pays reliever Adrian Morejon $115M over five years \u2014 a huge bet on a bullpen arm."
-    },
-    {
-     "title": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
-     "url": "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/",
+     "title": "Rangers signing LHP Shota Imanaga on three-year, $51M deal as AL West finally gets on the free agency board",
+     "url": "https://www.cbssports.com/mlb/news/rangers-shota-imanaga-free-agency-contract-al-west/",
      "source": "CBS Sports MLB",
-     "take": "The Mets lock up Carson Benge for eight years and $130M, extending another young core piece early."
+     "take": "Imanaga lands in Texas on 3 years, $51M after three seasons with the Cubs \u2014 and the pitcher-friendly park should suit him."
     },
     {
-     "title": "The ripple effects of Tarik Skubal's signing on the Mets, Dodgers and more",
-     "url": "https://www.espn.com/mlb/story/_/id/50575245/ripple-effects-skubal-signing-dodgers-padres-blue-jays",
+     "title": "Sources: RHP Martinez turns first All-Star nod into $44M White Sox deal",
+     "url": "https://www.espn.com/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal",
      "source": "ESPN MLB",
-     "take": "Skubal's signing resets the pitching market \u2014 here's how it ripples to the Mets, Dodgers and everyone else."
+     "take": "A first All-Star nod converts into $44M from the White Sox \u2014 the mid-tier pitching market is moving fast."
     },
     {
-     "title": "Busy Cubs, in need of rotation help, agree to terms with Japanese RHP Itoh",
-     "url": "https://www.espn.com/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh",
+     "title": "Sources: Twins agree to 2-year deal with versatile veteran Sosa",
+     "url": "https://www.espn.com/mlb/story/_/id/50634680/twins-agree-2-year-175m-contract-sosa-sources-say",
      "source": "ESPN MLB",
-     "take": "The busy Cubs add Japanese right-hander Hiromi Itoh, still hunting rotation help."
+     "take": "Minnesota adds the versatile Sosa on a two-year deal as the pre-Thanksgiving free-agent frenzy keeps rolling."
+    },
+    {
+     "title": "2026-27 MLB free agent tracker: Pre-Thanksgiving frenzy finds new homes for Skubal, Rogers, Peralta, more",
+     "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
+     "source": "CBS Sports MLB",
+     "take": "One tracker for the whole frenzy: Skubal, Rogers, Peralta and more have new homes in an unusually fast offseason."
     }
    ]
   },
@@ -158,46 +128,34 @@
    "name": "National",
    "stories": [
     {
-     "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+     "title": "Chris Van Hollen says he has \u2018north of 15\u2019 votes days before Senate leader election",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
      "source": "Guardian US",
-     "take": "Thanksgiving travel peaks today with packed airports and foul weather \u2014 expect delays on the way home."
+     "take": "Van Hollen says he has 'north of 15' votes to succeed Schumer as Senate majority leader \u2014 real momentum, but still short of the 28 he needs by Tuesday."
     },
     {
-     "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-     "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
-     "source": "PBS NewsHour",
-     "take": "The Supreme Court takes up assault-weapons bans \u2014 a Second Amendment ruling with nationwide reach is coming."
-    },
-    {
-     "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
-     "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
-     "source": "PBS NewsHour",
-     "take": "Voters sent a rebuke, but Trump is holding his agenda \u2014 PBS reads the post-election standoff."
-    },
-    {
-     "title": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns",
-     "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+     "title": "Top Maga figures lead new rightwing group seeking recruits for \u2018cold civil war\u2019",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
      "source": "Guardian US",
-     "take": "Trump's Nvidia intervention for Jensen Huang is drawing crony-capitalism criticism that cuts across party lines."
+     "take": "A new nonprofit, American Ascent, is recruiting 'future statesmen' for what it calls a cold civil war \u2014 led by an ex-Heritage staffer and backed by a megadonor tied to 2020 election plots."
     },
     {
-     "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-     "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+     "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
      "source": "NPR News",
-     "take": "Regulators close United Fidelity, the biggest U.S. bank failure since 2024 \u2014 First Citizens steps in."
+     "take": "TSA expects to screen three million people on Sunday alone, and storms are lining up against the busiest travel day of the year."
     },
     {
-     "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-     "source": "Guardian US",
-     "take": "A magnitude 5 quake hits the LA area with 40+ aftershocks \u2014 also the lead California story today."
+     "title": "Restrictions on hemp-based THC drinks and gummies are coming. Here's what to know",
+     "url": "https://www.pbs.org/newshour/health/restrictions-on-hemp-based-thc-drinks-and-gummies-are-coming-heres-what-to-know",
+     "source": "PBS NewsHour",
+     "take": "Congress closed the hemp loophole last year \u2014 restrictions on THC drinks and gummies sold in states where marijuana is illegal take effect Dec. 11."
     },
     {
-     "title": "Beach Boys co-founder and singer Mike Love dies aged 85",
-     "url": "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85",
-     "source": "Guardian US",
-     "take": "Beach Boys co-founder Mike Love dies at 85 \u2014 the face and voice of an American pop era."
+     "title": "Polls close in Spain for an election dominated by housing issues and potential far-right gains",
+     "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+     "source": "PBS NewsHour",
+     "take": "Spain voted in an election dominated by housing costs, with the far right positioned for potential gains as polls close."
     }
    ]
   },
@@ -205,40 +163,34 @@
    "name": "California",
    "stories": [
     {
+     "title": "Rumors of foul play swirled after 30 Santa Barbara marathon runners fell ill. Officials found a culprit",
+     "url": "https://www.latimes.com/california/story/2026-11-29/report-warm-weather-not-poisoning-made-30-santa-barbara-runners-ill",
+     "source": "LA Times California",
+     "take": "Not foul play: officials say unseasonably warm weather is what sickened 30 runners at the Santa Barbara half-marathon."
+    },
+    {
+     "title": "Big storm to hit Southern California Monday night into Tuesday. What you need to know",
+     "url": "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
+     "source": "LA Times California",
+     "take": "A strong atmospheric river arrives Monday night into Wednesday \u2014 torrential rain, flash-flood risk and gusty winds across SoCal."
+    },
+    {
+     "title": "L.A. County burn scars under evacuation warning again as SoCal prepares for more rain",
+     "url": "https://www.latimes.com/california/story/2026-11-29/la-county-burn-scars-under-evacuation-warning-again-as-socal-prepares-for-more-rain",
+     "source": "LA Times California",
+     "take": "Residents in recent burn-scar areas are under evacuation warning ahead of the rain, with mudslide and debris-flow risk rising."
+    },
+    {
      "title": "Aftershocks keep rattling Los Angeles. How long will the earthquakes keep coming?",
      "url": "https://www.latimes.com/california/story/2026-11-29/la-me-aftershocks-la-quake",
      "source": "LA Times California",
-     "take": "Aftershocks keep rattling LA after Saturday's magnitude 5 \u2014 seismologists say expect more shaking for days."
+     "take": "More than 100 aftershocks have followed Saturday's 5.0 \u2014 experts say that's more active than average but well within the normal range."
     },
     {
-     "title": "Ballot measure spending tops $1 billion in California November election",
-     "url": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
-     "source": "LA Times California",
-     "take": "California ballot-measure spending topped $1 billion this November \u2014 a new scale for direct democracy."
-    },
-    {
-     "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-     "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-     "source": "NPR News",
-     "take": "Newsom made homelessness a signature fight; as he exits, NPR finds the crisis largely unmoved."
-    },
-    {
-     "title": "The magnitude 5 earthquake should be a wake-up call for Southern California",
-     "url": "https://www.latimes.com/california/story/2026-11-28/magnitude-5-earthquake-is-wake-up-call-for-southern-california",
-     "source": "LA Times California",
-     "take": "The LA Times editorial case: Saturday's quake is a wake-up call SoCal should not snooze through."
-    },
-    {
-     "title": "The picture-perfect California beach where visitors keep dying",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-     "source": "Guardian US",
-     "take": "Panther Beach looks perfect and keeps killing visitors \u2014 a warning about California's deceptive surf."
-    },
-    {
-     "title": "California elected 48 House Democrats. How the new members want to make their mark",
-     "url": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
-     "source": "LA Times California",
-     "take": "California sends 48 House Democrats to Washington; the new members outline how they want to matter."
+     "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance",
+     "url": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
+     "source": "PBS NewsHour",
+     "take": "California's incoming insurance commissioner is floating state-run wildfire insurance as private coverage keeps retreating from fire zones."
     }
    ]
   },
@@ -246,41 +198,23 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "\u2018Modern Love\u2019: Isabel Allende and Her Mother Told Each Other (Almost) Everything",
-     "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736?uo=4",
-     "source": "The Daily",
-     "take": "Allende's first novel began as a farewell letter to her dying grandfather \u2022 Daily letters with her mother for 30+ years trained her attention as a writer and became her archive \u2022 Distance, she says, made the closeness possible \u2014 no room for pettiness"
-    },
-    {
-     "title": "Teens in Spain are backing the far right. Machismo is fueling the fire",
-     "url": "https://podcasts.apple.com/us/podcast/teens-in-spain-are-backing-the-far-right-machismo-is/id1222114325?i=1000804072433&uo=4",
-     "source": "Up First",
-     "take": "Spain votes today after 8 years of Sanchez's liberal coalition, with Vox positioned for gains \u2022 Young men under 24 are shifting hard to Vox, driven by housing costs, anti-establishment anger, and backlash to feminism \u2022 Teachers in Seville describe normalized sexist abuse in student WhatsApp groups as an early warning"
-    },
-    {
-     "title": "The economics of podcasting and NPR+",
-     "url": "https://podcasts.apple.com/us/podcast/the-economics-of-podcasting-and-npr/id1057255460?i=1000804585582&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "NPR is folding single-show subscriptions into NPR+ \u2014 existing subscribers pay the same and get the bundle \u2022 Fewer than 2% of podcast listeners pay, vs under 10% on radio, yet subscriptions have returned about $17M to public radio \u2022 Enroll direct at plus.npr.org: Apple takes a cut and NPR never learns who you are"
-    },
-    {
-     "title": "The Personal Software People Are Actually Building With AI",
-     "url": "https://podcasts.apple.com/us/podcast/the-personal-software-people-are-actually-building-with-ai/id1680633614?i=1000804672128&uo=4",
-     "source": "The AI Daily Brief",
-     "take": "Personal CRMs lead the list \u2014 6 of 14 cases, incl. one wired to Gmail, calendar and Stripe \u2022 Small tools win too: a YouTube-research Chrome extension built in ~5 minutes replaced a $200/yr subscription \u2022 Failure mode is latency and the Butler-to-Gardener jump: one firm's Anthropic bill rose ~600% after cancelling a ~$600K Salesforce contract"
-    },
-    {
-     "title": "Dozens killed in government airstrikes in Myanmar",
-     "url": "https://podcasts.apple.com/us/podcast/dozens-killed-in-government-airstrikes-in-myanmar/id135067274?i=1000804630577&uo=4",
+     "title": "The Global Story: How to prove a genocide",
+     "url": "https://podcasts.apple.com/us/podcast/the-global-story-how-to-prove-a-genocide/id135067274?i=1000804720520&uo=4",
      "source": "Global News Podcast",
-     "take": "At least 60 killed in Myanmar government airstrikes in recent days, including 20 at a wedding venue \u2022 A market strike in Rakhine had, witnesses say, no military target nearby \u2022 Also: UK backed 18-3 in the Sea Lion oil tribunal (1.7B barrels), and 67 of 120 Knesset members back Eisenkot"
+     "take": "The answer: genocidal intent must be the ONLY reasonable inference from the pattern of conduct \u2014 proven here from witness testimony, UN reports and media evidence, with the court ruling out punishment, displacement, ethnic cleansing and counter-terrorism \u2022 The ICJ found Myanmar guilty of genocide against the Rohingya, 9\u20136 \u2014 the first time a state has ever been found guilty of genocide by an international court \u2022 Myanmar has two years to make restitution, including letting ~800,000 refugees return from Bangladesh, before The Gambia can claim compensation \u2022 For South Africa's case against Israel, lawyer Philip Sands says the win keeps the door open \u2014 but no hearing before 2030 at the earliest"
+    },
+    {
+     "title": "No major post-quake damage, Aftershocks continue, Tang\u2019s Donut sign \u2014 Sunday Edition",
+     "url": "https://podcasts.apple.com/us/podcast/no-major-post-quake-damage-aftershocks-continue-tangs/id1508035189?i=1000804720706&uo=4",
+     "source": "The LA Report",
+     "take": "No major damage from Saturday's 5.0 off Manhattan Beach, per Mayor Bass and LAFD \u2014 but shattered glass at LAX Terminal 7 and South Bay chimney damage \u2022 USGS puts the chance of a magnitude 4+ aftershock this week at ~40%; if you're in bed, stay put and cover your head with a pillow \u2022 Silver Lake's Tang's Donut sign, up 13 years after the shop closed, has a new home at EK Trading Post in Los Feliz"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-11-29T09:01:08.349389-08:00",
+  "fetched_at": "2026-11-29T13:04:53.133367-08:00",
   "dates": [
    "2025-11-28",
    "2025-12-01",

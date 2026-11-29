@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:06 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:17 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
@@ -9,37 +9,43 @@
      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
      "source": "TechCrunch",
-     "take": "Anthropic is pushing back on claims Claude is trained to sabotage work \u2014 the alignment debate is now a public messaging fight."
+     "take": "Anthropic is pushing back on claims its model is built to undermine users' work \u2014 the fight over what Claude is trained to do is now public."
     },
     {
      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
      "source": "TechCrunch",
-     "take": "OpenAI escalates its fight with Apple, accusing it of unlawfully pressuring vendors \u2014 former partners are now courtroom rivals."
+     "take": "OpenAI's countersuit says Apple unlawfully pressured vendors \u2014 the former partners' legal war keeps escalating."
+    },
+    {
+     "title": "Iran reportedly used Starlink in military operations against U.S.",
+     "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "source": "TechCrunch",
+     "take": "Iran reportedly used Starlink in military operations against the U.S., raising hard questions about civilian satellite networks in wartime."
     },
     {
      "title": "AI labs sitting on \u2018bombshell\u2019 revelations that could cause global chaos, experts believe",
      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
      "source": "Guardian US",
-     "take": "Experts believe AI labs are sitting on revelations that could cause global chaos \u2014 a stark new framing of disclosure risk."
+     "take": "Experts believe AI labs are sitting on findings that could cause global chaos if released \u2014 a sobering note on how much is being held back."
     },
     {
      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
      "source": "TechCrunch",
-     "take": "Sakana frames homegrown models as sovereignty, not just performance \u2014 more countries want their own AI stack."
+     "take": "Sakana's CEO frames Japan-built models as about more than national security \u2014 sovereignty is becoming an AI selling point."
     },
     {
-     "title": "This new sports app is designed specifically for women\u2019s sports",
-     "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-     "source": "TechCrunch",
-     "take": "A new app built specifically for women's sports bets the underserved fanbase is a product gap, not a niche."
+     "title": "Swift Saw the Secrets of Space Before Falling to Earth",
+     "url": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+     "source": "Wired",
+     "take": "NASA's Swift observatory saw deep into space's secrets before falling to Earth \u2014 a fond farewell to a workhorse telescope."
     },
     {
-     "title": "How cutting-edge prosthetics can help probe the human mind",
-     "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-     "source": "MIT Tech Review",
-     "take": "Advanced prosthetics are becoming a tool to probe how the brain maps the body, not just a replacement limb."
+     "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+     "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+     "source": "Ars Technica",
+     "take": "The new Paperwhite brings back page-turn buttons \u2014 nice, but Ars notes you'll pay for the privilege."
     }
    ]
   },
@@ -50,37 +56,31 @@
      "title": "\"A universe in which AI replaces folks? I don't see it\": how Adobe is protecting its creatives",
      "url": "https://www.creativebloq.com/features/a-universe-in-which-ai-replaces-folks-i-dont-see-it-how-adobe-is-protecting-its-creatives",
      "source": "Creative Bloq",
-     "take": "Adobe says a universe where AI replaces folks is not one it sees \u2014 it's pitching protection for its creative base."
+     "take": "Adobe's line to creatives: AI won't replace you here \u2014 the company is selling protection, not replacement, to its own community."
     },
     {
      "title": "Visa\u2019s unpretentious brand refresh nails simple design",
      "url": "https://www.creativebloq.com/news/visas-unpretentious-brand-refresh-nails-simple-design",
      "source": "Creative Bloq",
-     "take": "Visa's refresh wins praise for restraint \u2014 simple, unpretentious design that doesn't chase a rebrand spectacle."
+     "take": "Visa's quiet brand refresh is a design win \u2014 simple, unpretentious, and a reminder that restraint can be the boldest move."
     },
     {
      "title": "From drab to dazzling: How Spotify's ads department found its sense of fun",
      "url": "https://www.creativebloq.com/news/from-drab-to-dazzling-how-spotifys-ads-department-found-its-sense-of-fun",
      "source": "Creative Bloq",
-     "take": "Spotify's ads team found its sense of fun \u2014 a case study in loosening a corporate creative system."
+     "take": "Spotify's ads team went from drab to dazzling by finding its sense of fun \u2014 a case study in loosening up a B2B brand."
     },
     {
      "title": "For Macy\u2019s, Its 100th Thanksgiving Day Parade Is About So Much More Than Balloons",
      "url": "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/",
      "source": "Adweek",
-     "take": "For Macy's, its 100th parade is about far more than balloons \u2014 it's a brand moment a century in the making."
+     "take": "For Macy's, the 100th parade is about far more than balloons \u2014 it's the retailer's biggest brand moment of the year."
     },
     {
-     "title": "From Greek myths to Disney and Silksong, artist Lisanne Koeteeuw reveals her inspirations",
-     "url": "https://www.creativebloq.com/features/from-greek-myths-to-disney-and-silksong-artist-lisanne-koeteeuw-reveals-her-inspirations",
-     "source": "Creative Bloq",
-     "take": "Artist Lisanne Koeteeuw traces inspirations from Greek myths to Disney and Silksong."
-    },
-    {
-     "title": "Cyber Monday tech deals: What artists should actually spend their money on",
-     "url": "https://www.creativebloq.com/advice/black-friday-tech-deals-what-artists-should-actually-spend-their-money-on",
-     "source": "Creative Bloq",
-     "take": "Creative Bloq cuts through Cyber Monday noise with what artists should actually spend their money on."
+     "title": "2026\u2019s Best Black Friday Deals: We\u2019ve Been Tracking Since 4 AM",
+     "url": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
+     "source": "Wired",
+     "take": "Black Friday deal-tracking rolled on all day \u2014 the sales marathon is now a multi-day event, and the trackers never slept."
     }
    ]
   },
@@ -88,34 +88,40 @@
    "name": "NBA",
    "stories": [
     {
+     "title": "Sources: Wizards fire head coach Keefe after blowout loss",
+     "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say",
+     "source": "ESPN NBA",
+     "take": "Washington fired head coach Keefe after a blowout loss \u2014 another reset for a franchise stuck at the bottom."
+    },
+    {
+     "title": "LeBron stays in groove, scores 21 as 76ers cruise into NBA Cup knockout round",
+     "url": "https://www.espn.com/nba/story/_/id/50619012/lebron-scores-21-76ers-cruise-nba-cup-knockout-round",
+     "source": "ESPN NBA",
+     "take": "LeBron stayed in rhythm with 21 as the 76ers cruised into the NBA Cup knockout round."
+    },
+    {
+     "title": "Luka shoved by fan after tossing wristband into stands following Lakers' loss",
+     "url": "https://www.espn.com/nba/story/_/id/50619658/lakers-luka-doncic-altercation-fan-loss-spurs",
+     "source": "ESPN NBA",
+     "take": "A fan shoved Luka Don\u010di\u0107 after the Spurs eliminated the Lakers from the NBA Cup \u2014 an ugly end to a bad night for L.A."
+    },
+    {
+     "title": "Warriors rule Curry out for next three games with oblique injury",
+     "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
+     "source": "ESPN NBA",
+     "take": "Golden State will be without Curry for three games with an oblique injury \u2014 the Warriors' margin for error shrinks again."
+    },
+    {
      "title": "NBA Cup bracket, group stage winners and losers: West filled with surprises; Knicks, Lakers flame out",
      "url": "https://www.cbssports.com/nba/news/2026-nba-cup-bracket-schedule-group-stage-winners-and-losers/",
      "source": "CBS Sports NBA",
-     "take": "NBA Cup group stage ends with a surprise-filled West, and the Knicks and Lakers flaming out."
+     "take": "The NBA Cup group stage is settled: the West was full of surprises, while the Knicks and Lakers flamed out."
     },
     {
-     "title": "Fan shoves Luka Don\u010di\u0107 after Spurs eliminate Lakers from NBA Cup",
-     "url": "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove",
-     "source": "Guardian US",
-     "take": "A fan shoved Luka Don\u010di\u0107 after the Spurs eliminated the Lakers from the NBA Cup \u2014 the incident overshadows the result."
-    },
-    {
-     "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
-     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
-     "source": "CBS Sports NBA",
-     "take": "Curry is close to returning for Golden State, and the Warriors need him back urgently."
-    },
-    {
-     "title": "The Lakers just got an important playoff lesson from the Spurs: Why co-stars matter",
-     "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+     "title": "Brown cautions against Knicks 'playing with fire,' eyes consistency on offense",
+     "url": "https://www.espn.com/nba/story/_/id/50619152/mike-brown-calls-more-consistency-offense-knicks-lose-close-one-heat",
      "source": "ESPN NBA",
-     "take": "The Spurs gave the Lakers a playoff lesson on why co-stars matter when the main option is contained."
-    },
-    {
-     "title": "NBA Cup: Quarterfinal preview, updates and more",
-     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
-     "source": "ESPN NBA",
-     "take": "Quarterfinal preview: matchups and updates as the NBA Cup moves to the knockout round."
+     "take": "Mike Brown warned his Knicks against 'playing with fire' \u2014 New York's offense still isn't where he wants it."
     }
    ]
   },
@@ -123,46 +129,46 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "MLB rumors: Yankees prioritizing Adrian Morejon, plus latest on White Sox, Cardinals, D-backs, Orioles",
-     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-adrian-morejon-cardinals-diamondbacks-orioles-kona-takahashi/",
+     "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports",
+     "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
      "source": "CBS Sports MLB",
-     "take": "Hot stove Saturday: Yankees prioritize Adrian Morejon, with updates on the White Sox, Cardinals, D-backs and Orioles."
+     "take": "Toronto landed top reliever Adrian Morejon on a five-year, $115 million deal \u2014 the Jays keep spending big."
     },
     {
-     "title": "Braves re-sign Tyler Mahle, Mauricio Dub\u00f3n on multi-year deals as they look to remain atop NL East",
-     "url": "https://www.cbssports.com/mlb/news/tyler-mahle-braves-contract-mlb-free-agency/",
+     "title": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
+     "url": "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/",
      "source": "CBS Sports MLB",
-     "take": "Atlanta locks in Mahle and Dub\u00f3n on multi-year deals to stay atop the NL East."
+     "take": "The Mets locked up young outfielder Carson Benge for eight years and $130 million, betting early on their own talent."
     },
     {
-     "title": "Pirates trade former No. 1 overall pick Davis to D-backs, sources say",
-     "url": "https://www.espn.com/mlb/story/_/id/50613350/pirates-trade-c-henry-davis-diamondbacks-sources-say",
-     "source": "ESPN MLB",
-     "take": "Pittsburgh trades former No. 1 pick Henry Davis to Arizona \u2014 a reset on a pick that never clicked."
-    },
-    {
-     "title": "Chisholm reaches 1-year deal with Blue Jays, sources say",
-     "url": "https://www.espn.com/mlb/story/_/id/50614637/toronto-blue-jays-jazz-chisholm-jr-reach-1-year-deal",
-     "source": "ESPN MLB",
-     "take": "Jazz Chisholm lands a 1-year deal with Toronto, per sources."
-    },
-    {
-     "title": "Busy Cubs, in need of rotation help, agree to terms with Japanese RHP Itoh",
-     "url": "https://www.espn.com/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh",
-     "source": "ESPN MLB",
-     "take": "Busy Cubs add Japanese RHP Itoh as they chase rotation help."
+     "title": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal, per reports",
+     "url": "https://www.cbssports.com/mlb/news/blue-jays-jazz-chisholm-free-agency-contract/",
+     "source": "CBS Sports MLB",
+     "take": "Jazz Chisholm Jr. is staying in the AL East on a one-year deal with Toronto \u2014 the Jays' busy winter continues."
     },
     {
      "title": "Sources: Tigers stay busy, reach 1-year, $25M deal with RHP Gausman",
      "url": "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
      "source": "ESPN MLB",
-     "take": "Detroit stays busy, adding Gausman on a 1-year, $25M deal."
+     "take": "Detroit stayed busy, landing Kevin Gausman on a one-year, $25 million deal to front its rotation."
     },
     {
-     "title": "The Cubs have been one of the busiest teams this offseason, but is it enough?",
-     "url": "https://www.cbssports.com/mlb/news/cubs-busy-offseason-mlb-free-agency-brewers/",
+     "title": "Braves re-sign Tyler Mahle, Mauricio Dub\u00f3n on multi-year deals as they look to remain atop NL East",
+     "url": "https://www.cbssports.com/mlb/news/tyler-mahle-braves-contract-mlb-free-agency/",
      "source": "CBS Sports MLB",
-     "take": "Chicago has been among the busiest teams this offseason \u2014 the question is whether it's enough."
+     "take": "Atlanta brought back Tyler Mahle and Mauricio Dub\u00f3n on multi-year deals as it tries to stay atop the NL East."
+    },
+    {
+     "title": "Sources: RHP Martinez turns first All-Star nod into $44M White Sox deal",
+     "url": "https://www.espn.com/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal",
+     "source": "ESPN MLB",
+     "take": "Reliever Martinez turned his first All-Star nod into a $44 million deal with the White Sox."
+    },
+    {
+     "title": "Busy Cubs, in need of rotation help, agree to terms with Japanese RHP Itoh",
+     "url": "https://www.espn.com/mlb/story/_/id/50618251/cubs-agree-terms-japanese-pitcher-hiromi-itoh",
+     "source": "ESPN MLB",
+     "take": "The busy Cubs added Japanese right-hander Itoh as their rotation rebuild rolls on."
     }
    ]
   },
@@ -170,58 +176,52 @@
    "name": "National",
    "stories": [
     {
-     "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-     "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-     "source": "Guardian US",
-     "take": "A school explosion in eastern Afghanistan killed 10 and wounded 110."
+     "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+     "source": "NPR News",
+     "take": "Regulators closed United Fidelity in the biggest U.S. bank failure since 2024 \u2014 a jolt for regional banking."
+    },
+    {
+     "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+     "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+     "source": "PBS NewsHour",
+     "take": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment \u2014 a landmark gun case is set."
+    },
+    {
+     "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+     "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+     "source": "PBS NewsHour",
+     "take": "Voters delivered a rebuke, but Trump is sticking to his agenda \u2014 no course correction coming from the White House."
+    },
+    {
+     "title": "New wave of Democratic attorneys general may reshape the justice system",
+     "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+     "source": "NPR News",
+     "take": "A new wave of Democratic attorneys general could reshape the justice system \u2014 state AG offices are the next battleground."
     },
     {
      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
      "source": "NPR News",
-     "take": "COP31 ends without agreement on fossil fuel language \u2014 another climate summit that couldn't close on the core wording."
+     "take": "COP31 talks ended without agreement on fossil fuel language \u2014 another climate summit that couldn't close the deal."
     },
     {
      "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
      "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
      "source": "PBS NewsHour",
-     "take": "ACLU asks a court to block the Trump administration's effort to unmask ICE critics on social media."
+     "take": "The ACLU wants a court order blocking efforts to unmask ICE critics on social media \u2014 a free-speech fight with real stakes."
     },
     {
-     "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-     "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-     "source": "Guardian US",
-     "take": "Trump's crackdown is shattering US hopes for Guatemalans displaced by the climate crisis."
+     "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+     "source": "NPR News",
+     "take": "An explosion at a school in eastern Afghanistan killed 10 and wounded 110 \u2014 a devastating attack on children."
     },
     {
-     "title": "Two M\u00e9decins Sans Fronti\u00e8res staff killed by Israeli strike in Gaza, charity says",
-     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-     "source": "Guardian US",
-     "take": "Two MSF staff were killed by an Israeli strike in Gaza, the charity says."
-    },
-    {
-     "title": "US oligarchs enriched by \u2018transactional\u2019 Trump face fierce scrutiny in new Congress",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-     "source": "Guardian US",
-     "take": "US oligarchs enriched under a transactional Trump face fierce scrutiny in the new Congress."
-    },
-    {
-     "title": "Storms clear for first ever postponed Macy\u2019s Thanksgiving Day parade",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-     "source": "Guardian US",
-     "take": "Storms clear for the first-ever postponed Macy's Thanksgiving Day parade do-over, with 100 balloons and 1,000 clowns."
-    },
-    {
-     "title": "\u2018Victory for democracy\u2019: Taiwan\u2019s ruling party secures best result in a decade",
-     "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-     "source": "Guardian US",
-     "take": "Taiwan's ruling party secures its best result in a decade, called a victory for democracy."
-    },
-    {
-     "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-     "source": "Guardian US",
-     "take": "EPA finds no elevated lead in drinking water following the Iowa explosion."
+     "title": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+     "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+     "source": "PBS NewsHour",
+     "take": "The postponed 100th Macy's parade finally got its do-over \u2014 100 balloons, 1,000 clowns, and storms clearing just in time."
     }
    ]
   },
@@ -229,70 +229,59 @@
    "name": "California",
    "stories": [
     {
-     "title": "Magnitude 5 earthquake hits Los Angeles area",
+     "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
      "source": "Guardian US",
-     "take": "A magnitude 5 earthquake hits the LA area \u2014 the afternoon's biggest local story."
+     "take": "A magnitude 5 earthquake hit the LA area Saturday and triggered more than 40 aftershocks \u2014 widely felt, no major damage reported."
     },
     {
-     "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock",
-     "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal",
+     "title": "Swaying piers, clinking glasses and spooked fish: How the South Bay rode out Saturday's quake",
+     "url": "https://www.latimes.com/california/story/2026-11-28/los-angeles-earthquake-south-bay-shaken-by-strongest-temblor-in-years",
      "source": "LA Times California",
-     "take": "LA Times update: the 5.0 off Manhattan Beach was followed by a 4.5 aftershock, rattling SoCal."
+     "take": "Swaying piers and clinking glasses: how the South Bay rode out Saturday's quake, moment by moment."
     },
     {
-     "title": "Vehicle crashes into gas pump, sparks fire in West Hollywood",
-     "url": "https://www.latimes.com/california/story/2026-11-28/vehicle-crashes-into-gas-pump-sparks-fire-in-west-hollywood",
+     "title": "The magnitude 5 earthquake should be a wake-up call for Southern California",
+     "url": "https://www.latimes.com/california/story/2026-11-28/magnitude-5-earthquake-is-wake-up-call-for-southern-california",
      "source": "LA Times California",
-     "take": "A vehicle crashed into a gas pump and sparked a fire in West Hollywood."
+     "take": "The LA Times says Saturday's magnitude 5 quake should be a wake-up call for a Southern California that has gotten complacent."
+    },
+    {
+     "title": "LAPD officers open fire on teen robbery suspect; officer suffers minor injury",
+     "url": "https://www.latimes.com/california/story/2026-11-28/lapd-officers-open-fire-on-teen-robbery-suspect-officer-suffers-minor-injury",
+     "source": "LA Times California",
+     "take": "LAPD officers opened fire on a teen robbery suspect; one officer suffered a minor injury in the incident."
+    },
+    {
+     "title": "Topanga arson suspect is found in attic of L.A. County home, arrested",
+     "url": "https://www.latimes.com/california/story/2026-11-28/topanga-arson-suspect-caught-hiding-in-attic-of-la-county-home",
+     "source": "LA Times California",
+     "take": "The Topanga arson suspect was found hiding in the attic of an L.A. County home and arrested."
     },
     {
      "title": "Inside the race for control of NASA's Jet Propulsion Laboratory",
      "url": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
      "source": "LA Times California",
-     "take": "Inside the race for control of JPL \u2014 a fight over the future of SoCal's flagship space lab."
+     "take": "Inside the race for control of NASA's Jet Propulsion Laboratory \u2014 Pasadena's crown jewel is up for grabs."
     },
     {
-     "title": "Ex-NFL player Chris Kluwe took on California Maga leaders in handcuffs \u2013 then beat one at the ballot box",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/chris-kluwe-california-huntington-beach-election",
-     "source": "Guardian US",
-     "take": "Chris Kluwe took on California MAGA leaders in handcuffs, then beat one at the ballot box."
-    },
-    {
-     "title": "The picture-perfect California beach where visitors keep dying",
-     "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
-     "source": "Guardian US",
-     "take": "The picture-perfect California beach where visitors keep dying \u2014 beauty masking a lethal record."
-    },
-    {
-     "title": "After a historic hatch, what's next for Southern California's sea turtles?",
-     "url": "https://www.latimes.com/science/story/2026-11-28/whats-next-for-southern-californias-native-born-sea-turtles",
+     "title": "California's ocean temperatures are shattering records and fueling dangerous flooding",
+     "url": "https://www.latimes.com/california/story/2026-11-27/californias-ocean-temperatures-shatter-records-fuel-flooding",
      "source": "LA Times California",
-     "take": "After a historic hatch, what's next for SoCal's sea turtles."
+     "take": "California's ocean temperatures are shattering records and fueling dangerous flooding along the coast."
     },
     {
-     "title": "Inside the L.A. library parking lot that has become a haven for homeless women",
-     "url": "https://www.latimes.com/california/story/2026-11-28/inside-la-library-parking-lot-that-has-become-haven-for-homeless-women",
+     "title": "Series of storms headed for Southern California; heaviest rain coming Tuesday, Wednesday",
+     "url": "https://www.latimes.com/california/story/2026-11-27/storms-headed-for-southland-heaviest-rain-coming-tuesday-wednesday",
      "source": "LA Times California",
-     "take": "An LA library parking lot has become a haven for homeless women \u2014 an improvised safety net in plain sight."
-    }
-   ]
-  },
-  {
-   "name": "\ud83c\udf99\ufe0f Podcasts",
-   "stories": [
-    {
-     "title": "Manhattan Beach earthquake, Incoming SoCal storm, UCLA vs. USC \u2014 Saturday Edition",
-     "url": "https://podcasts.apple.com/us/podcast/manhattan-beach-earthquake-incoming-socal-storm-ucla/id1508035189?i=1000804582878&uo=4",
-     "source": "The LA Report",
-     "take": "5.0 earthquake off Manhattan Beach at 9:30 a.m., no major damage, felt to Lancaster and San Diego \u2022 Strong storm due Tuesday: 1-3 in. coast/valleys, up to 5 in. foothills, 50+ mph gusts, debris-flow risk in burn scars \u2022 Jose Ugarte wins LA Council District 9 by 66 votes out of 39,000+ \u2022 UCLA (10-1) vs USC (8-3) at the Rose Bowl \u2014 win puts UCLA in the Big Ten championship"
+     "take": "A series of storms is headed for Southern California, with the heaviest rain coming Tuesday and Wednesday \u2014 plan around it."
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-11-28T13:04:45.771236-08:00",
+  "fetched_at": "2026-11-28T20:14:36.204344-08:00",
   "dates": [
    "2025-11-28",
    "2025-12-01",
@@ -1548,7 +1537,7 @@
       "10:00 AM"
      ],
      "c": [
-      640.75,
+      640.73,
       638.76,
       640.02,
       638.04,

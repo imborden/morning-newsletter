@@ -1,92 +1,92 @@
 {
  "date": "2026-11-30",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:28 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:20 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
-     "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-     "source": "TechCrunch",
-     "take": "The Huang crisis moves to the boardroom \u2014 Nvidia is reportedly weighing sweeping board changes ahead of Congress grilling its CEO."
-    },
-    {
-     "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
-     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-     "source": "Wired",
-     "take": "Calm the headline down: Anthropic likely didn't break today's encryption, but its lattice research is a real warning for post-quantum systems."
-    },
-    {
-     "title": "Amazon takes another shot at productivity software, this time with AI agents",
-     "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-     "source": "Ars Technica",
-     "take": "Amazon is taking another run at Docs, Sheets and Slides \u2014 this time with AI agents that edit and comment inside the files."
-    },
-    {
-     "title": "OpenAI\u2019s latest model cracked a historical mystery. That\u2019s a warning for the future.",
-     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-     "source": "TechCrunch",
-     "take": "OpenAI's latest model identified the nobleman behind an anonymous 1808 sketchbook \u2014 impressive research, and a warning about de-anonymization."
-    },
-    {
-     "title": "AI has helped crack the No. 1 problem in math. What now?",
-     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-     "source": "MIT Tech Review",
-     "take": "AI helped crack math's No. 1 problem \u2014 the harder question now is what mathematicians do with a proof machine."
-    },
-    {
      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
      "source": "Ars Technica",
-     "take": "Anthropic is delaying training and adding a 14-day waiting period as a speed limit on AI self-improvement."
+     "take": "Anthropic is delaying training of its next model by at least six weeks and adding a 14-day waiting period \u2014 a self-imposed speed limit on AI self-improvement."
     },
     {
-     "title": "UK says cyberattack on pensions department was \u2018AI-enabled\u2019",
-     "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+     "title": "Anthropic says it has cracked form of advanced data protection encryption",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+     "source": "Guardian US",
+     "take": "Anthropic says it found a way to crack encryption designed to resist quantum computers \u2014 the same day it slowed its own frontier model on safety grounds."
+    },
+    {
+     "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+     "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
      "source": "TechCrunch",
-     "take": "Britain calls the pensions-department hack 'AI-enabled' \u2014 PM Andy Burnham told lawmakers it was a serious incident."
+     "take": "Hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Altman and Brockman echoed the call for limits \u2014 with no government role or enforcement attached."
+    },
+    {
+     "title": "China\u2019s new export rules may block US access to robotics hardware",
+     "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "source": "Ars Technica",
+     "take": "China's new export rules could cut US robotics firms off from hardware they still depend on \u2014 Tesla included."
+    },
+    {
+     "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+     "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+     "source": "TechCrunch",
+     "take": "Nvidia is adding hires and tracking requirements to tighten chip controls as Congress prepares to grill Jensen Huang over diversion to China."
+    },
+    {
+     "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+     "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+     "source": "TechCrunch",
+     "take": "Apple is paying news publishers for Siri AI answers while rivals fight lawsuits over training on the same content."
+    },
+    {
+     "title": "Allstate\u2019s tech outage enters second week as some systems come back online",
+     "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+     "source": "TechCrunch",
+     "take": "Allstate's tech outage is into a second week, systems only partly back, no public explanation \u2014 and employees are getting tech support on Reddit."
     }
    ]
   },
   {
-   "name": "Marketing",
+   "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "Cond\u00e9 Nast strikes AI licensing deal with Meta",
-     "url": "https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "title": "Nielsen Closes DoubleVerify Deal, Adding Digital Measurement to Its TV-Centric Mix",
+     "url": "https://www.adweek.com/convergent-tv/nielsen-closes-doubleverify-deal-adding-digital-measurement-to-its-tv-centric-mix/",
+     "source": "Adweek",
+     "take": "Nielsen has closed its DoubleVerify deal, bolting digital measurement onto its TV-centric ratings business in a deal part-financed by a $1.4B bond offering."
+    },
+    {
+     "title": "Less than half of programmatic ad spend reaches quality media: report",
+     "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
+     "source": "Marketing Dive",
+     "take": "Less than half of programmatic ad spend reaches quality media, the ANA finds \u2014 and nearly a quarter of programmatic CTV spend went to nonmeasurable inventory in Q3."
+    },
+    {
+     "title": "Why Chime took its marketing in-house \u2014 and what it has learned so far",
+     "url": "https://www.marketingdive.com/news/why-chime-took-its-marketing-in-house-and-what-it-has-learned-so-far/874935/",
+     "source": "Marketing Dive",
+     "take": "Chime's chief growth officer shares what the fintech learned taking marketing in-house \u2014 and why he expects more brands to follow."
+    },
+    {
+     "title": "Why AI-powered marketing needs decision intelligence",
+     "url": "https://digiday.com/sponsored/why-ai-powered-marketing-needs-decision-intelligence/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Cond\u00e9 Nast strikes an AI licensing deal with Meta \u2014 another big publisher choosing a paid deal over a scrape fight."
+     "take": "Execution got fast; the open question is whether the spend works \u2014 the case for decision intelligence over more AI marketing tools."
     },
     {
-     "title": "KFC sends the Colonel to Arrakis with multichannel \u2018Dune\u2019 collaboration",
-     "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
-     "source": "Marketing Dive",
-     "take": "KFC sends the Colonel to Arrakis in a multichannel 'Dune' collaboration \u2014 fandom marketing at full spice."
-    },
-    {
-     "title": "How Danone\u2019s new CMO will integrate media with recommendation-led model",
-     "url": "https://www.marketingdive.com/news/how-danones-new-cmo-will-integrate-media-with-recommendation-led-model/875618/",
-     "source": "Marketing Dive",
-     "take": "Danone's new CMO will fuse media with a recommendation-led model \u2014 the org chart is becoming the media plan."
+     "title": "Was 2026 \u2018peak newsletter\u2019?",
+     "url": "https://www.platformer.news/peak-newsletter-substack-beehiiv/",
+     "source": "Platformer",
+     "take": "Platformer's verdict on 'peak newsletter': not by most definitions \u2014 but maybe by the one that matters most."
     },
     {
      "title": "The 20 Best Ads of 2026",
      "url": "https://www.adweek.com/creativity/the-20-best-ads-of-2026/",
      "source": "Adweek",
-     "take": "Adweek names the 20 best ads of 2026 \u2014 the year's creative benchmark list is out."
-    },
-    {
-     "title": "ChatGPT's optical illusion ads give the wrong message about AI",
-     "url": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
-     "source": "Creative Bloq",
-     "take": "Creative Bloq says ChatGPT's optical-illusion ads send the wrong message about AI \u2014 clever trick, muddled promise."
-    },
-    {
-     "title": "Adobe, Nectar and PMG are among this year\u2019s Digiday AI Awards finalists",
-     "url": "https://digiday.com/announcement/awards/adobe-nectar-and-pmg-are-among-this-years-digiday-ai-awards-finalists/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "Adobe, Nectar and PMG headline the Digiday AI Awards finalists \u2014 the shortlist shows AI moving from experiments to workflows."
+     "take": "Adweek's annual best-of list is out: the 20 ads that defined 2026."
     }
    ]
   },
@@ -94,40 +94,40 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
-     "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
-     "source": "CBS Sports NBA",
-     "take": "Miami will host 2028 NBA All-Star Weekend \u2014 its first since 1990 and only the second in franchise history."
-    },
-    {
-     "title": "Knicks won't go to White House in December to celebrate title despite James Dolan's acceptance, per report",
-     "url": "https://www.cbssports.com/nba/news/knicks-white-house-nba-championship-donald-trump-james-dolan/",
-     "source": "CBS Sports NBA",
-     "take": "The champion Knicks won't visit the White House in December despite owner James Dolan accepting \u2014 they do return to Washington in March."
-    },
-    {
-     "title": "What's wrong with the Celtics? Inside Boston's ugly skid and why things might be getting better soon",
-     "url": "https://www.cbssports.com/nba/news/celtics-whats-wrong-tatum-white-pritchard/",
-     "source": "CBS Sports NBA",
-     "take": "Boston's ugly skid has the Celtics fifth in the East \u2014 a brutal November schedule explains part of it, not all of it."
+     "title": "In hopes of limiting injuries, Silver 'open-minded' to shortening NBA games",
+     "url": "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games",
+     "source": "ESPN NBA",
+     "take": "Adam Silver says he's open-minded about shortening games to cut star injuries \u2014 how it would actually work is still wide open."
     },
     {
      "title": "Pacers' Haliburton (hamstring) set to return after 16-game absence",
      "url": "https://www.espn.com/nba/story/_/id/50646923/pacers-haliburton-hamstring-set-return-16-game-absence",
      "source": "ESPN NBA",
-     "take": "Tyrese Haliburton is set to return after a 16-game hamstring absence \u2014 a major lift for Indiana."
+     "take": "Tyrese Haliburton returns Tuesday against Cleveland after missing 16 games with a hamstring injury \u2014 a big get-back for Indiana."
     },
     {
-     "title": "Bucks' Turner out 6 weeks with sprained MCL in right knee",
-     "url": "https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee",
+     "title": "Sources: Luka contacted Spurs fan, urged NBA not to ban him for shove",
+     "url": "https://www.espn.com/nba/story/_/id/50649672/sources-luka-asked-nba-not-discipline-spurs-fan-shove",
      "source": "ESPN NBA",
-     "take": "Myles Turner is out six weeks with a sprained MCL in his right knee \u2014 a big hole in Milwaukee's frontcourt."
+     "take": "Luka Doncic personally contacted the Spurs fan who shoved him and urged the league not to ban him."
     },
     {
-     "title": "Cavs' Mobley could return in 1-2 weeks after being cleared for on-court activities",
-     "url": "https://www.espn.com/nba/story/_/id/50647075/cavs-evan-mobley-cleared-expected-return-1-2-weeks",
-     "source": "ESPN NBA",
-     "take": "Evan Mobley is cleared for on-court work and could return in 1-2 weeks for Cleveland."
+     "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
+     "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-jrue-holiday-western-conference-contender/",
+     "source": "CBS Sports NBA",
+     "take": "Portland turned Damian Lillard and Jrue Holiday into a surprise Western contender \u2014 one of the league's great recycle jobs."
+    },
+    {
+     "title": "What's wrong with the Celtics? Inside Boston's ugly skid and why things might be getting better soon",
+     "url": "https://www.cbssports.com/nba/news/celtics-whats-wrong-tatum-white-pritchard/",
+     "source": "CBS Sports NBA",
+     "take": "Boston's ugly skid is partly a brutal November schedule \u2014 but not only that; the Celtics sit fifth in the East with reasons for cautious optimism."
+    },
+    {
+     "title": "Ranking NBA's biggest winners and losers of the week: Blazers are undeniable, Thunder face long-term questions",
+     "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-blazers-hawks-wizards-thunder-nov-30/",
+     "source": "CBS Sports NBA",
+     "take": "Winners and losers of the week: the Blazers are undeniable, the Thunder face long-term questions, and Washington fired Keefe at the wrong time for the right reasons."
     }
    ]
   },
@@ -138,37 +138,37 @@
      "title": "MLB CBA negotiations timeline: Where everything stands just two days before likely lockout",
      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
      "source": "CBS Sports MLB",
-     "take": "Two days from a likely lockout, the CBA timeline is the whole story \u2014 baseball is bracing for a work stoppage over a salary cap."
+     "take": "Two days before a likely lockout, the full CBA timeline \u2014 where every step of the fight stands."
     },
     {
-     "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal",
-     "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
+     "title": "Rafael Devers landing spots: Five possible destinations with slugger reportedly on the trading block",
+     "url": "https://www.cbssports.com/mlb/news/rafael-devers-landing-spots-trade-giants/",
      "source": "CBS Sports MLB",
-     "take": "Toronto lands reliever Adrian Morejon on a five-year, $115 million deal \u2014 a huge price for a bullpen arm."
+     "take": "Less than 18 months after the blockbuster trade that brought him to San Francisco, Rafael Devers is reportedly on the block \u2014 five landing spots sized up."
     },
     {
-     "title": "Rays, ace Rasmussen agree to 3-year, $60M extension, sources say",
-     "url": "https://www.espn.com/mlb/story/_/id/50646804/rays-give-drew-rasmussen-3-year-60m-extension-sources-say",
+     "title": "Sources: Dodgers, RHP Holmes agree to 2-year, $34M deal",
+     "url": "https://www.espn.com/mlb/story/_/id/50647808/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal",
      "source": "ESPN MLB",
-     "take": "The Rays extend ace Drew Rasmussen for three years and $60M \u2014 unusually big spending for Tampa Bay."
+     "take": "The Dodgers, quiet in the race for top pitchers, land Clay Holmes as a starter: two years, $34 million."
     },
     {
-     "title": "Poll: MLB fans support salary cap for competitive balance, oppose lockout",
-     "url": "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
+     "title": "Busy Yankees deal Caballero to Mariners, free up infield room for Volpe",
+     "url": "https://www.espn.com/mlb/story/_/id/50650127/yankees-trade-caballero-mariners-clear-path-volpe",
      "source": "ESPN MLB",
-     "take": "Fans support a salary cap for competitive balance but oppose a lockout \u2014 they want parity without losing a season."
+     "take": "A busy Yankees night: Jose Caballero goes to Seattle for reliever Michael Rucker and a minor-league arm, clearing the infield path for Volpe."
     },
     {
-     "title": "Jansen, on cusp of 500 saves, reaches 1-year deal with Giants, sources say",
-     "url": "https://www.espn.com/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal",
-     "source": "ESPN MLB",
-     "take": "Kenley Jansen, on the cusp of 500 saves, signs a one-year deal with the Giants."
+     "title": "Phillies add Gleyber Torres on $12 million contract: What that could mean for Aidan Miller, Trea Turner, more",
+     "url": "https://www.cbssports.com/mlb/news/phillies-gleyber-torres-free-agency-contract-infield-aidan-miller-trea-turner/",
+     "source": "CBS Sports MLB",
+     "take": "Philadelphia adds Gleyber Torres for $12 million \u2014 and makes an already cluttered infield picture messier around Aidan Miller and Trea Turner."
     },
     {
-     "title": "Sources: Marlins give former Gold Glove winner Sanoja 7-year extension",
-     "url": "https://www.espn.com/mlb/story/_/id/50644826/marlins-javier-sanoja-reach-7-year-extension-sources-say",
+     "title": "Reports: Twins, starting pitcher Bradley agree to 5-year, $72M deal",
+     "url": "https://www.espn.com/mlb/story/_/id/50648715/twins-taj-bradley-agree-5-year-72-million-deal",
      "source": "ESPN MLB",
-     "take": "Miami gives former Gold Glove winner Javier Sanoja a seven-year extension \u2014 a long bet on a young core piece."
+     "take": "Minnesota keeps spending before the lockout: Taj Bradley agrees to five years and $72 million."
     }
    ]
   },
@@ -176,46 +176,46 @@
    "name": "National",
    "stories": [
     {
-     "title": "Top Democrat accuses Republicans of \u2018trying to bury\u2019 Jensen Huang \u2018scandal\u2019 \u2013 US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+     "title": "US military kills six people in latest strike on boat in Caribbean",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
      "source": "Guardian US",
-     "take": "Hakeem Jeffries accuses Republicans of trying to bury the Jensen Huang scandal on the eve of closed-door questioning of Nvidia's reinstalled CEO."
+     "take": "The US military killed six people in its latest Caribbean boat strike \u2014 the Trump administration's campaign has now killed more than 240."
     },
     {
-     "title": "Magnitude 6.8 quake shakes southern Mexico a day after major Alaska tremor",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+     "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
      "source": "Guardian US",
-     "take": "A magnitude 6.8 quake shook southern Mexico a day after a major Alaska tremor \u2014 the third major quake in the western hemisphere in three days."
+     "take": "Sara Brenner, a former RFK Jr. adviser and self-described 'MAHA mom,' is acting FDA commissioner, two weeks after Trump pulled Heidi Overton's nomination."
     },
     {
      "title": "House Democrats plan to ban US officials from prediction market betting",
      "url": "https://www.theguardian.com/us-news/2026/nov/30/democrats-propose-prediction-market-ban-on-officials",
      "source": "Guardian US",
-     "take": "House Democrats want to ban US officials from betting on prediction markets after cases involving candidates and federal staffers on Kalshi and Polymarket."
+     "take": "After cases of officials betting on Kalshi and Polymarket, House Democrats move to ban US officials from prediction-market wagers tied to their work."
     },
     {
-     "title": "After election loss, Spanish Prime Minister Pedro S\u00e1nchez resigns as leader of the Socialist Party",
-     "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party",
-     "source": "PBS NewsHour",
-     "take": "After Spain's election loss, Pedro S\u00e1nchez resigns as Socialist leader \u2014 the far-right Vox vows to be a decisive force in what comes next."
-    },
-    {
-     "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
-     "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response",
-     "source": "PBS NewsHour",
-     "take": "Ebola's death toll in Congo passes 6,000 as rebel attacks on health teams disrupt the response."
-    },
-    {
-     "title": "U.S. judge again refuses bail for Tate brothers as they fight extradition on UK sex crime charges",
-     "url": "https://www.pbs.org/newshour/world/u-s-judge-again-refuses-bail-for-tate-brothers-as-they-fight-extradition-on-uk-sex-crime-charges",
-     "source": "PBS NewsHour",
-     "take": "A US judge again refuses bail for the Tate brothers, finding them flight risks as they fight extradition to the UK."
-    },
-    {
-     "title": "These identical twins are making history, with one replacing the other in Congress",
-     "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+     "title": "North Korea's Kim Jong Un heads to China for first state visit",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
      "source": "NPR News",
-     "take": "Identical twins make history in Texas: Trever Nehls will be sworn into the House seat now held by his brother Troy."
+     "take": "Kim Jong Un heads to Beijing for his first state visit to China \u2014 his second trip there in a month, with his train due Tuesday."
+    },
+    {
+     "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+     "source": "Guardian US",
+     "take": "Canada detected an AI-enabled intrusion into government networks over recent weeks and warns some public sites may go offline while patches go in."
+    },
+    {
+     "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
+     "source": "PBS NewsHour",
+     "take": "News Wrap: the College Board investigates a 'sophisticated AI' cyberattack, the Supreme Court hears a Title IX employment case, and Duterte pleads not guilty at The Hague."
+    },
+    {
+     "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+     "source": "Guardian US",
+     "take": "A federal judge has paused the planned firing-squad execution of the Fort Hood shooter."
     }
    ]
   },
@@ -223,47 +223,94 @@
    "name": "California",
    "stories": [
     {
-     "title": "Los Angeles residents urged to work from home amid \u2018life-threatening\u2019 storm",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
-     "source": "Guardian US",
-     "take": "Mayor Karen Bass urges LA residents to work from home as a potentially life-threatening, El Ni\u00f1o-supercharged storm bears down \u2014 the second cyclone this week."
+     "title": "Why a powerful storm could bring a \u2018flood on steroids\u2019 to LA\u2019s fire-scarred communities",
+     "url": "https://calmatters.org/environment/2026/11/los-angeles-storm-burn-scars-debris/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "The incoming storm could deliver a 'flood on steroids' to LA's fire-scarred communities \u2014 evacuations ordered for about 215 properties near burn scars."
+    },
+    {
+     "title": "Storm spurs closures of campuses, theme park, museums, more: What's closed Tuesday",
+     "url": "https://www.latimes.com/california/story/2026-11-30/storm-closures-la-zoo-universal-studios-getty-center-whats-closed-tuesday",
+     "source": "LA Times California",
+     "take": "What's closed Tuesday: colleges remote, the LA Zoo and LACMA shut, DoorDash suspended \u2014 the storm closure list."
+    },
+    {
+     "title": "Mayor Bass offers advice ahead of storm: Stay home, and stay off the road",
+     "url": "https://www.latimes.com/california/story/2026-11-30/la-bass-storm-prep",
+     "source": "LA Times California",
+     "take": "Mayor Bass's storm advice to Angelenos: stay home, and stay off the road."
     },
     {
      "title": "Locked out and stressed: College Board cyberattack hits students on the cusp of aid deadlines",
      "url": "https://www.latimes.com/california/story/2026-11-30/college-board-a-i-hack-college-admissions-financial-aid-deadlines",
      "source": "LA Times California",
-     "take": "An AI-assisted College Board cyberattack locked out students right at early financial-aid deadlines for USC, Stanford, the Claremont colleges and more."
-    },
-    {
-     "title": "California Democrats divided over sweeping U.S. bill to speed energy projects, weaken environmental rules",
-     "url": "https://www.latimes.com/environment/story/2026-11-30/california-democrats-divided-over-sweeping-bill-to-speed-energy-projects-weaken-environmental-rules",
-     "source": "LA Times California",
-     "take": "California Democrats are split over a sweeping US bill to speed energy projects and weaken environmental rules \u2014 clean-energy speed vs. protections."
-    },
-    {
-     "title": "California schools back off from hiring foreign teachers over visa fee uncertainty",
-     "url": "https://calmatters.org/education/2026/11/teaching-jobs-california-foreign-worker-h1b-visa-fee/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "California schools are backing off hiring foreign teachers over the $100,000 H-1B fee uncertainty, even as two judges weigh in."
+     "take": "The College Board cyberattack landed on the cusp of early financial-aid deadlines, locking out students applying to USC, Stanford and the Claremont colleges."
     },
     {
      "title": "California opens inquiry into private equity\u2019s multibillion-dollar investment in youth sports",
      "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
      "source": "Guardian US",
-     "take": "California's new consumer agency opens an inquiry into private equity's multibillion-dollar push into the $40bn youth-sports market and what it costs families."
+     "take": "California's new consumer agency is investigating whether private equity's billions in youth sports are gouging families and pricing out poorer kids."
+    },
+    {
+     "title": "California schools back off from hiring foreign teachers over visa fee uncertainty",
+     "url": "https://calmatters.org/education/2026/11/teaching-jobs-california-foreign-worker-h1b-visa-fee/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "Districts are backing off hiring foreign teachers after the $100,000 H-1B fee fight \u2014 even with judges blocking it, schools won't risk the fee returning."
     },
     {
      "title": "California\u2019s homeless crisis is now Becerra\u2019s problem. His approach may differ from Newsom\u2019s",
      "url": "https://calmatters.org/housing/homelessness/2026/11/xavier-becerra-homeless-strategy/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "California's homeless crisis is now Xavier Becerra's problem \u2014 and his approach may differ from Newsom's."
+     "take": "Homelessness is now Gov.-elect Becerra's problem: Newsom prioritized it without ongoing funding, and Becerra's approach may differ."
+    }
+   ]
+  },
+  {
+   "name": "\ud83c\udf99\ufe0f Podcasts",
+   "stories": [
+    {
+     "title": "Spain's right-wing parties claim election victory",
+     "url": "https://podcasts.apple.com/us/podcast/spains-right-wing-parties-claim-election-victory/id135067274?i=1000804781507&uo=4",
+     "source": "Global News Podcast",
+     "take": "People's Party + far-right Vox clear the 176 seats for a majority \u2014 Spain's first far-right coalition partner since Franco, on almost 80% turnout \u2022 PP promised a million homes in four years and a tougher immigration line; the exact Vox deal is the open question \u2022 Also: Duterte's ICC trial opens over a drug war with up to 30,000 dead, and Netanyahu\u2013Eisenkot unity talks end without agreement"
+    },
+    {
+     "title": "Aftershocks from Manhattan Beach earthquake, DWP overtime dispute, Flood warnings tonight \u2014 Morning Edition",
+     "url": "https://podcasts.apple.com/us/podcast/aftershocks-from-manhattan-beach-earthquake-dwp-overtime/id1508035189?i=1000804869165&uo=4",
+     "source": "The LA Report",
+     "take": "100+ aftershocks since Saturday's magnitude 5.0 off Manhattan Beach, strongest 3.6 \u2014 Lucy Jones says not a swarm, with ~3.0s likely for a week or two, and no damage reported \u2022 A legal memo reveals a two-year fight over millions in overtime for DWP managers earning $400K+ \u2022 Storm lands tonight: up to 3 in. coast/valleys, 5 in. foothills, debris-flow risk in burn areas"
+    },
+    {
+     "title": "Dems prepare to investigate Trump & his allies",
+     "url": "https://podcasts.apple.com/us/podcast/dems-prepare-to-investigate-trump-his-allies/id1057255460?i=1000804918622&uo=4",
+     "source": "NPR Politics Podcast",
+     "take": "Democrats taking Congress plan investigations of Trump's family businesses, Witkoff's crypto dealings, ballroom investors, immigration and the pardon industry \u2022 The White House signals 'absolute 100% defiance,' including a US attorney's letter hinting oversight itself could be criminal \u2014 experts cite speech-or-debate protection \u2022 Hosts' warning: frame it as reform, not revenge, or it backfires like past impeachments"
+    },
+    {
+     "title": "United States of measles",
+     "url": "https://podcasts.apple.com/us/podcast/united-states-of-measles/id1346207297?i=1000804914161&uo=4",
+     "source": "Today, Explained",
+     "take": "The US lost measles elimination status held since 2000 \u2014 6,000+ cases in 2026 vs. ~2,000 in 2025 and a few hundred a decade ago, with 10,000\u201315,000 next year called plausible \u2022 1 in 5 unvaccinated patients is hospitalized; pneumonia, encephalitis and 'immunity amnesia' are the dangers \u2022 Vox calls it an international embarrassment for the former global health leader"
+    },
+    {
+     "title": "Nvidia Enhances National Security, Export Control Compliance",
+     "url": "https://podcasts.apple.com/us/podcast/nvidia-enhances-national-security-export-control-compliance/id326301337?i=1000804901939&uo=4",
+     "source": "Bloomberg Intelligence",
+     "take": "Nvidia's new compliance hires and committees look cosmetic to analysts \u2014 the board reversed itself in the chip-diversion scandal and lost investor credibility \u2022 The case now turns on execution against the ~$700B raised guide, not ecosystem-building \u2022 Also: a SpaceX\u2013Tesla tie-up would deepen Musk's control, with Starlink the EBITDA engine \u2014 and a closing window before the new Congress"
+    },
+    {
+     "title": "Hollow Knight Silksong DLC Releases NEXT WEEK! - Kinda Funny Games Daily 11.30.26",
+     "url": "https://podcasts.apple.com/us/podcast/hollow-knight-silksong-dlc-releases-next-week-kinda/id1247343210?i=1000804921477&uo=4",
+     "source": "Kinda Funny Games Daily",
+     "take": "Silksong's DLC gets its release date next week \u2014 the headline the title promises \u2022 GTA 6's soundtrack is the first gaming OST ever to top the Billboard 200: 165,000 first-week units, ~85,000 album sales and 80.79M streams \u2022 Rockstar workers voted against a union deal, and The Game Awards named its fan-voted nominees"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-11-30T13:26:44.496113-08:00",
+  "fetched_at": "2026-11-30T20:20:53.264066-08:00",
   "dates": [
    "2025-12-01",
    "2025-12-02",
@@ -772,7 +819,7 @@
      353.84,
      353.2,
      359.4,
-     360.81
+     361.08
     ],
     "intraday": {
      "t": [
@@ -935,11 +982,11 @@
       361.81,
       362.35,
       360.96,
-      360.81
+      361.08
      ]
     },
-    "dayHigh": 362.7,
-    "dayLow": 359.34,
+    "dayHigh": 362.71,
+    "dayLow": 359.32,
     "hi52": 385.12,
     "lo52": 310.4
    },
@@ -1197,7 +1244,7 @@
      718.78,
      716.7,
      728.32,
-     731.66
+     732.92
     ],
     "intraday": {
      "t": [
@@ -1360,7 +1407,7 @@
       733.69,
       734.97,
       732.08,
-      731.66
+      732.92
      ]
     },
     "dayHigh": 735.74,
@@ -2214,7 +2261,7 @@
      ]
     },
     "dayHigh": 359.44,
-    "dayLow": 352.13,
+    "dayLow": 352.11,
     "hi52": 360.83,
     "lo52": 243.42
    },

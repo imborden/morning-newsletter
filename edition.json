@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated_label": "MORNING EDITION \u00b7 9:05 AM PT",
+ "updated_label": "MORNING EDITION \u00b7 9:27 AM PT",
  "sections": [
   {
    "name": "Tech & AI",
@@ -227,6 +227,59 @@
      "url": "https://www.latimes.com/california/story/2026-12-01/more-failures-found-in-l-a-s-response-to-2025-fires-per-state-auditors",
      "source": "LA Times California",
      "take": "State auditors found more failures in L.A.'s response to the 2025 fires \u2014 the post-mortem keeps getting worse."
+    }
+   ]
+  },
+  {
+   "name": "\ud83c\udf99\ufe0f Podcasts",
+   "stories": [
+    {
+     "title": "The Other Side of Bob Iger\u2019s Disney Fairy Tale",
+     "url": "https://podcasts.apple.com/us/podcast/the-other-side-of-bob-igers-disney-fairy-tale/id1080467174?i=1000805243176&uo=4",
+     "source": "Channels with Peter Kafka",
+     "take": "Robbie Whelan's House of Mouse argues Iger was 'Bob the buyer rather than Bob the builder': Pixar, Marvel and Lucasfilm for ~$10-12B made Disney a juggernaut, but he was late to streaming and treated successors as threats, extending his contract eight times \u2022 He finally left in Feb 2020 from burnout, then undermined successor Bob Chapek from day one as executive chairman \u2022 The Fox deal is the hangover: ~$72B, about $20B too high, leaving Disney with $14B in debt to fund its streaming bet"
+    },
+    {
+     "title": "US concerned Ukraine war threat is growing",
+     "url": "https://podcasts.apple.com/us/podcast/us-concerned-ukraine-war-threat-is-growing/id135067274?i=1000805275392&uo=4",
+     "source": "Global News Podcast",
+     "take": "Secretary of State Marco Rubio in Brussels called the Ukraine war 'very, very dangerous,' warning it is metastasizing \u2014 three Russian cruise missiles landed in Poland and drones strayed into Romania, Estonia, Latvia and Lithuania; Poland wants to shoot down Russian drones over Ukraine, but NATO fears direct conflict \u2022 Kim Jong-un's Beijing state visit pledged deeper China\u2013North Korea ties, though correspondents saw no change in direction \u2022 A boat carrying 395 migrants capsized off Mauritania: only 171 survived, 220+ missing presumed dead"
+    },
+    {
+     "title": "Jensen Huang vs. Congress: Here\u2019s What To Look For",
+     "url": "https://podcasts.apple.com/us/podcast/jensen-huang-vs-congress-heres-what-to-look-for/id1744631325?i=1000805224092&uo=4",
+     "source": "Prof G Markets",
+     "take": "What to look for: the closed-hearing transcript and Huang's public Senate Banking testimony Thursday; whether Nvidia knew Megaspeed was diverting chips to China; how many chips got through and the national-security damage; why Commerce knew and didn't act for over a year; and whether it drives criminal accountability and tougher export controls in 2027 \u2022 Huang denied giving sensitive information to Alice Huang and said Nvidia complied with export laws; guest Chris Maguire calls that lawyer-written and the bare minimum \u2022 After the worst November since 2008, NFJ's John Maury is bullish on cyclicals for 2027 and calls the expected Fed hike the biggest risk"
+    },
+    {
+     "title": "Life Inside Russia and Ukraine\u2019s \u2018Kill Zone\u2019",
+     "url": "https://podcasts.apple.com/us/podcast/life-inside-russia-and-ukraines-kill-zone/id1200361736?i=1000805240385&uo=4",
+     "source": "The Daily",
+     "take": "Drones flying 24/7 have created a 15-20 mile-wide kill zone along the 700-mile front where anything that moves is targeted; Ukraine's AI system Delta flags targets live \u2022 Two Ukrainian soldiers in their early 50s spent nearly 200 days in a half-destroyed house \u2014 no fire, 30-second windows to grab drone-dropped food, losing about 40 pounds \u2022 Ukraine's military ombudsman puts the breaking point at 40-60 days; soldiers expect the kill zone to grow to 50-60 miles, erasing any front/rear distinction"
+    },
+    {
+     "title": "The spite acquisition that launched Warren Buffett (encore)",
+     "url": "https://podcasts.apple.com/us/podcast/the-spite-acquisition-that-launched-warren-buffett-encore/id1320118593?i=1000805171625&uo=4",
+     "source": "The Indicator from Planet Money",
+     "take": "Encore re-aired after Buffett's death at 96: young Buffett learned at GEICO at age 20 that insurers hold customer cash ('float') for years before paying claims \u2022 He applied Benjamin Graham's 'cigar butt' investing: buy ignored, cash-rich cheap companies, pressure CEOs to return cash, then sell \u2022 The spite acquisition: he meant to flip failing textile mill Berkshire Hathaway, but disliked CEO Seabury Stanton and bought control of the whole company \u2014 later called 'a terrible mistake' \u2014 then used the name as a shell to build a ~$150 billion fortune"
+    },
+    {
+     "title": "You need to buy your own domain",
+     "url": "https://podcasts.apple.com/us/podcast/you-need-to-buy-your-own-domain/id430333725?i=1000805230483&uo=4",
+     "source": "The Vergecast",
+     "take": "The fix for hard-to-say email addresses: buy your own domain (e.g. first@firstlastname, via Proton Mail etc.) \u2014 people already have your name's spelling, they just add an @; iCloud.com is the only other domain listeners say everyone instantly understands \u2022 iPhone Duo debate: one owner loves his '10 out of 10,' but both hosts agree Apple built an unfolding iPhone when it should have built a folding iPad \u2022 Pierce is cooling on buying this Duo \u2014 a Z Fold 7 is still $1,800 \u2014 betting the 2nd/3rd generation will be great"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered",
+     "url": "https://podcasts.apple.com/us/podcast/nvidia-ceo-jensen-huangs-testimony-california-storm/id1222114325?i=1000805241721&uo=4",
+     "source": "Up First",
+     "take": "Jensen Huang testified nearly 12 hours behind closed doors, denying he knowingly shared information with Alice Huang, who is suspected of links to Chinese intelligence; lawmakers said he left his phone/computer alone with her and deleted messages, including with President Trump \u2022 A slow-moving storm dumped 8 inches of rain on Thousand Oaks \u2014 double what was expected \u2014 leaving one 72-year-old man presumed dead and dozens rescued across LA and Ventura counties \u2022 Warren Buffett died at 96; he bought failing Berkshire Hathaway in 1965 and built it into a trillion-dollar conglomerate"
+    },
+    {
+     "title": "White House Eyes Major Food Overhaul",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "The White House is expected to define ultra-processed food \u2014 about 60% of the U.S. food supply \u2014 for research purposes only for now, with RFK Jr. wanting front-of-package labeling to follow, plus a school meals rule requiring more whole grains and protein and less sugar over five years \u2022 Warren Buffett died at 96; columnist Jason Zweig said his era cannot be repeated \u2022 MLB locked out its players overnight in a fight over a proposed salary cap \u2022 More than 100 lawsuits over allulose and 'zero sugar' labeling have spread from an Illinois Chobani yogurt case"
     }
    ]
   }

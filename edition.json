@@ -1,57 +1,45 @@
 {
- "date": "2026-12-01",
- "updated_label": "EVENING UPDATE \u00b7 8:42 PM PT",
+ "date": "2026-12-02",
+ "updated_label": "MORNING EDITION \u00b7 9:05 AM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "US parents sue Google to \u2018eliminate\u2019 Gemini AI technology from schools",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
-     "source": "Guardian US",
-     "take": "Parents are suing to get Gemini out of schools entirely \u2014 the AI-in-classrooms fight just moved from school boards to federal court."
-    },
-    {
-     "title": "The unfolding Jensen Huang scandal: a timeline",
-     "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
      "source": "TechCrunch",
-     "take": "TechCrunch's timeline pulls the Huang affair-and-chips scandal into one thread as Congress keeps pressing Nvidia's CEO."
+     "take": "Claude goes on-prem for the first time via AWS \u2014 a big unlock for regulated buyers who could not send data to the cloud."
     },
     {
-     "title": "OpenAI frontier model cracks UK\u2019s most sophisticated cyber-test in five hours",
-     "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
-     "source": "Guardian US",
-     "take": "OpenAI's frontier model cracked the UK's toughest cyber test in five hours \u2014 a capability jump defenders will have to plan around."
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "source": "TechCrunch",
+     "take": "OpenAI's always-on Dots agent reaches ChatGPT Plus users \u2014 the assistant stops waiting to be asked."
     },
     {
-     "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips \u2013 and why it still needs them",
-     "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-     "source": "Guardian US",
-     "take": "China is smuggling, leasing and stockpiling its way around the AI chip ban \u2014 and still can't get enough compute, which is the real story."
+     "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+     "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+     "source": "TechCrunch",
+     "take": "A brutal day on the Hill for Jensen Huang, as lawmakers pressed him over alleged China chip links he denies sharing."
+    },
+    {
+     "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+     "source": "TechCrunch",
+     "take": "Meta will now police realistic AI posts that skip disclosure \u2014 synthetic media finally gets an enforcement rule."
     },
     {
      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
      "source": "TechCrunch",
-     "take": "Bankrupt Character.AI, once worth over $1B, may sell its user data for just $10M \u2014 a brutal end and a privacy warning in one."
+     "take": "Character.AI, once worth over $1B, may sell user data for $10M in bankruptcy \u2014 a stark warning on chat data value."
     },
     {
      "title": "You can now use Claude by talking to your Apple Watch",
      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
      "source": "TechCrunch",
-     "take": "Claude now works by voice from an Apple Watch \u2014 AI assistants keep shrinking onto the wrist."
-    },
-    {
-     "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-     "source": "TechCrunch",
-     "take": "SpaceX plans to launch $19 billion of chips into space every year \u2014 orbital data centers are moving from pitch deck to procurement."
-    },
-    {
-     "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-     "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-     "source": "TechCrunch",
-     "take": "Bird is pulling scooters from dozens of cities and Bolt is moving into the gaps \u2014 micromobility's shakeout is still running."
+     "take": "Claude lands on Apple Watch by voice \u2014 AI assistants keep shrinking onto the wrist."
     }
    ]
   },
@@ -59,46 +47,34 @@
    "name": "Marketing",
    "stories": [
     {
-     "title": "The Trade Desk debuts Open Measurement, hoping it will move the needle on where advertisers\u2019 spend should go",
-     "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "The Trade Desk's Open Measurement aims to show advertisers where spend actually works \u2014 another push to grade media on outcomes, not impressions."
-    },
-    {
-     "title": "Google expands AI search click data to publishers globally",
-     "url": "https://digiday.com/media/google-expands-ai-search-click-data-to-publishers-globally/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "Google is giving publishers worldwide more AI search click data as their traffic dries up \u2014 transparency arriving after the damage."
-    },
-    {
-     "title": "Ad Tech Briefing: CTV ad costs rose nearly 20% in Q3 after adjusting for quality",
-     "url": "https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "CTV ad costs rose nearly 20% in Q3 after adjusting for quality \u2014 streaming TV is no longer the cheap reach play."
-    },
-    {
-     "title": "As brands chase cheaper ads, AI celebrity clones move from experiment to repeatable playbook",
-     "url": "https://digiday.com/podcasts/as-brands-chase-cheaper-ads-ai-celebrity-clones-move-from-experiment-to-repeatable-playbook/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "AI celebrity clones are moving from experiment to repeatable playbook as brands chase cheaper ads \u2014 likeness rights are the next fight."
-    },
-    {
-     "title": "Skims hires familiar face for first CMO as brand scales globally",
-     "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
-     "source": "Marketing Dive",
-     "take": "Skims named its first CMO as it scales globally \u2014 the brand is building a real marketing org behind the hype."
-    },
-    {
-     "title": "Fuse Media Acquires mit\u00fa, Adding Social Reach to Its Streaming Business",
-     "url": "https://www.adweek.com/media/fuse-media-acquires-mitu/",
+     "title": "Inside the 900-Person, Year-Round Effort to Top Spotify Wrapped Again",
+     "url": "https://www.adweek.com/creativity/inside-the-900-person-year-round-effort-to-top-spotify-wrapped-again/",
      "source": "Adweek",
-     "take": "Fuse Media bought mit\u00fa, adding social reach to its streaming business and betting on Latino audiences as growth, not a niche."
+     "take": "900 people work year-round on Wrapped \u2014 Adweek goes inside the machine behind marketing's most copied moment."
     },
     {
-     "title": "The epic KFC Dune 3 campaign spices up tired brand collaborations",
-     "url": "https://www.creativebloq.com/news/the-epic-kfc-dune-3-campaign-spices-up-tired-brand-collaborations",
+     "title": "OpenAI hasn\u2019t ruled out ads in \u2018dots\u2019, its always-on AI assistant",
+     "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "source": "Digiday",
+     "take": "OpenAI has not ruled out ads inside Dots, its always-on assistant \u2014 the next premium ad surface may talk back."
+    },
+    {
+     "title": "With Super Bowl 61, Disney builds new template for tentpole advertising",
+     "url": "https://www.marketingdive.com/news/with-super-bowl-61-disney-builds-new-template-for-tentpole-advertising/876080/",
+     "source": "Marketing Dive",
+     "take": "Disney is rebuilding the Super Bowl ad playbook around Super Bowl 61 \u2014 tentpole buying is becoming a package, not a spot."
+    },
+    {
+     "title": "'Slopaganda': Oxford's word of the year puts a name on 2026's shocking AI advertising trend",
+     "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
      "source": "Creative Bloq",
-     "take": "KFC's Dune 3 tie-in is the rare brand collab that actually fits the product \u2014 spice jokes write themselves, and the campaign knows it."
+     "take": "'Slopaganda' is Oxford's word of the year \u2014 2026's AI ad flood finally has a name, and it is not flattering."
+    },
+    {
+     "title": "Pantone's colour of the year looks extremely familiar... lazy, or genius?",
+     "url": "https://www.creativebloq.com/news/last-year-pantones-colour-of-the-year-wasnt-a-colour-this-year-its-not-a-new-colour-whats-going-on",
+     "source": "Creative Bloq",
+     "take": "Pantone's colour of the year looks very familiar \u2014 lazy or genius, the choice is built to be argued about."
     }
    ]
   },
@@ -106,40 +82,34 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Pacers get emotional lift with return of Haliburton, beat Cavs",
+     "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
+     "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
+     "source": "ESPN NBA",
+     "take": "New power rankings reset the 1-30 order, with every team's biggest weakness named alongside its rank."
+    },
+    {
+     "title": "Lakers' Doncic believes his red-hot start to season is 'very sustainable'",
+     "url": "https://www.espn.com/nba/story/_/id/50655112/lakers-doncic-believes-torrid-start-very-sustainable",
+     "source": "ESPN NBA",
+     "take": "Luka Don\u010di\u0107 calls his red-hot start 'very sustainable' \u2014 the Lakers' ceiling rides on whether he is right."
+    },
+    {
+     "title": "Pacers get emotional lift with return of Haliburton, who plays 1st half in win",
      "url": "https://www.espn.com/nba/story/_/id/50659339/tyrese-haliburton-returns-pacers-win-vs-cavs",
      "source": "ESPN NBA",
-     "take": "Haliburton returned and the Pacers beat the Cavs \u2014 an emotional lift Indiana badly needed, in the result and the locker room."
+     "take": "Tyrese Haliburton returned for the Pacers and played the first half in a win over the Cavs \u2014 an emotional lift Indiana needed."
     },
     {
-     "title": "Mavericks reverse plans, will build new arena in downtown Dallas",
-     "url": "https://www.espn.com/nba/story/_/id/50659018/mavericks-reverse-plans-build-new-arena-downtown-dallas",
+     "title": "Five NBA blockbusters that shouldn't wait for February",
+     "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
      "source": "ESPN NBA",
-     "take": "Dallas reversed course and will build its new arena downtown after all \u2014 a major civic about-face for the Mavs."
+     "take": "Five blockbuster trades ESPN says should not wait for February \u2014 Davis, Zion and Embiid headline the list."
     },
     {
-     "title": "In hopes of limiting injuries, Silver 'open-minded' to shortening NBA games",
-     "url": "https://www.espn.com/nba/story/_/id/50648576/adam-silver-open-minded-shortening-length-nba-games",
+     "title": "\ud83c\udfc6 Cup bracket: The field is set for the Knockout Rounds",
+     "url": "https://www.espn.com/nba/in-season-tournament/bracket",
      "source": "ESPN NBA",
-     "take": "Adam Silver says he's open-minded about shortening games to limit injuries \u2014 load management may finally change the product itself."
-    },
-    {
-     "title": "Why Wemby might be the greatest defender the NBA has ever seen",
-     "url": "https://www.espn.com/nba/story/_/id/50598680/victor-wembanyama-defense-best-ever-spurs",
-     "source": "ESPN NBA",
-     "take": "The case for Wembanyama as possibly the greatest defender ever is being made seriously now \u2014 his rim deterrence warps whole offenses."
-    },
-    {
-     "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
-     "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
-     "source": "CBS Sports NBA",
-     "take": "Miami will host the 2028 All-Star Weekend, its first since 1990 \u2014 a long wait ends for one of the league's showcase cities."
-    },
-    {
-     "title": "How Trail Blazers parlayed Damian Lillard, Jrue Holiday into becoming surprise contender in West",
-     "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-jrue-holiday-western-conference-contender/",
-     "source": "CBS Sports NBA",
-     "take": "Portland turned the Lillard and Holiday trades into a surprise Western contender \u2014 the rebuild everyone questioned is ahead of schedule."
+     "take": "The NBA Cup knockout field is set \u2014 the in-season tournament now turns single-elimination."
     }
    ]
   },
@@ -147,40 +117,34 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "MLB to lock out players amid owners' push for salary cap: Inside the 10th work stoppage in league history",
+     "title": "MLB locks out players amid owners' push for salary cap: Inside the 10th work stoppage in league history",
      "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/",
      "source": "CBS Sports MLB",
-     "take": "The lockout is official: owners shut the game down in their push for a salary cap \u2014 baseball's 10th work stoppage, with the 2027 season at risk."
+     "take": "MLB locked out the players as owners push for a salary cap \u2014 the league's 10th work stoppage, with the 2027 season at risk."
     },
     {
-     "title": "Jarren Duran trade grades: Padres make buy-low addition that could reap benefits; Red Sox finally move on",
-     "url": "https://www.cbssports.com/mlb/news/jarren-duran-trade-grades-padres-red-sox/",
+     "title": "MLB Lockout 101: Everything to know about baseball's work stoppage as owners lock players out",
+     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-logistics-cba-negotiations-free-agency-2027-season/",
      "source": "CBS Sports MLB",
-     "take": "Boston finally moved Jarren Duran to San Diego; the Padres bought low on a player who could pay off big, per CBS's grades."
+     "take": "Lockout 101: what shut down, what can still happen, and why the salary cap is the fight underneath everything."
     },
     {
      "title": "Dodgers add Clay Holmes on two-year, $34 million contract after sitting out race for top pitchers",
      "url": "https://www.cbssports.com/mlb/news/dodgers-clay-holmes-free-agency-contract/",
      "source": "CBS Sports MLB",
-     "take": "The Dodgers added Clay Holmes on a two-year, $34M deal after sitting out the race for top pitchers \u2014 depth over splash, again."
+     "take": "The Dodgers added Clay Holmes on two years and $34M \u2014 a quiet bullpen move while bigger names sat out the top-pitcher race."
     },
     {
-     "title": "Yankees add Luis Arraez on three-year, $45 million deal: What that means for New York's infield alignment",
-     "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/",
+     "title": "Jarren Duran trade grades: Padres make buy-low addition that could reap benefits; Red Sox finally move on",
+     "url": "https://www.cbssports.com/mlb/news/jarren-duran-trade-grades-padres-red-sox/",
      "source": "CBS Sports MLB",
-     "take": "The Yankees signed Luis Arraez for three years and $45M \u2014 elite contact skill, and a real question about where he fits in the infield."
+     "take": "Jarren Duran heads to San Diego in a buy-low bet for the Padres; Boston finally moves on. Grades inside."
     },
     {
-     "title": "Phillies add Gleyber Torres on $12 million contract: What that could mean for Aidan Miller, Trea Turner, more",
-     "url": "https://www.cbssports.com/mlb/news/phillies-gleyber-torres-free-agency-contract-infield-aidan-miller-trea-turner/",
-     "source": "CBS Sports MLB",
-     "take": "Philadelphia added Gleyber Torres for $12M, a move that could ripple through Aidan Miller's path and Trea Turner's role."
-    },
-    {
-     "title": "2026-27 MLB free agent tracker: Frenzy continues for Dodgers, Phillies, more as lockout nears",
+     "title": "2026-27 MLB free agent tracker: Who's left on the market as lockout shuts down offseason",
      "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
      "source": "CBS Sports MLB",
-     "take": "The free-agent frenzy ran right up to the lockout deadline \u2014 CBS's tracker has every late deal the freeze now pauses."
+     "take": "The lockout freezes the offseason \u2014 this tracker shows which free agents were still unsigned when the doors closed."
     }
    ]
   },
@@ -188,46 +152,40 @@
    "name": "National",
    "stories": [
     {
-     "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-     "source": "Guardian US",
-     "take": "Warren Buffett has died at 96 \u2014 the end of the most consequential investing career in American history, and of Berkshire's defining era."
-    },
-    {
-     "title": "House passes second Epstein files transparency bill",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
-     "source": "Guardian US",
-     "take": "The House passed a second Epstein files transparency bill \u2014 pressure to release the full records keeps building from both parties."
-    },
-    {
-     "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-     "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+     "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
      "source": "NPR News",
-     "take": "The House sent the sweeping permitting overhaul to Trump's desk, splitting environmentalists \u2014 the biggest energy-permitting rewrite in decades is one signature away."
+     "take": "The Supreme Court took up AR-15-style weapons bans \u2014 the latest test of how far the Second Amendment reaches."
     },
     {
-     "title": "Pentagon says China recently tested space weapon in Earth\u2019s orbit",
-     "url": "https://www.theguardian.com/world/2026/dec/02/china-space-weapons-test-pentagon-trump",
-     "source": "Guardian US",
-     "take": "The Pentagon says China recently tested a space weapon in orbit \u2014 the orbital arms race is no longer theoretical."
-    },
-    {
-     "title": "Young people furious after Democrats pick Schumer as majority leader: \u2018A vote for the status quo\u2019",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
-     "source": "Guardian US",
-     "take": "Young Democrats are furious the party picked Schumer as majority leader, calling it a vote for the status quo \u2014 the generational fight is out in the open."
-    },
-    {
-     "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
-     "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
+     "title": "House overwhelmingly passes bill to compel the release of more Epstein records",
+     "url": "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records",
      "source": "PBS NewsHour",
-     "take": "The Supreme Court will weigh whether AR-15 bans violate the Second Amendment \u2014 the biggest gun-rights case in years is on the docket."
+     "take": "The House overwhelmingly passed a bill to force release of more Epstein records \u2014 pressure is now on the next step."
     },
     {
-     "title": "WATCH: Vance tells GOP to 'stop licking our wounds' after losses and address economic insecurity",
-     "url": "https://www.pbs.org/newshour/politics/watch-vance-tells-gop-to-stop-licking-our-wounds-after-losses-and-address-economic-insecurity",
+     "title": "WATCH: House passes sweeping energy and permitting reform bill",
+     "url": "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects",
      "source": "PBS NewsHour",
-     "take": "Vance told Republicans to stop licking their wounds after election losses and address economic insecurity \u2014 the GOP's internal argument, said out loud."
+     "take": "The House passed a sweeping energy and permitting overhaul \u2014 the largest rewrite of those rules in the clean-energy era."
+    },
+    {
+     "title": "Warren Buffett, billionaire philanthropist and longtime head of Berkshire Hathaway, dies at 96",
+     "url": "https://www.pbs.org/newshour/nation/warren-buffett-billionaire-philanthropist-and-longtime-head-of-berkshire-hathaway-dies-at-96",
+     "source": "PBS NewsHour",
+     "take": "Warren Buffett died at 96 \u2014 the Berkshire Hathaway chief leaves a investing record no successor can replicate."
+    },
+    {
+     "title": "The U.S. faces likely population loss for first time in nation's history",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+     "source": "NPR News",
+     "take": "The U.S. faces likely population loss for the first time in its history, driven by immigration policy \u2014 a demographic turning point."
+    },
+    {
+     "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+     "source": "NPR News",
+     "take": "A proposed USDA rule could cut 6 million people off SNAP \u2014 NPR traces it to a years-long eligibility fight."
     }
    ]
   },
@@ -235,112 +193,47 @@
    "name": "California",
    "stories": [
     {
+     "title": "Storm slams Southern California with flooding, mudflows as rising waters force multiple rescues",
+     "url": "https://www.latimes.com/california/story/2026-12-02/socal-superstorm-rain",
+     "source": "LA Times California",
+     "take": "A massive storm slammed Southern California with flooding and mudflows, forcing rescues as waters rose."
+    },
+    {
      "title": "Ventura County reeling from 10 inches of rain, flooding, overflowing sewage, possible fatality",
      "url": "https://www.latimes.com/california/story/2026-12-01/ventura-county-reeling-amid-deluge-overflowing-sewage-possible-fatality",
      "source": "LA Times California",
-     "take": "Ventura County took 10 inches of rain with flooding, overflowing sewage and a possible fatality \u2014 the storm's worst damage is coming into focus."
+     "take": "Ventura County took 10 inches of rain \u2014 flooding, overflowing sewage and a possible fatality in the deluge."
     },
     {
-     "title": "Most schools plan to open Wednesday after storm forced many campus closures",
-     "url": "https://www.latimes.com/california/story/2026-12-01/most-southern-california-schools-plan-to-reopen-after-rainstorm",
-     "source": "LA Times California",
-     "take": "Most schools plan to reopen Wednesday after storm closures \u2014 the region starts digging out, with campuses first."
-    },
-    {
-     "title": "More failures found in L.A.'s response to 2025 fires, per state auditors",
-     "url": "https://www.latimes.com/california/story/2026-12-01/more-failures-found-in-l-a-s-response-to-2025-fires-per-state-auditors",
-     "source": "LA Times California",
-     "take": "State auditors found more failures in L.A.'s response to the 2025 fires \u2014 the post-mortem keeps getting worse for city leadership."
-    },
-    {
-     "title": "John Wayne's name to be stripped from Orange County's airport",
-     "url": "https://www.latimes.com/california/story/2026-12-01/john-waynes-name-to-be-stripped-from-orange-countys-airport",
-     "source": "LA Times California",
-     "take": "John Wayne's name will be stripped from Orange County's airport over his racist remarks \u2014 a decades-old fight finally settled by officials."
+     "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+     "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+     "source": "Ars Technica",
+     "take": "Amazon agreed to stop dumping hazardous waste in California and pay $20M in fines."
     },
     {
      "title": "Newsom plans executive order to fast-track AI safety laws \u2014 before they pass",
      "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "Newsom plans an executive order to fast-track AI safety laws before they even pass \u2014 California is done waiting on its own legislature for AI rules."
+     "take": "Newsom plans an executive order to fast-track AI safety laws before they pass \u2014 California moves first, again."
     },
     {
-     "title": "Storms bringing danger to SoCal's homeless population: 'I'm just battening down the hatches'",
-     "url": "https://www.latimes.com/california/story/2026-12-01/storms-bringing-danger-to-socals-homeless-population-im-just-battening-down-hatches",
+     "title": "Gas market manipulation cost Californians millions, state lawsuit alleges",
+     "url": "https://calmatters.org/environment/2026/12/california-sues-pilot-gas-prices/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "California sued over alleged gas-market manipulation that cost drivers millions \u2014 the Pilot case puts pricing under oath."
+    },
+    {
+     "title": "More failures found in L.A.'s response to 2025 fires, per state auditors",
+     "url": "https://www.latimes.com/california/story/2026-12-01/more-failures-found-in-l-a-s-response-to-2025-fires-per-state-auditors",
      "source": "LA Times California",
-     "take": "The storm is most dangerous for SoCal's homeless population, with people battening down in encampments as flood risk rises."
-    },
-    {
-     "title": "California's biggest water agencies sue to challenge plan for central water hub",
-     "url": "https://www.latimes.com/environment/story/2026-12-01/california-water-agencies-delta-plan",
-     "source": "LA Times California",
-     "take": "California's biggest water agencies are suing over the state's central water hub plan \u2014 the water wars are back in court."
-    }
-   ]
-  },
-  {
-   "name": "\ud83c\udf99\ufe0f Podcasts",
-   "stories": [
-    {
-     "title": "Warren Buffett Is Dead at 96",
-     "url": "https://www.wsj.com/podcasts/whats-news",
-     "source": "WSJ What's News",
-     "take": "A career retrospective: Buffett took over a struggling textile firm in 1965 at age 34 and ran Berkshire Hathaway for 60 years \u2022 Zweig's summary of the philosophy: rigid about never overpaying or dealing with people he couldn't trust, yet flexible about what he'd buy \u2014 Munger called him a 'learning machine' \u2022 He stepped down at 94 in favor of Greg Abel after finally feeling his age; Munger, who died in 2023 at 99, was 'the architect' of today's Berkshire \u2022 Co-created the Giving Pledge in 2010 so his children wouldn't be multi-billionaires"
-    },
-    {
-     "title": "Instant Reaction: Warren Buffett Dies at Age 96",
-     "url": "https://podcasts.apple.com/us/podcast/instant-reaction-warren-buffett-dies-at-age-96/id326301337?i=1000805158722&uo=4",
-     "source": "Bloomberg Intelligence",
-     "take": "Bloomberg's instant reaction to Buffett's death at 96 in Omaha: the 'Oracle of Omaha' built Berkshire from a textile firm into a sprawling conglomerate \u2022 Obituary co-author Noah Buhayar: Buffett wanted to be remembered as a teacher, and millions hung on his words \u2022 Boldest crisis moves: $5 billion into Goldman Sachs in September 2008, about $5 billion into Bank of America in 2011, and Burlington Northern Santa Fe as an 'all-in bet on the U.S. economy' \u2022 He led by example on the Giving Pledge; his Berkshire shares go to philanthropy, stewarded by his three children"
-    },
-    {
-     "title": "Schumer Survives Leadership Challenge From the Left",
-     "url": "https://www.wsj.com/podcasts/whats-news",
-     "source": "WSJ What's News",
-     "take": "Schumer beat Maryland's Chris Van Hollen 38 to 12 in a secret-ballot leadership vote \u2014 re-elected, but on notice from a rising generation of Democrats \u2022 Jensen Huang told House lawmakers he did not believe he passed sensitive information to Alice Huang or that she was a Chinese intelligence asset \u2022 Parents in eight states sued Google, arguing it forces kids onto its AI tools through school Chromebooks \u2022 Markets: Nasdaq up 1.3%, Bitcoin back above $60,000, crude up 4.8% to almost $95 after Iranian attacks on shipping in the Strait of Hormuz"
-    },
-    {
-     "title": "How states may make voting easier",
-     "url": "https://podcasts.apple.com/us/podcast/how-states-may-make-voting-easier/id1057255460?i=1000805127212&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "The answer: new Democratic-trifecta states could add online registration (Texas, New Hampshire), same-day and automatic registration (Arizona), standardized ballot curing plus repeal of Pennsylvania's handwritten-date rule, mail-ballot pre-processing (Pennsylvania, Wisconsin, New Hampshire, Nevada), and state voting rights acts (Michigan) \u2022 Changes are most likely where Democrats won trifectas and could be in place for 2028 \u2022 After secretary-of-state flips, Democrats will oversee voting in every presidential swing state except North Carolina in 2028"
-    },
-    {
-     "title": "How new pharmacy benefit manager rules could lower drug prices",
-     "url": "https://podcasts.apple.com/us/podcast/how-new-pharmacy-benefit-manager-rules-could-lower/id201853034?i=1000805152952&uo=4",
-     "source": "Marketplace",
-     "take": "The answer: new federal rules force pharmacy benefit managers to disclose, per drug, how much they pay the pharmacy versus how much they charge the employer \u2014 ending secret spread pricing; the Labor Department estimates $22 billion saved over a decade \u2022 Transparency is expected to push employers toward flat-fee PBMs, and CVS Caremark and Express Scripts already agreed to drop spread pricing in FTC settlements \u2022 Also: a stuck JOLTS labor market where openings, hiring and quits barely moved, and Brookings finds negative net migration shrinks the break-even for job growth"
-    },
-    {
-     "title": "Where today's storm hit hardest, CA's Eaton and Palisades Fires report released, OC says 'No way, John Wayne' in airport name \u2014 Evening Edition",
-     "url": "https://podcasts.apple.com/us/podcast/where-todays-storm-hit-hardest-cas-eaton-and/id1508035189?i=1000805165361&uo=4",
-     "source": "The LA Report",
-     "take": "Rescues: six people and two dogs pulled from floodwater near the Santa Clara River in Santa Clarita, and two people from a semi-truck that went off the 210 in Sunland-Tujunga \u2022 The State Auditor's Eaton and Palisades fires report echoes earlier reviews \u2014 delayed and missing evacuation alerts and poor communication between agencies \u2022 Orange County supervisors voted 3 to 2 to rename John Wayne Airport as Orange County Airport \u2022 A flood watch for the whole region runs until 10 p.m. tonight, with a weaker follow-up storm due Thursday or Friday"
-    },
-    {
-     "title": "SoCal's historic storm driven by El Ni\u00f1o, LA County umbrella drive, Studying landslide risk\u2014 Afternoon Edition",
-     "url": "https://podcasts.apple.com/us/podcast/socals-historic-storm-driven-by-el-ni%C3%B1o-la-county/id1508035189?i=1000805130323&uo=4",
-     "source": "The LA Report",
-     "take": "The El Ni\u00f1o-driven storm dropped 2 to 5 inches of rain \u2014 up to 7 in places \u2014 across western L.A. and eastern Ventura counties, with more than 500 properties under evacuation orders, including burn scars \u2022 LA County is running an umbrella and rain-gear drive in Lancaster through December 30 \u2022 A UCSB-linked 'Cohesion' model aims to better predict landslide damage and how far debris will travel \u2022 King tides add coastal flooding risk on top of the rain"
-    },
-    {
-     "title": "Shaking and soaked: LA's wild week of disasters",
-     "url": "https://podcasts.apple.com/us/podcast/shaking-and-soaked-las-wild-week-of-disasters/id807752117?i=1000805153386&uo=4",
-     "source": "Press Play with Madeleine Brand",
-     "take": "USC geologist James Dolan on Saturday's magnitude 5 quake: it came from a splay of the Palos Verdes fault, a full rupture of which could exceed magnitude 7.5 \u2014 and the faults under metro L.A., not just the San Andreas, are the real risk after a seismic quiet period of 1,000 to 1,500 years \u2022 Peter Beinart on Gadi Eisenkot's coalition deal to oust Netanyahu, and why Schumer's re-election signals limited change in U.S. policy toward Israel \u2022 Composer Michael Abels, of Get Out fame, on being one of nine composers 'cast' by Tony Gilroy for the new film Behemoth"
-    },
-    {
-     "title": "Xbox Blade Game Might Be Saved! - Kinda Funny Games Daily 12.01.26",
-     "url": "https://podcasts.apple.com/us/podcast/xbox-blade-game-might-be-saved-kinda-funny-games-daily/id1247343210?i=1000805124927&uo=4",
-     "source": "Kinda Funny Games Daily",
-     "take": "Microsoft is close to divesting Arkane Lyon \u2014 not via Ubisoft \u2014 in a deal that would let the studio finish Blade, now pushed to 2028 and still launching day one on Game Pass \u2022 Arkane's unionised workers say Microsoft froze hiring for 19 months, then cited the resulting delays and cost as reason to close the studio \u2022 Kirby and the World Beyond is dated March 4, 2027 on Switch 2 \u2014 $70 digital, $80 physical on a game-key card \u2022 Valve cancelled February's Steam Next Fest as it struggles with a glut of submissions, many rapidly made with generative AI"
+     "take": "State auditors found more failures in L.A.'s response to the 2025 fires \u2014 the post-mortem keeps getting worse."
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-01T20:42:55.072016-08:00",
+  "fetched_at": "2026-12-02T09:05:52.209881-08:00",
   "dates": [
    "2025-12-02",
    "2025-12-03",
@@ -930,8 +823,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       362.55,
@@ -1011,8 +903,7 @@
       364.77,
       364.97,
       364.5,
-      364.5,
-      364.42
+      364.5
      ]
     },
     "dayHigh": 365.02,
@@ -1355,8 +1246,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       735.21,
@@ -1436,8 +1326,7 @@
       739.69,
       740.07,
       739.19,
-      739.14,
-      739.05
+      739.14
      ]
     },
     "dayHigh": 740.24,
@@ -1780,8 +1669,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       660.43,
@@ -1861,7 +1749,6 @@
       670.45,
       670.79,
       670.04,
-      670.01,
       670.01
      ]
     },
@@ -2205,8 +2092,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       350.32,
@@ -2286,8 +2172,7 @@
       351.12,
       351.24,
       351.49,
-      351.21,
-      351.19
+      351.21
      ]
     },
     "dayHigh": 351.72,
@@ -2630,8 +2515,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       157.76,
@@ -2711,8 +2595,7 @@
       157.1,
       157.24,
       156.73,
-      156.63,
-      156.67
+      156.63
      ]
     },
     "dayHigh": 159.98,

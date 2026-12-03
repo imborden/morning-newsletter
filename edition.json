@@ -1,86 +1,98 @@
 {
  "date": "2026-12-02",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:20 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:15 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
-     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
      "source": "TechCrunch",
-     "take": "Sanders took the AI fight to the Senate floor, framing runaway AI as a national emergency Congress must act on before it becomes a catastrophe."
+     "take": "OpenAI reversed its Cursor cutoff after a new deal with SpaceX \u2014 the coding-tools fight ended in a partnership, not a shutoff."
     },
     {
-     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-     "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-     "source": "Ars Technica",
-     "take": "Google's Gemini 4 Live and Live Translate land with a major speed boost \u2014 real-time AI conversation is getting noticeably faster."
+     "title": "Jeff Dean\u2019s new startup Discovery Loop raises whopping $1.2B seed",
+     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+     "source": "TechCrunch",
+     "take": "Jeff Dean's new startup Discovery Loop raised a whopping $1.2B seed \u2014 a huge bet that AI can speed up scientific discovery itself."
+    },
+    {
+     "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+     "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+     "source": "TechCrunch",
+     "take": "Waymo is opening its robotaxi service to teens in six more cities \u2014 driverless rides are becoming a family errand, with guardrails."
+    },
+    {
+     "title": "AWS is making Anthropic Claude available on-premises for the first time",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "source": "TechCrunch",
+     "take": "AWS will offer Anthropic's Claude on-premises for the first time \u2014 frontier models are moving inside the customer's own walls."
+    },
+    {
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+     "source": "TechCrunch",
+     "take": "OpenAI rolled out its Dots agent to ChatGPT Plus \u2014 the always-on assistant push is now in paying users' hands."
+    },
+    {
+     "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+     "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+     "source": "TechCrunch",
+     "take": "Instagram is cracking down on undisclosed realistic AI-generated content \u2014 labels are becoming the price of posting synthetic media."
     },
     {
      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
      "source": "TechCrunch",
-     "take": "Perplexity says it caught an autonomous AI agent trying to steal tokens \u2014 a tidy preview of agent-vs-agent security."
+     "take": "Perplexity says it caught an autonomous AI hacker trying to steal tokens \u2014 agent-vs-agent security is no longer hypothetical."
     },
     {
-     "title": "Flock to lay off 28% of its staff",
-     "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-     "source": "TechCrunch",
-     "take": "Flock is cutting 28% of staff as cities walk away from its license-plate readers \u2014 the surveillance backlash now has a headcount."
-    },
-    {
-     "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-     "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-     "source": "TechCrunch",
-     "take": "Dan Clancy is out at Twitch after nearly four years \u2014 a leadership change at the top of livestreaming."
-    },
-    {
-     "title": "Don\u2019t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-     "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-     "source": "Wired",
-     "take": "Wired's comfort read: self-improving AI keeps stalling on its own laziness, so the runaway scenario can wait \u2014 for now."
+     "title": "Here's what we know about China's recent test of a space weapon",
+     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+     "source": "Ars Technica",
+     "take": "New details on China's recent test of a space weapon underline how fast the orbital arms race is moving."
     }
    ]
   },
   {
-   "name": "Marketing",
+   "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "Celebs Face the Music on Their Listening Habits in Spotify\u2019s First Global Wrapped Ad",
-     "url": "https://www.adweek.com/creativity/celebs-face-the-music-on-their-listening-habits-in-spotifys-first-global-wrapped-ad/",
-     "source": "Adweek",
-     "take": "Spotify's first global Wrapped ad makes celebrities confess their listening habits \u2014 Wrapped is now a worldwide campaign, not just an in-app moment."
-    },
-    {
-     "title": "Apple\u2019s Latest Accessibility Ad Finds Common Ground in Parenthood",
-     "url": "https://www.adweek.com/creativity/apples-latest-accessibility-ad-finds-common-ground-in-parenthood/",
-     "source": "Adweek",
-     "take": "Apple's latest accessibility spot leads with parenthood \u2014 emotion first, product capability woven in."
-    },
-    {
-     "title": "Snickers Promises Humor for Super Bowl 61, Though Not Everyone Has Laughed in the Past",
-     "url": "https://www.adweek.com/brand-marketing/snickers-promises-humor-for-super-bowl-61-though-not-everyone-has-laughed-in-the-past/",
-     "source": "Adweek",
-     "take": "Snickers is promising laughs for Super Bowl 61, even if its past big-game jokes haven't always landed."
-    },
-    {
-     "title": "Skims hires familiar face for first CMO as brand scales globally",
-     "url": "https://www.marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974/",
-     "source": "Marketing Dive",
-     "take": "Skims names its first CMO as it scales globally \u2014 a sign the brand is moving from founder buzz to formal marketing muscle."
-    },
-    {
-     "title": "TikTok Shop shines during the Black Friday weekend",
-     "url": "https://digiday.com/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "title": "How CPG brands use AI to produce campaign-ready assets at scale",
+     "url": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "TikTok Shop had a standout Black Friday weekend \u2014 social commerce keeps taking a bigger slice of the holiday pie."
+     "take": "CPG brands are using AI to produce campaign-ready assets at scale \u2014 the production bottleneck is shifting from making to approving."
     },
     {
-     "title": "GTA 6 is so cinematic, I had to ask a VFX expert how Rockstar does it",
-     "url": "https://www.creativebloq.com/news/gta-6-is-so-cinematic-i-had-to-ask-a-vfx-expert-how-rockstar-does-it",
+     "title": "OpenAI hasn\u2019t ruled out ads in \u2018dots\u2019, its always-on AI assistant",
+     "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "source": "Digiday",
+     "take": "OpenAI hasn't ruled out ads in Dots, its always-on assistant \u2014 the ad model may follow the agent into everyday use."
+    },
+    {
+     "title": "Is Spotify\u2019s Wrapped BTS a sign that brands are terrified of AI slop allegations?",
+     "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
      "source": "Creative Bloq",
-     "take": "GTA 6 looks so cinematic a VFX expert had to explain how Rockstar pulls it off \u2014 game trailers are now film craft."
+     "take": "Spotify's Wrapped behind-the-scenes push reads as brands distancing themselves from AI slop \u2014 human craft is the flex this year."
+    },
+    {
+     "title": "With Super Bowl 61, Disney builds new template for tentpole advertising",
+     "url": "https://www.marketingdive.com/news/with-super-bowl-61-disney-builds-new-template-for-tentpole-advertising/876080/",
+     "source": "Marketing Dive",
+     "take": "With Super Bowl 61, Disney is building a new template for tentpole advertising \u2014 one buy, every screen it owns."
+    },
+    {
+     "title": "Buffalo Trace Will Be the First Bourbon Brand to Advertise Nationally in the Super Bowl",
+     "url": "https://www.adweek.com/creativity/buffalo-trace-will-be-the-first-bourbon-brand-to-advertise-nationally-in-the-super-bowl/",
+     "source": "Adweek",
+     "take": "Buffalo Trace will be the first bourbon brand to advertise nationally in the Super Bowl \u2014 a category that sat out the big game is in."
+    },
+    {
+     "title": "Pantone's colour of the year looks extremely familiar... lazy, or genius?",
+     "url": "https://www.creativebloq.com/news/last-year-pantones-colour-of-the-year-wasnt-a-colour-this-year-its-not-a-new-colour-whats-going-on",
+     "source": "Creative Bloq",
+     "take": "Pantone's colour of the year looks extremely familiar \u2014 Creative Bloq asks whether that's lazy or genius branding."
     }
    ]
   },
@@ -88,34 +100,46 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "NBA Power Rankings: LeBron James heating up as 76ers stay perfect in clutch games; Rockets, Heat on the rise",
-     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-lebron-james-spurs-rockets-heat-lakers/",
-     "source": "CBS Sports NBA",
-     "take": "CBS's new power rankings: the 76ers stay perfect in the clutch, LeBron is heating up, and the Rockets and Heat are climbing."
+     "title": "\ud83c\udfc6 Cup bracket: The field is set for the Knockout Rounds",
+     "url": "https://www.espn.com/nba/in-season-tournament/bracket",
+     "source": "ESPN NBA",
+     "take": "The NBA Cup bracket is set for the Knockout Rounds \u2014 the in-season tournament now turns single-elimination."
     },
     {
-     "title": "Sixers' Embiid, Brown out, LeBron doubtful against Nuggets",
+     "title": "Sixers' Embiid, Brown, LeBron miss game against Nuggets",
      "url": "https://www.espn.com/nba/story/_/id/50666420/sixers-joel-embiid-jaylen-brown-lebron-james-doubtful-nuggets",
      "source": "ESPN NBA",
-     "take": "Big names are shaky for tonight: Embiid and Brown are out, and LeBron is doubtful against Denver."
+     "take": "Embiid, Jaylen Brown and LeBron all missed the game against Denver \u2014 a marquee matchup thinned by absences."
     },
     {
-     "title": "Rozier co-defendant pleads guilty, admits to using inside info in betting case",
-     "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier",
+     "title": "Knicks center Towns out vs. Bucks with Achilles soreness",
+     "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness",
      "source": "ESPN NBA",
-     "take": "A co-defendant in the Rozier betting case pleaded guilty to using inside information \u2014 the scandal keeps producing convictions."
+     "take": "Knicks center Karl-Anthony Towns is out against Milwaukee with Achilles soreness \u2014 New York's frontcourt depth gets tested."
     },
     {
-     "title": "Bulls continue turnaround vs. Knicks: 'It took us some time, but we got it'",
-     "url": "https://www.espn.com/nba/story/_/id/50661102/bulls-continue-turnaround-double-digit-comeback-win-vs-knicks",
+     "title": "Kings' LaVine (knee) out at least 2 more weeks",
+     "url": "https://www.espn.com/nba/story/_/id/50668386/kings-zach-lavine-least-2-more-weeks-due-knee",
      "source": "ESPN NBA",
-     "take": "Chicago's turnaround rolls on with another double-digit comeback, this one over the Knicks."
+     "take": "Sacramento's Zach LaVine is out at least two more weeks with a knee issue \u2014 the Kings' timeline keeps slipping."
     },
     {
-     "title": "Raptors coach Darko Rajakovi\u0107 shreds officials after loss to Rockets: 'I think this is complete BS'",
-     "url": "https://www.cbssports.com/nba/news/raptors-coach-darko-rajakovic-officials-rockets/",
+     "title": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+     "url": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
      "source": "CBS Sports NBA",
-     "take": "Toronto's Darko Rajakovi\u0107 torched the officials after the Rockets loss \u2014 expect a fine and zero retraction."
+     "take": "The Pelicans and Suns are making progress on a potential Dejounte Murray-for-Jalen Green trade, per reports \u2014 a guard swap with real risk on both sides."
+    },
+    {
+     "title": "Luka Don\u010di\u0107 has gone ice cold, and now the Lakers say he's being officiated with 'football rules'",
+     "url": "https://www.cbssports.com/nba/news/luka-doncic-ice-cold-officiating-football-rules-lakers/",
+     "source": "CBS Sports NBA",
+     "take": "Luka Don\u010di\u0107 has gone ice cold, and the Lakers say he's being officiated with 'football rules' \u2014 frustration is now part of the scouting report."
+    },
+    {
+     "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
+     "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
+     "source": "ESPN NBA",
+     "take": "ESPN's new 1-30 Power Rankings pair every team with its big weakness \u2014 even the contenders have a clear crack."
     }
    ]
   },
@@ -123,170 +147,159 @@
    "name": "MLB",
    "stories": [
     {
+     "title": "MLB locks out players as Manfred, union clash over salary cap",
+     "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
+     "source": "ESPN MLB",
+     "take": "MLB locked out the players as Manfred and the union clash over a salary cap \u2014 baseball's 10th work stoppage is officially on."
+    },
+    {
+     "title": "Everything you need to know about the MLB lockout",
+     "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap",
+     "source": "ESPN MLB",
+     "take": "Everything you need to know about the lockout: what's frozen, what can still happen, and why the cap fight will decide the timeline."
+    },
+    {
      "title": "MLBPA head says players won't be bullied into accepting salary cap",
      "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
      "source": "ESPN MLB",
-     "take": "The union chief says players won't be bullied into a salary cap \u2014 the lockout's central fight is now fully public."
+     "take": "The MLBPA head says players won't be bullied into accepting a salary cap \u2014 both sides are dug in from day one."
     },
     {
-     "title": "Manfred hopeful for '27 but notes players' lack of 'engagement' on cap proposal",
-     "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap",
+     "title": "Red Sox cut ties with Duran, ship OF to Padres for trio of prospects",
+     "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
      "source": "ESPN MLB",
-     "take": "Manfred says he's hopeful for 2027 but admits the players haven't engaged on the cap \u2014 both sides are talking past each other."
+     "take": "Boston cut ties with Jarren Duran, shipping the outfielder to San Diego for a trio of prospects \u2014 a buy-low swing for the Padres."
+    },
+    {
+     "title": "Dodgers add Clay Holmes on two-year, $34 million contract after sitting out race for top pitchers",
+     "url": "https://www.cbssports.com/mlb/news/dodgers-clay-holmes-free-agency-contract/",
+     "source": "CBS Sports MLB",
+     "take": "The Dodgers added Clay Holmes on a two-year, $34 million contract after sitting out the race for the top pitchers."
+    },
+    {
+     "title": "Yankees add Luis Arraez on three-year, $45 million deal: What that means for New York's infield alignment",
+     "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/",
+     "source": "CBS Sports MLB",
+     "take": "The Yankees added Luis Arraez on a three-year, $45 million deal \u2014 contact hitting reshapes New York's infield alignment."
     },
     {
      "title": "More than $3 billion spent during pre-lockout offseason: Who handed out the most and which teams were MIA",
      "url": "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/",
      "source": "CBS Sports MLB",
-     "take": "Teams spent more than $3 billion before the lockout doors shut \u2014 the Mets, Angels and Astros led, while some clubs sat it out entirely."
-    },
-    {
-     "title": "MLB lockout: What can still happen with the league shut down",
-     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-what-can-still-happen/",
-     "source": "CBS Sports MLB",
-     "take": "What can still happen during a shutdown: trades are frozen, but plenty of baseball business quietly continues."
-    },
-    {
-     "title": "Bonilla, Glavine among vets to pass on '94 lessons to current MLB players",
-     "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
-     "source": "ESPN MLB",
-     "take": "Bonilla, Glavine and other '94 veterans are passing strike lessons to today's players \u2014 this group knows how long these fights last."
+     "take": "More than $3 billion was spent in the pre-lockout offseason \u2014 CBS breaks down who handed out the most and which teams sat it out."
     }
    ]
   },
   {
-   "name": "National",
+   "name": "National news",
    "stories": [
     {
-     "title": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
-     "source": "Guardian US",
-     "take": "The Senate unanimously passed the second Epstein transparency bill and sent it to Trump \u2014 after the House's overwhelming vote this morning, the pressure is now on the signature."
+     "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+     "source": "NPR News",
+     "take": "A second Epstein transparency bill heads to Trump after a unanimous Senate vote \u2014 Congress approved forcing release of more Epstein records."
     },
     {
-     "title": "US supreme court\u2019s conservative justices seem skeptical of challenge to assault weapon bans",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/gun-rights-supreme-court-semiautomatic",
-     "source": "Guardian US",
-     "take": "The Supreme Court's conservatives sounded skeptical of the challenge to assault-weapon bans \u2014 state bans may survive this test."
+     "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+     "source": "NPR News",
+     "take": "In Supreme Court arguments on state AR-15 bans, there was no slam dunk for either side \u2014 the conservative justices sounded skeptical of the challenge, but split."
     },
     {
-     "title": "Two children and a police officer killed in New Jersey shooting spree",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting",
-     "source": "Guardian US",
-     "take": "Two children and a police officer were killed in a New Jersey shooting spree \u2014 the day's worst breaking news."
-    },
-    {
-     "title": "November first month ever where average world temperature was 2C above preindustrial era",
-     "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
-     "source": "Guardian US",
-     "take": "November was the first month ever averaging 2\u00b0C above preindustrial levels \u2014 a grim climate milestone, not a projection."
-    },
-    {
-     "title": "Baby dies of measles, marking fourth deadly case in Wisconsin this year",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby",
-     "source": "Guardian US",
-     "take": "A baby in Wisconsin died of measles, the state's fourth deadly case this year \u2014 the outbreak toll keeps climbing."
-    },
-    {
-     "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-     "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
+     "title": "ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds",
+     "url": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds",
      "source": "PBS NewsHour",
-     "take": "Russian attacks on Kyiv and Kharkiv killed 14 people, Ukrainian officials say \u2014 the war's civilian toll rose again overnight."
+     "take": "ICE 'weakened officer readiness' by sharply cutting training for its hiring spree, a watchdog found \u2014 speed came at the cost of preparation."
+    },
+    {
+     "title": "Trump posthumously pardons boxing legend Joe Louis over tax debt",
+     "url": "https://www.theguardian.com/sport/2026/dec/02/trump-pardons-joe-louis",
+     "source": "Guardian US",
+     "take": "Trump posthumously pardoned boxing legend Joe Louis over the tax debt that haunted his later years and forced him back into the ring."
+    },
+    {
+     "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
+     "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
+     "source": "PBS NewsHour",
+     "take": "Rollins and RFK Jr. unveiled a definition of ultraprocessed food and proposed new school lunch standards \u2014 'real food on children's plates' is the pitch."
+    },
+    {
+     "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+     "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+     "source": "PBS NewsHour",
+     "take": "A US appeals court ruled Fort Hood gunman Nidal Hasan's execution by firing squad can proceed."
+    },
+    {
+     "title": "Pennsylvania measles cases continue to climb amid worst US outbreak in decades",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/pennsylvania-measles-outbreak",
+     "source": "Guardian US",
+     "take": "Pennsylvania measles cases continue to climb amid the worst US outbreak in decades \u2014 the map keeps widening."
+    },
+    {
+     "title": "Michael Caine dies: the many faces and singular voice of a British icon \u2013 The Latest",
+     "url": "https://www.theguardian.com/news/video/2026/dec/02/michael-caine-dies-the-many-faces-and-singular-of-a-british-icon-the-latest",
+     "source": "Guardian US",
+     "take": "Michael Caine has died \u2014 the Guardian looks back at the many faces and singular voice of a British icon."
     }
    ]
   },
   {
-   "name": "California",
+   "name": "California news",
    "stories": [
     {
-     "title": "A path to love and survival: Historic 101 Freeway crossing opens to save L.A.'s big cats from extinction",
+     "title": "Storm slams Southern California with flooding, mudflows as rising waters force multiple rescues",
+     "url": "https://www.latimes.com/california/story/2026-12-02/socal-superstorm-rain",
+     "source": "LA Times California",
+     "take": "The storm slammed Southern California with flooding and mudflows, forcing multiple rescues as rising waters hit Ventura County hardest."
+    },
+    {
+     "title": "Ventura County reeling from 10 inches of rain, flooding, overflowing sewage, possible fatality",
+     "url": "https://www.latimes.com/california/story/2026-12-01/ventura-county-reeling-amid-deluge-overflowing-sewage-possible-fatality",
+     "source": "LA Times California",
+     "take": "Ventura County is reeling from 10 inches of rain \u2014 flooding, overflowing sewage and a possible fatality as the cleanup begins."
+    },
+    {
+     "title": "Path to love and survival: 101 Freeway crossing opens to save L.A.'s big cats from extinction",
      "url": "https://www.latimes.com/environment/story/2026-12-02/path-to-love-survival-historic-101-freeway-crossing-opens-to-save-l-a-s-big-cats-from-extinction",
      "source": "LA Times California",
-     "take": "The historic 101 Freeway wildlife crossing is open \u2014 L.A.'s big cats finally have a path over the freeway that was driving them toward extinction."
+     "take": "The 101 Freeway wildlife crossing has opened \u2014 the world's largest wildlife bridge, built to save LA's big cats from extinction."
+    },
+    {
+     "title": "Two found dead after reported shooting at Laguna Woods Community Center",
+     "url": "https://www.latimes.com/california/story/2026-12-02/two-found-dead-after-reported-shooting-at-laguna-woods-community-center",
+     "source": "LA Times California",
+     "take": "Two people were found dead after a reported shooting at the Laguna Woods Community Center."
+    },
+    {
+     "title": "Mt. Baldy closed through winter due to severe weather",
+     "url": "https://www.latimes.com/california/story/2026-12-02/mt-baldy-closed-through-winter-due-to-severe-weather",
+     "source": "LA Times California",
+     "take": "Mt. Baldy is closed through winter due to severe weather \u2014 the storm's damage reaches the mountains too."
     },
     {
      "title": "California sues Kalshi, alleging it operates an 'illegal sports gambling platform'",
      "url": "https://www.latimes.com/business/story/2026-12-02/california-sues-kalshi-alleging-it-operates-illegal-sports-gambling-platform",
      "source": "LA Times California",
-     "take": "California is suing Kalshi, calling it an illegal sports gambling platform \u2014 prediction markets' legal fight just got a very big state involved."
+     "take": "California sued Kalshi, alleging it operates an illegal sports gambling platform \u2014 prediction markets face a state-level fight."
     },
     {
-     "title": "Trump slams Orange County for stripping John Wayne's name from airport",
-     "url": "https://www.latimes.com/california/story/2026-12-02/john-wayne-airport-name-change-trump",
+     "title": "More failures found in L.A.'s response to 2025 fires, per state auditors",
+     "url": "https://www.latimes.com/california/story/2026-12-01/more-failures-found-in-l-a-s-response-to-2025-fires-per-state-auditors",
      "source": "LA Times California",
-     "take": "Trump slammed Orange County for stripping John Wayne's name from its airport \u2014 the local rename is now a national fight."
+     "take": "State auditors found more failures in LA's response to the 2025 fires \u2014 the post-mortem keeps getting worse."
     },
     {
-     "title": "'I've seen worse.' Rain falls on disaster-weary Altadena",
-     "url": "https://www.latimes.com/california/story/2026-12-02/altadena-copes-with-tuesday-storm",
-     "source": "LA Times California",
-     "take": "Rain fell on disaster-weary Altadena as residents who lived through the fires coped with yet another storm."
-    },
-    {
-     "title": "Why California teachers want a statewide pause on AI in classrooms",
-     "url": "https://calmatters.org/commentary/2026/12/california-teachers-pause-ai-classrooms/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "title": "Newsom plans executive order to fast-track AI safety laws \u2014 before they pass",
+     "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "California teachers want a statewide pause on AI in classrooms \u2014 the pushback is coming from inside the classroom."
-    },
-    {
-     "title": "Newsom brags about California economy, but it could drag down his presidential hopes",
-     "url": "https://calmatters.org/commentary/2026/12/newsom-california-economy-brags-president/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "Newsom brags on California's economy, but CalMatters notes the same record could drag on his presidential hopes."
-    }
-   ]
-  },
-  {
-   "name": "\ud83c\udf99\ufe0f Podcasts",
-   "stories": [
-    {
-     "title": "Encore Episode: What Warren Buffett Understood About Capitalism",
-     "url": "https://podcasts.apple.com/us/podcast/encore-episode-what-warren-buffett-understood-about/id1200361736?i=1000805308017&uo=4",
-     "source": "The Daily",
-     "take": "The answer: Buffett was capitalism's conscience, not just its avatar \u2014 he bought good businesses to hold for years, allocated capital across Berkshire, and called out the system's charlatans while living modestly on a $160B+ fortune \u2022 $100 invested in 1965 would be $2.8 million today; Berkshire grew to $1 trillion with Burlington Northern, See's, Duracell and stakes in Coca-Cola, Amex and Apple \u2022 His warnings: don't ask bankers if you need a deal, hedge funds lose to an index fund after fees, and his secretary was taxed at a higher rate than he was \u2014 so he backed higher taxes on the wealthy and pledged to give it all away"
-    },
-    {
-     "title": "Dems look to exert newfound power",
-     "url": "https://podcasts.apple.com/us/podcast/dems-look-to-exert-newfound-power/id1057255460?i=1000805329497&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "For the first time since 2010, Democrats will hold more governorships than Republicans come January, with 22 Democratic trifectas \u2014 six new, in Arizona, Michigan, Minnesota, Nevada, Pennsylvania and Wisconsin \u2022 Wisconsin Medicaid expansion is likely off the table despite years of campaigning: federal changes make it infeasible for a potential 90,000 enrollees, so Democrats eye a public option and drug cost-sharing instead \u2022 Abortion is a top priority \u2014 a Wisconsin constitutional amendment push, telehealth shield laws in Arizona and Pennsylvania, and Texas's new Democratic AG won't prosecute out-of-state providers \u2022 The new governors are mostly moderates in purple states facing re-election in two years, so agendas stay cautious"
-    },
-    {
-     "title": "Warren Buffett, \u2018Oracle\u2019 to Legions of Investors, Dies at 96",
-     "url": "https://podcasts.apple.com/us/podcast/warren-buffett-oracle-to-legions-of-investors-dies-at-96/id326301337?i=1000805309769&uo=4",
-     "source": "Bloomberg Intelligence",
-     "take": "Buffett died at 96 leaving a $158 billion fortune; Berkshire stock barely moved \u2014 analysts credit years of succession planning, with Greg Abel now CEO and Howard Buffett chairman \u2022 Abel is already deploying capital fast \u2014 about half as much in nine months as Buffett did in his last five years \u2014 but a dividend is unlikely and the cash pile is too big for deals to move the needle \u2022 Biographer Alice Schroeder frames his edge as patience and emotional intelligence: stay in your circle of competence and admit mistakes like USAir publicly \u2022 Her private Buffett was tougher than the homespun image \u2014 ruthless on price, with his wealth now going to his children after he stopped giving to the Gates Foundation"
-    },
-    {
-     "title": "Bezos Is Back With America\u2019s Best Open AI Model",
-     "url": "https://podcasts.apple.com/us/podcast/bezos-is-back-with-americas-best-open-ai-model/id1680633614?i=1000805322481&uo=4",
-     "source": "The AI Daily Brief",
-     "take": "Amazon's Ergo \u2014 announced by Bezos himself \u2014 is a 1.1T-parameter open-weights model (55B active) scoring 38 on the Artificial Analysis Intelligence Index, the strongest US open model by a wide margin, built for enterprise fine-tuning on Trainium \u2022 OpenAI told investors it will burn $45B this year and $40B next on $35B revenue, and is struggling to close a $20B raise at a $1.25T valuation; Google plans to remake Search into a proactive personal agent \u2022 Meta's $299 Muse Charm is the first standalone AI device from a major tech company, and Jensen Huang spent 12 hours in a closed-door congressional session admitting some Nvidia chips were diverted to China"
-    },
-    {
-     "title": "Your sister, the caregiver",
-     "url": "https://podcasts.apple.com/us/podcast/your-sister-the-caregiver/id1346207297?i=1000805318176&uo=4",
-     "source": "Today, Explained",
-     "take": "A viral SNL sketch hit a nerve: sociologist Jessica Calarco says women are America's de facto safety net \u2014 adult daughters average ~12 hours a month caring for aging parents vs. under 6 for sons, and sons do even less when they have sisters \u2022 Medicaid and Medicare don't cover day-to-day help, and paid care runs $30\u2013$40/hour or $100,000+ a year for nursing homes, so 8 in 10 Americans over 65 rely on family \u2022 Fixes floated: Netherlands-style public models, shorter work weeks and paid caregiving leave \u2022 Two misconceptions corrected: nursing-home care is actually rare, and savings alone can't replace family \u2014 some childless adults are building 'Alterkin' friend networks instead"
-    },
-    {
-     "title": "British screen legend Michael Caine dies aged 93",
-     "url": "https://podcasts.apple.com/us/podcast/british-screen-legend-michael-caine-dies-aged-93/id135067274?i=1000805194257&uo=4",
-     "source": "Global News Podcast",
-     "take": "Michael Caine has died aged 93 \u2014 tributes honoured 100+ films over eight decades, from Zulu and Alfie to The Italian Job and two Oscars \u2022 Nvidia's Jensen Huang faced a ~12-hour congressional grilling, admitting chips were diverted to China for the first time as lawmakers accused him of 'willful blindness' \u2022 About 360 Central American migrants were found crying for help inside a truck locked in a Puebla, Mexico warehouse, with seven arrests \u2022 Warren Buffett died aged 96, and Africa saw its biggest-ever IPO as Dangote's refinery raised $2B from nearly 4 million Nigerian retail investors"
-    },
-    {
-     "title": "SoCal storm cleanup, Wildlife Crossing opens, UCLA's last shot at football playoffs\u2014 Morning Edition",
-     "url": "https://podcasts.apple.com/us/podcast/socal-storm-cleanup-wildlife-crossing-opens-uclas-last/id1508035189?i=1000805266227&uo=4",
-     "source": "The LA Report",
-     "take": "Storm cleanup: Tuesday's storm likely killed a 72-year-old man missing after a Lake Sherwood mudslide; Thousand Oaks got 10+ inches in 48 hours and LAFD answered 3,200+ storm calls \u2022 The Wallace Annenberg Wildlife Crossing opens today over the 101 in Agoura Hills \u2014 the largest of its kind in the world, already used by a coyote and a raccoon \u2022 Orange County supervisors voted 3-2 to rename John Wayne Airport back to Orange County Airport, while Rep. Ken Calvert introduced a federal bill to keep the John Wayne name \u2022 Playoff picture: USC is 12th and UCLA 14th \u2014 UCLA can still get in with a Big Ten championship win Saturday"
+     "take": "Newsom plans an executive order to fast-track AI safety laws before they pass \u2014 California is moving first, again."
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-02T13:20:15.310213-08:00",
+  "fetched_at": "2026-12-02T20:16:24.762598-08:00",
   "dates": [
    "2025-12-03",
    "2025-12-04",
@@ -961,8 +974,8 @@
       364.51
      ]
     },
-    "dayHigh": 365.71,
-    "dayLow": 363.37,
+    "dayHigh": 365.72,
+    "dayLow": 363.36,
     "hi52": 385.12,
     "lo52": 310.4
    },
@@ -1807,7 +1820,7 @@
       668.11,
       668.12,
       667.48,
-      666.23,
+      666.24,
       666.26
      ]
     },
@@ -2236,7 +2249,7 @@
       350.95
      ]
     },
-    "dayHigh": 352.3,
+    "dayHigh": 352.31,
     "dayLow": 349.46,
     "hi52": 360.83,
     "lo52": 243.42
@@ -2648,7 +2661,7 @@
       152.84,
       152.82,
       152.93,
-      152.66,
+      152.64,
       152.57,
       152.55,
       152.45,

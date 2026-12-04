@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:18 PM PT",
+ "updated_label": "AFTERNOON UPDATE \u00b7 1:26 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
@@ -234,6 +234,12 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
+     "title": "Bing Gordon on the Gamification of Everything",
+     "url": "https://podcasts.apple.com/us/podcast/bing-gordon-on-the-gamification-of-everything/id1056200096?i=1000805662521&uo=4",
+     "source": "Odd Lots",
+     "take": "EA co-founder Bing Gordon, co-author of 'Everybody Wins': games are 'the second most motivating thing ever created \u2014 first is religion,' and the skill is noticing when you're being gamed \u2022 What is addictive is feedback, and the No. 1 reason players return is social \u2014 Club Pogo was 76% female, average age 46 \u2022 Prime's game was retention, not spending: members buy more cheaply and save the travel time \u2022 Blockbuster games blow budgets because they are built to last 100+ hours, not finish in 40"
+    },
+    {
      "title": "Paul Kedrosky: The AI Boom Isn\u2019t Over Quite Yet",
      "url": "https://podcasts.apple.com/us/podcast/paul-kedrosky-the-ai-boom-isnt-over-quite-yet/id1744631325?i=1000805665549&uo=4",
      "source": "Prof G Markets",
@@ -244,6 +250,12 @@
      "url": "https://podcasts.apple.com/us/podcast/jensen-huangs-testimony-does-not-compute/id430333725?i=1000805674886&uo=4",
      "source": "The Vergecast",
      "take": "The hosts' verdict: Huang 'got his ass kicked' \u2014 his answers on Megaspeed, Alice Wong and chip smuggling to China did not land \u2022 Second segment: the NSA and a joint industry statement warn AI has taken a first step toward breaking today's encryption, urging a move to post-quantum standards now \u2022 Bitcoin crashed on the news; Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle all signed the warning \u2022 Cooler take: the threat is real but not imminent \u2014 the timeline to re-architect internet encryption has shrunk"
+    },
+    {
+     "title": "Following the Money of Floyd Mayweather's Comeback: Secret Deals, Shady Characters and Israel Connections",
+     "url": "https://podcasts.apple.com/us/podcast/following-the-money-of-floyd-mayweathers-comeback/id1685093486?i=1000805674711&uo=4",
+     "source": "Pablo Torre Finds Out",
+     "take": "Why is a man claiming a $402M apartment empire coming back to fight exhibitions? A year and a half of reporting finds a foreclosure after a missed ~$3M payment, a $7.3M IRS lien, and unpaid jewelers and a car dealer \u2022 The common thread is money man Jonah Rechnitz \u2014 SDNY's star cooperating witness turned wire-fraud convict, sentenced to five months in 2019 and still not surrendered \u2022 Mayweather's $100M defamation suit against the reporters' former outlet was voluntarily dismissed with prejudice"
     },
     {
      "title": "We Outlawed Animal Cruelty. Except Where It\u2019s Most Common.",
@@ -258,6 +270,12 @@
      "take": "The answer: partly \u2014 a man who recorded dates and fed transcripts to Claude got concrete, useful feedback (one date covered 11 topics: breadth, no depth), but he still hasn't found a relationship, and reporter Kashmir Hill's bottom line is privacy \u2022 15% of ChatGPT conversations are about life advice and interpersonal challenges, per OpenAI \u2022 The industry push is always-on capture: AI pendants, glasses and day-summary features, with chilling effects when everyone may be recorded \u2022 Second segment: Grindr Edge, a $120/month AI matching tier on an app that historically had no algorithm"
     },
     {
+     "title": "Is America\u2019s creative class shrinking?",
+     "url": "https://podcasts.apple.com/us/podcast/is-americas-creative-class-shrinking/id1320118593?i=1000805725167&uo=4",
+     "source": "The Indicator from Planet Money",
+     "take": "The answer: not at scale \u2014 the NEA counts more artists working in 2024 than 2015, steady at ~1% of the labor force, with no large-scale evidence of a creative-class collapse \u2022 But arts industries shed ~50,000 jobs in the last year, movie/TV production is near historic lows, and California has lost 100,000+ creative-economy jobs since late 2022 \u2022 Jobs Friday context: the economy lost 6,000 jobs in November; unemployment dipped to 4.0% \u2022 Creative workers are highly educated but underpaid, and were gig workers before the gig economy"
+    },
+    {
      "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
      "url": "https://podcasts.apple.com/us/podcast/openai-revenue-slowdown-report-fuels-global-ai-selloff/id326301337?i=1000805742595&uo=4",
      "source": "Bloomberg Intelligence",
@@ -268,7 +286,7 @@
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-04T13:18:25.555962-08:00",
+  "fetched_at": "2026-12-04T13:26:11.156587-08:00",
   "dates": [
    "2025-12-05",
    "2025-12-08",

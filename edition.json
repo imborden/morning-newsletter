@@ -1,80 +1,104 @@
 {
- "date": "2026-12-05",
- "updated_label": "EVENING UPDATE \u00b7 8:17 PM PT",
+ "date": "2026-12-06",
+ "updated_label": "MORNING EDITION \u00b7 8:59 AM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "US official: China tested a new kind of space weapon nobody else has",
-     "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-     "source": "Ars Technica",
-     "take": "A US official says China tested a space weapon no other country has \u2014 a settled claim tonight that raises the stakes in orbit."
+     "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "source": "TechCrunch",
+     "take": "Even Pangram's CEO says don't treat its AI detector as infallible \u2014 a useful reality check as schools and publishers lean on detection scores."
     },
     {
      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
      "source": "TechCrunch",
-     "take": "OpenAI and Anthropic jointly say the cryptography flaws that alarmed federal agencies aren't an immediate threat \u2014 a rare united front from rivals."
+     "take": "OpenAI and Anthropic say newly found cryptography flaws aren't an immediate threat, but the vagueposting around them is fueling encryption panic."
     },
     {
-     "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
-     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-     "source": "TechCrunch",
-     "take": "Pebble's $75 ring puts AI agents literally at your fingertips \u2014 the wearable bet is getting smaller and cheaper."
-    },
-    {
-     "title": "Jensen Huang does not recall",
-     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "source": "TechCrunch",
-     "take": "Nvidia CEO Jensen Huang said he did not know or could not recall more than 200 times in a private interview \u2014 and in a new SEC filing Nvidia faults its own bosses as the probe continues."
+     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+     "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+     "source": "Wired",
+     "take": "Wired traces how vague AI security posts spiral into panic \u2014 the information vacuum is doing as much damage as the vulnerability itself."
     },
     {
      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
      "source": "TechCrunch",
-     "take": "YouTube will cut fully-AI tracks off from subscription payouts \u2014 a line in the sand for creators using AI music at scale."
+     "take": "YouTube will cut off fully AI-generated tracks from subscription payouts, a direct hit to AI music slop flooding the platform."
+    },
+    {
+     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "source": "Wired",
+     "take": "Tidal is positioning itself as the safe haven from AI music slop \u2014 curation as a competitive moat again."
+    },
+    {
+     "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
+     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+     "source": "TechCrunch",
+     "take": "Pebble's $75 ring puts AI agents at your fingertips \u2014 literally \u2014 as wearables try to find a form factor beyond the phone."
     },
     {
      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
      "source": "Ars Technica",
-     "take": "TikTok pushed looksmaxxing and self-harm videos to fake teen accounts \u2014 new reporting on how insecurity becomes an algorithmic rabbit hole."
+     "take": "TikTok pushed looksmaxxing and self-harm videos to fake teen accounts in testing, per Ars \u2014 another algorithmic rabbit-hole problem."
+    },
+    {
+     "title": "US official: China tested a new kind of space weapon nobody else has",
+     "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+     "source": "Ars Technica",
+     "take": "A US official says China tested a new kind of space weapon nobody else has \u2014 the orbital arms race just moved a step."
+    },
+    {
+     "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+     "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+     "source": "Ars Technica",
+     "take": "Steam canceled Next Fest and indie developers are scrambling \u2014 for many small studios that showcase was the launch plan."
     }
    ]
   },
   {
-   "name": "Marketing & creative industry",
+   "name": "Marketing",
    "stories": [
+    {
+     "title": "How AI sparked an unlikely resurgence of handwriting fonts",
+     "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+     "source": "Creative Bloq",
+     "take": "AI sparked a resurgence of handwriting fonts \u2014 as generated type floods in, the human scrawl becomes the differentiator."
+    },
     {
      "title": "Taylor Swift is her own creative director, and that\u2019s something we can all learn from",
      "url": "https://www.creativebloq.com/news/taylor-swift-is-her-own-creative-director-and-thats-something-we-can-all-learn-from",
      "source": "Creative Bloq",
-     "take": "Taylor Swift acting as her own creative director is the lesson \u2014 tight authorship beats committee creative."
+     "take": "Taylor Swift as her own creative director is the case study: tight authorship over image is why the brand never drifts."
     },
     {
      "title": "Disney World movie Holiday Ever After faces AI slop accusations",
      "url": "https://www.creativebloq.com/news/festive-disney-world-movie-faces-ai-slop-accusations",
      "source": "Creative Bloq",
-     "take": "Disney World's Holiday Ever After faces AI slop accusations \u2014 audiences are now auditing festive creative frame by frame."
+     "take": "Disney World's Holiday Ever After faces AI slop accusations \u2014 audiences now audit holiday creative for generated shortcuts."
     },
     {
-     "title": "How AI sparked an unlikely resurgence of handwriting fonts",
-     "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+     "title": "This chemical engineer turned advertising art director found his passion in 3D art",
+     "url": "https://www.creativebloq.com/features/this-chemical-engineer-turned-advertising-art-director-found-his-passion-in-3d-art",
      "source": "Creative Bloq",
-     "take": "AI sparked an unlikely resurgence of handwriting fonts \u2014 the more generated the feed, the more human marks stand out."
+     "take": "A chemical engineer turned advertising art director found his lane in 3D art \u2014 a clean career-pivot story for creative teams."
     },
     {
-     "title": "Former IAS DEI Head Sues, Alleging She Was Fired After Flagging Data on Black Employee Attrition",
-     "url": "https://www.adweek.com/media/former-ias-dei-head-sues-alleging-she-was-fired-after-flagging-data-on-black-employee-attrition/",
-     "source": "Adweek",
-     "take": "Former IAS DEI head sues, alleging she was fired after flagging data on Black employee attrition \u2014 a serious claim for the ad-tech firm."
-    },
-    {
-     "title": "GTA 6's most interesting ideas aren't entirely its own, here's why it owes a debt to indie game design",
-     "url": "https://www.creativebloq.com/news/gta-6s-most-interesting-ideas-arent-entirely-its-own-heres-why-it-owes-a-debt-to-indie-game-design",
+     "title": "How typography became football's unlikely secret weapon",
+     "url": "https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon",
      "source": "Creative Bloq",
-     "take": "GTA 6's most interesting ideas owe a debt to indie game design \u2014 big-budget polish built on small-studio invention."
+     "take": "Typography became football's unlikely secret weapon \u2014 type is now part of club identity, kits, and broadcast, not an afterthought."
+    },
+    {
+     "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+     "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+     "source": "TechCrunch",
+     "take": "Done with Spotify Wrapped? Meet the copycats \u2014 every app now wants its own year-in-review moment, with diminishing returns."
     }
    ]
   },
@@ -82,34 +106,46 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Tatum, Pritchard combine for 50 in NBA Cup win over Pistons",
+     "title": "Tatum, rounding into form, takes 'big step' in Celtics' NBA Cup win",
      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
      "source": "ESPN NBA",
-     "take": "Final: Jayson Tatum and Payton Pritchard combined for 50 as Boston beat Detroit in the NBA Cup \u2014 Tatum breaking out of his shooting slump."
+     "take": "Tatum, rounding into form, combined with Pritchard for 50 in Boston's NBA Cup win over Detroit \u2014 a big step for the Celtics."
     },
     {
-     "title": "NBA Cup winners and losers: Jayson Tatum breaks out of shooting slump; Wemby-Flagg duel doesn't disappoint",
-     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
-     "source": "CBS Sports NBA",
-     "take": "NBA Cup winners and losers: Tatum's breakout and a Wemby-Flagg duel that didn't disappoint headline the quarterfinals."
+     "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
+     "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+     "source": "ESPN NBA",
+     "take": "Memphis moved past Portland to face San Antonio in the Cup semifinals \u2014 the Grizzlies keep surprising people."
     },
     {
      "title": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
      "source": "ESPN NBA",
-     "take": "Victor Wembanyama called the Spurs' starting five the NBA's best after powering San Antonio to the Cup semifinals."
+     "take": "Wembanyama called San Antonio's starting five the NBA's best after powering the Spurs to the Cup semis \u2014 he's not being shy about it."
     },
     {
      "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
      "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
      "source": "ESPN NBA",
-     "take": "Atlanta ended Philadelphia's perfect run in clutch games to advance to the NBA Cup semifinals."
+     "take": "Atlanta rallied to end Philadelphia's perfect clutch run and advance to the Cup semifinals."
     },
     {
      "title": "Stephen Curry expected to return Monday: Warriors' struggles during his absence show how much they need him",
      "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
      "source": "CBS Sports NBA",
-     "take": "Stephen Curry is expected to return Monday against the Pelicans \u2014 Golden State's struggles without him showed how much they need him."
+     "take": "Curry is expected back Monday \u2014 and Golden State's struggles without him showed exactly how much the Warriors still need him."
+    },
+    {
+     "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
+     "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
+     "source": "ESPN NBA",
+     "take": "Klay Thompson keeps climbing the NBA's all-time 3-point list toward Ray Allen territory \u2014 a quiet milestone watch."
+    },
+    {
+     "title": "76ers' Embiid: Injury-plagued seasons tested his love for basketball",
+     "url": "https://www.espn.com/nba/story/_/id/50685355/76ers-embiid-injuries-tested-love-basketball",
+     "source": "ESPN NBA",
+     "take": "Embiid says injury-plagued seasons tested his love for basketball \u2014 candid from a star whose availability defines Philly's ceiling."
     }
    ]
   },
@@ -120,54 +156,42 @@
      "title": "Padres, Mets and ... Twins!? MLB offseason winners and losers so far",
      "url": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy",
      "source": "ESPN MLB",
-     "take": "Offseason winners and losers so far: Padres, Mets and \u2014 surprisingly \u2014 the Twins lead the early board."
+     "take": "Offseason winners and losers so far: Padres and Mets make sense \u2014 Twins on the winners list is the surprise."
     },
     {
-     "title": "MLBPA head says players won't be bullied into accepting salary cap",
-     "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
+     "title": "The impact the lockout has on the free agent market",
+     "url": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market",
      "source": "ESPN MLB",
-     "take": "The MLBPA head says players won't be bullied into accepting a salary cap \u2014 the lockout line is hardening, not softening."
+     "take": "The lockout is freezing what's left of the free-agent market \u2014 remaining players are the ones paying for the standoff."
     },
     {
-     "title": "Sources: MLBPA to start stipend payments it says could last through 2028",
-     "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
-     "source": "ESPN MLB",
-     "take": "The MLBPA will start stipend payments it says could last through 2028 \u2014 the union is budgeting for a long lockout."
-    },
-    {
-     "title": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
-     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-rob-manfred-salary-cap-tv-deals/",
+     "title": "MLB rumors: Orioles infielder drew trade interest, Ketel Marte suitors and Yankees trade talks pre-lockout",
+     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-orioles-jordan-westburg-yankees-casey-schmitt-ketel-marte-trade/",
      "source": "CBS Sports MLB",
-     "take": "Rob Manfred says it's a 'terrible miscalculation' to think owners will back off the salary cap over TV deals."
+     "take": "Rumors: Orioles infielder drew trade interest, Ketel Marte has suitors, and the Yankees are in trade talks pre-lockout."
     }
    ]
   },
   {
-   "name": "National news",
+   "name": "National",
    "stories": [
     {
-     "title": "US executes Fort Hood shooter by military firing squad",
-     "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-     "source": "Guardian US",
-     "take": "The US executed former Army Maj. Nidal Hasan by military firing squad at Fort Hood, where he killed 13 people."
-    },
-    {
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-     "source": "PBS NewsHour",
-     "take": "Trump picked UN Ambassador Mike Waltz \u2014 who added a journalist to a Signal chat \u2014 as the new White House press secretary."
-    },
-    {
-     "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-     "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+     "title": "\u200bDemocratic leader Chuck Schumer to retire at the end of 2028",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
      "source": "NPR News",
-     "take": "Trump posthumously pardoned jazz singer Billie Holiday and dozens of others \u2014 clearing her 1940s federal drug conviction."
+     "take": "Chuck Schumer will retire at the end of 2028 and won't seek reelection \u2014 the Senate Democratic leadership race starts now."
     },
     {
-     "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
-     "url": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+     "title": "Israeli strike kills Hamas military chief in Gaza",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "source": "NPR News",
+     "take": "An Israeli strike killed Hamas's military chief in Gaza, PBS/NPR report, with three senior commanders also killed."
+    },
+    {
+     "title": "RFK Jr loyalist as acting FDA chief is \u2018bad sign\u2019 for political meddling, experts say",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha",
      "source": "Guardian US",
-     "take": "Luigi Mangione asked a judge for no more than 25 years for killing the UnitedHealthcare CEO, saying in a letter he's 'not a hero' and apologizing."
+     "take": "An RFK Jr. loyalist as acting FDA chief is a 'bad sign' for political meddling, experts tell the Guardian."
     },
     {
      "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
@@ -176,69 +200,87 @@
      "take": "A judge struck down the Trump administration policy allowing detention of refugees who are in the country legally."
     },
     {
+     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+     "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+     "source": "PBS NewsHour",
+     "take": "Trump picked UN Ambassador Mike Waltz \u2014 of Signal-chat fame \u2014 as press secretary."
+    },
+    {
+     "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+     "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+     "source": "PBS NewsHour",
+     "take": "Luigi Mangione says he's 'not a hero' and apologized for killing the UnitedHealthcare CEO."
+    },
+    {
+     "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+     "source": "NPR News",
+     "take": "It's called '23/5' \u2014 near-round-the-clock stock trading begins on Wall Street and could redefine how markets work."
+    },
+    {
+     "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+     "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+     "source": "Guardian US",
+     "take": "Putin is unlikely to consider a Ukraine peace deal until at least the end of winter, the CIA chief says."
+    },
+    {
      "title": "Indiana reports state\u2019s first measles-related death amid ongoing outbreak",
      "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
      "source": "Guardian US",
      "take": "Indiana reported its first measles-related death amid an ongoing outbreak."
-    },
-    {
-     "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
-     "url": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
-     "source": "Guardian US",
-     "take": "Britain's spy chief says more than 600,000 Russian troops have been killed in Ukraine \u2014 the latest war briefing."
-    },
-    {
-     "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-     "source": "Guardian US",
-     "take": "The UN secretary general says Iran may reopen the Strait of Hormuz if the US accepts its nuclear rights \u2014 war with the US remains volatile."
     }
    ]
   },
   {
-   "name": "California news",
+   "name": "California",
    "stories": [
+    {
+     "title": "El Ni\u00f1o's fury is hitting California with full force as most severe forecasts come true",
+     "url": "https://www.latimes.com/california/story/2026-12-06/el-ninos-fury-is-hitting-california-with-full-force-as-most-severe-forecasts-come-true",
+     "source": "LA Times California",
+     "take": "El Ni\u00f1o's fury is hitting California with full force as the most severe forecasts come true \u2014 the winter pattern is here."
+    },
+    {
+     "title": "The picturesque California city under siege from the sea: \u2018That could come and drown me\u2019",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+     "source": "Guardian US",
+     "take": "Pacifica, the picturesque city under siege from the sea, races to recover before the next El Ni\u00f1o storm and king tides."
+    },
+    {
+     "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
+     "url": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
+     "source": "LA Times California",
+     "take": "Dead birds on beaches and pelicans far off course: inside California's ocean heat crisis as marine heat wave and El Ni\u00f1o collide."
+    },
+    {
+     "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+     "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+     "source": "LA Times California",
+     "take": "Four years late and billions over budget, LAX's Skylink people mover opening may finally be near."
+    },
+    {
+     "title": "California could be the first state to require standards for powerful AI models",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+     "source": "NPR News",
+     "take": "California could be the first state to require standards for powerful AI models \u2014 Sacramento, not Washington, sets the AI rulebook first."
+    },
     {
      "title": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
      "url": "https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces",
      "source": "LA Times California",
-     "take": "Roscoe's House of Chicken 'n Waffles is shutting down, the chain announced \u2014 the end of an LA institution."
+     "take": "Roscoe's House of Chicken 'n Waffles is shutting down, the chain announced \u2014 an L.A. institution closing its doors."
     },
     {
-     "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-     "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-     "source": "NPR News",
-     "take": "Trump renamed two California landmarks for John Wayne after the airport name change \u2014 escalating the Orange County political battle."
-    },
-    {
-     "title": "California has already been rocked by El Ni\u00f1o this winter. But the danger is far from over",
-     "url": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
-     "source": "Guardian US",
-     "take": "California has already been rocked by El Ni\u00f1o this winter, with flash-flood and mudslide deaths \u2014 and the danger is far from over."
-    },
-    {
-     "title": "More aftershocks rattle off the coast of Manhattan Beach",
-     "url": "https://www.latimes.com/california/story/2026-12-05/more-aftershocks-rattle-off-coast-of-manhattan-beach",
+     "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+     "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
      "source": "LA Times California",
-     "take": "More aftershocks rattled off the coast of Manhattan Beach \u2014 the swarm following last week's offshore quake continues."
+     "take": "Trump renamed SoCal landmarks after John Wayne in a political battle with Orange County \u2014 the airport fight went national."
     },
     {
-     "title": "Huntington Park city manager put on paid leave after arrests in $24-million aquatic center corruption probe",
-     "url": "https://www.latimes.com/california/story/2026-12-05/huntington-park-city-manager-put-on-paid-leave-after-arrests-in-24-million-aquatic-center-corruption-probe",
+     "title": "AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play",
+     "url": "https://www.latimes.com/california/story/2026-12-06/ai-toys-parents-holidays",
      "source": "LA Times California",
-     "take": "Huntington Park's city manager was put on paid leave after arrests in the $24-million aquatic center corruption probe."
-    },
-    {
-     "title": "Sea turtle spotted laying eggs on Torrance Beach in first for Los Angeles County",
-     "url": "https://www.latimes.com/california/story/2026-12-04/sea-turtle-spotted-laying-eggs-on-torrance-beach-in-first-for-los-angeles-county",
-     "source": "LA Times California",
-     "take": "A sea turtle was spotted laying eggs on Torrance Beach \u2014 a first for Los Angeles County."
-    },
-    {
-     "title": "Video shows San Bernardino County firefighters rescuing horse trapped in septic pit during storm",
-     "url": "https://www.latimes.com/california/story/2026-12-05/watch-san-bernardino-firefighters-rescue-horse-trapped-in-storm",
-     "source": "LA Times California",
-     "take": "San Bernardino County firefighters rescued a horse trapped in a septic pit during the storm \u2014 video captured the pull-out."
+     "take": "AI toys are infiltrating holiday gifts, leaving parents to ponder the future of childhood play."
     }
    ]
   },
@@ -246,17 +288,47 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "US military executes Fort Hood killer by firing squad",
-     "url": "https://podcasts.apple.com/us/podcast/us-military-executes-fort-hood-killer-by-firing-squad/id135067274?i=1000805951368&uo=4",
-     "source": "Global News Podcast",
-     "take": "First US military execution in 65 years: Nidal Hasan, who killed 13 at Fort Hood in 2009, was executed by firing squad there after the Supreme Court declined a last-minute stay; survivors called it long-delayed justice \u2022 Pakistan: 8 hostages (1 Australian, 2 South Africans, 5 Pakistanis) killed as the military retook a Balochistan copper-gold mine from separatists; ~1,000 brought to safety \u2022 Kyiv braces for the war's toughest winter \u2014 many get only 3\u20134 hours of power a day as caf\u00e9s and bars run at a loss but stay open \u2022 UAE foreign minister Lana Nusseibeh could become the UN's first female secretary general, but her candidacy is shadowed by Sudan allegations; plus Margaret Atwood's fight against a 600-ft trading tower in a bird flyway"
+     "title": "15 Ways to Do More With AI Right Now",
+     "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
+     "source": "The AI Daily Brief",
+     "take": "The 15: 1) Retry things that used to not work 2) Think director, even more editor \u2014 set goals and guardrails for agents 3) Move from chat to Claude Code/Codex 4) Do knowledge work with code \u2014 build a site instead of a deck 5) Build one small personal tool 6) Try the mono-thread paradigm 7) Do a context audit 8) Try Gemini 4 Neon as a second opinion 9) Do a personal agent test 10) Experiment with a team agent 11) Write an AI tips doc for your team 12) Try making a video 13) Do a 2027 AI work audit 14) Turn it into AI resolutions 15) Just ask the AI how to do it \u2022 Honorable mention: use voice more"
+    },
+    {
+     "title": "Restaurants Are Struggling \u2014 Here\u2019s Why This Mogul Is Thriving",
+     "url": "https://podcasts.apple.com/us/podcast/restaurants-are-struggling-heres-why-this-mogul-is/id1744631325?i=1000805979834&uo=4",
+     "source": "Prof G Markets",
+     "take": "Danny Meyer thrives by competing on hospitality \u2014 the 51% \u2014 not just food/service, the 49%: making guests feel seen and on their side \u2022 He hires for Hospitality Quotient: kind optimism, curiosity, work ethic, empathy, self-awareness, integrity \u2022 He grew slowly \u2014 one restaurant for his first 10 years \u2014 and codified culture in writing so it scales \u2022 Bottom line: the 49% can be copied from a photo; how a server made you feel cannot, and that drives return visits"
+    },
+    {
+     "title": "The End of the Cybertruck, a Culture War on Wheels",
+     "url": "https://www.nytimes.com/the-daily",
+     "source": "The Daily",
+     "take": "Musk discontinued the Cybertruck after only about 75,000 sold, about double the promised price and half the promised range, after roughly $2B in development \u2022 Unveiled in 2019 as a Blade Runner-style stainless 'steel origami shark,' it became a culture-war symbol as Musk aligned with MAGA/DOGE \u2014 owners faced graffiti and backlash \u2022 Musk ended it with a post on X on Nov. 6, three days after midterm losses for candidates he backed"
+    },
+    {
+     "title": "Your guide to canceling plans",
+     "url": "https://podcasts.apple.com/us/podcast/your-guide-to-canceling-plans/id1346207297?i=1000806004336&uo=4",
+     "source": "Today, Explained",
+     "take": "Before you bail, ask 5 questions: who are you bailing on, what's the occasion, how annoying is it to attend, what's your excuse, and what are the consequences \u2022 Cancel as soon as you know, with a legitimate honest excuse \u2014 sick, family emergency, childcare fell through \u2014 never a better offer \u2022 Responsiveness matters more than the apology: give notice, acknowledge feelings, propose a cheaper/easier alternative \u2022 Bottom line: stick to plans more \u2014 connection usually refills you more than staying home"
+    },
+    {
+     "title": "Can discipline come from a wooden paddle? These schools think so",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6062430/can-discipline-come-from-a-wooden-paddle-these-schools-think-so",
+     "source": "Up First",
+     "take": "In Warner, Oklahoma, principal Alan Gordon says paddling is an 'immediate consequence' that deters behavior '97% of the time' and keeps kids in class instead of suspended \u2022 Researchers say no long-term benefit: psychologist Joan Durant says decades of studies predict more disruptive behavior, aggression and antisocial behavior \u2022 No federal ban \u2014 only 15 states allow it in public schools, 30 plus DC ban it, and a bill in Congress pushes a national ban \u2022 The episode leaves it to the states amid a cultural divide"
+    },
+    {
+     "title": "The Stories Behind Years of Covering Warren Buffett",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "WSJ reporters who covered Warren Buffett for years remember a CEO unlike any other: no PR gatekeepers, he called reporters himself \u2014 once on an unlisted home landline \u2014 and explained Berkshire himself \u2022 Buffett, who died Tuesday at 96, admitted mistakes in shareholder letters and kept a worthless 1950s Cuban stock certificate, pulling it out yearly as a reminder of foolishness \u2022 Jason Zweig says Buffett recited a Bertrand Russell scene verbatim from a book he hadn't read since 1959 \u2014 and argues there will never be another Buffett because no large manager today forgoes management fees the way he did"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-05T20:17:48.007226-08:00",
+  "fetched_at": "2026-12-06T09:01:15.311058-08:00",
   "dates": [
    "2025-12-05",
    "2025-12-08",
@@ -924,7 +996,7 @@
       359.04,
       359.49,
       359.8,
-      359.76,
+      359.79,
       360.05,
       360.01,
       359.93,
@@ -1722,7 +1794,7 @@
       656.3,
       657.0,
       657.57,
-      657.81,
+      657.82,
       658.43,
       657.55,
       658.92,

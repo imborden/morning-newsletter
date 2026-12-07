@@ -1,104 +1,80 @@
 {
  "date": "2026-12-06",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:04 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:15 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "source": "TechCrunch",
+     "take": "A year after hitting a $100M valuation, vibe-coding startup Anything is shutting down its AI app builder and telling customers to migrate to rival Replit \u2014 a fast fall in a crowded category."
+    },
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "TechCrunch",
+     "take": "OpenAI and Anthropic issued a joint statement saying newly found cryptography vulnerabilities aren't an immediate threat, after the research reportedly set off alarms at federal security agencies."
+    },
+    {
+     "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
+     "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+     "source": "TechCrunch",
+     "take": "Pebble's $75 Index 01 ring puts note-taking, reminders and AI agents on your finger \u2014 a small, cheap bet that wearables don't have to be watches."
+    },
+    {
+     "title": "US official: China tested a new kind of space weapon nobody else has",
+     "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+     "source": "Ars Technica",
+     "take": "A US official says China tested a new kind of space weapon no other country has \u2014 'something the United States has not done.'"
+    },
+    {
+     "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+     "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "source": "TechCrunch",
+     "take": "SNL took on the 'bipartisan whoopass' of Jensen Huang's Senate hearing \u2014 the Nvidia CEO's congressional grilling is now officially pop culture."
+    },
+    {
      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
      "source": "TechCrunch",
-     "take": "Attorney General Todd Blanche went on the Sunday shows to defend Nvidia, saying he doesn't think the company committed any crimes \u2014 a striking public defense as scrutiny of the AI chip giant grows."
-    },
-    {
-     "title": "Jensen Huang does not recall",
-     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "source": "TechCrunch",
-     "take": "Nvidia CEO Jensen Huang said 'I do not recall' 138 times and 'I don't know' 122 times in closed-door congressional testimony, per the transcript summary \u2014 now the political fight over Nvidia is about candor as much as chips."
-    },
-    {
-     "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai\u2019s role in scaling robotaxis",
-     "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-     "source": "TechCrunch",
-     "take": "Motional's CEO talks Zoox, AI and Hyundai's role in scaling robotaxis \u2014 the race is shifting from who can demo a driverless car to who can actually scale one."
-    },
-    {
-     "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
-     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-     "source": "TechCrunch",
-     "take": "Even Pangram's CEO says don't pretend its AI detector is infallible \u2014 a useful reality check as schools and publishers lean on detection scores."
-    },
-    {
-     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-     "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-     "source": "Guardian US",
-     "take": "Anthropic and OpenAI say they are speeding up AI safeguards after testing found weaknesses in the cryptography that keeps data secure \u2014 the follow-up to this morning's 'not an immediate threat' line."
-    },
-    {
-     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-     "source": "Wired",
-     "take": "Tidal is scrubbing 29 million AI-generated songs and banning future AI uploads, positioning itself as the safe haven from AI music slop."
-    },
-    {
-     "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
-     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-     "source": "TechCrunch",
-     "take": "YouTube will cut off fully AI-generated tracks from subscription payouts, though it stopped short of removing or fully demonetizing AI music."
-    },
-    {
-     "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-     "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-     "source": "Ars Technica",
-     "take": "Steam canceled Next Fest and indie developers are scrambling \u2014 for many small studios that showcase was the launch plan."
+     "take": "Attorney General Todd Blanche used the Sunday shows to defend Nvidia, saying he doesn't think the company committed any crimes."
     }
    ]
   },
   {
-   "name": "Marketing",
+   "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-     "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-     "source": "TechCrunch",
-     "take": "Done with Spotify Wrapped? TechCrunch rounds up the copycats \u2014 every app now wants its own year-in-review moment, whether the data earns it or not."
+     "title": "WPP Media: Global Ad Growth to Drop 2.5 Points in 2027 Without a Major Tentpole",
+     "url": "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
+     "source": "Adweek",
+     "take": "WPP Media forecasts global ad growth will drop 2.5 points in 2027 without a major tentpole event \u2014 a warning that next year's calendar has no Olympics or World Cup to lean on."
     },
     {
-     "title": "Hear me out: The iPhone Duo is actually the perfect iPhone for writers",
-     "url": "https://www.creativebloq.com/news/the-iphone-duo-is-the-perfect-iphone-for-writers",
-     "source": "Creative Bloq",
-     "take": "The iPhone Duo is pitched as the perfect iPhone for writers \u2014 foldable screen, typing or handwriting, Apple's latest form-factor bet aimed at creators."
+     "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+     "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+     "source": "Ars Technica",
+     "take": "Prime Video dropped the Vought Rising trailer at CCXP Brazil \u2014 The Boys prequel sells its supes as 'symbols of prosperity,' and the marketing machine is already humming."
     },
     {
-     "title": "I've found an iPad drawing app that takes away my Undo button, and I think I'm better for it",
-     "url": "https://www.creativebloq.com/news/ive-found-an-ipad-drawing-app-that-takes-away-my-undo-button-and-i-think-im-better-for-it",
+     "title": "How typography became football's unlikely secret weapon",
+     "url": "https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon",
      "source": "Creative Bloq",
-     "take": "An iPad drawing app that takes away the Undo button: Bristol strips digital art back to basics, and the constraint is the point."
+     "take": "Typography has become football's unlikely secret weapon \u2014 Monotype's Phil Garnham on typefaces as sporting heritage and brand identity."
+    },
+    {
+     "title": "This designer\u2019s mind-bending interior decor looks like retro game art",
+     "url": "https://www.creativebloq.com/news/this-designers-mind-bending-interior-decor-looks-like-retro-game-art",
+     "source": "Creative Bloq",
+     "take": "A designer's mind-bending interior decor channels retro game art \u2014 pixel-era visuals rebuilt as real rooms."
     },
     {
      "title": "Tested: The Asus ProArt P16 puts Nvidia\u2019s RTX Spark chips in a top-end 16-incher",
      "url": "https://www.creativebloq.com/reviews/tested-the-asus-proart-p16-puts-nvidias-rtx-spark-chips-in-a-top-end-16-incher",
      "source": "Creative Bloq",
      "take": "Tested: Asus's ProArt P16 puts Nvidia's RTX Spark chips in a premium 16-inch laptop built for AI-era creative work."
-    },
-    {
-     "title": "How AI sparked an unlikely resurgence of handwriting fonts",
-     "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
-     "source": "Creative Bloq",
-     "take": "AI has sparked an unlikely resurgence of handwriting fonts \u2014 Monotype says the desire for human imperfection is growing precisely because generated work looks too clean."
-    },
-    {
-     "title": "Taylor Swift is her own creative director, and that\u2019s something we can all learn from",
-     "url": "https://www.creativebloq.com/news/taylor-swift-is-her-own-creative-director-and-thats-something-we-can-all-learn-from",
-     "source": "Creative Bloq",
-     "take": "Taylor Swift is her own creative director, staying with her ideas through the whole process \u2014 a case study in creative control at pop's biggest scale."
-    },
-    {
-     "title": "How typography became football's unlikely secret weapon",
-     "url": "https://www.creativebloq.com/features/how-typography-became-footballs-unlikely-secret-weapon",
-     "source": "Creative Bloq",
-     "take": "How typography became football's unlikely secret weapon \u2014 Monotype's Phil Garnham on typefaces as sporting heritage and brand identity."
     }
    ]
   },
@@ -106,46 +82,34 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "NBA Cup winners and losers: Grizzlies keep surprising; Tatum breaks out; Wemby-Flagg duel doesn't disappoint",
-     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
-     "source": "CBS Sports NBA",
-     "take": "NBA Cup winners and losers: the Grizzlies keep surprising, Tatum breaks out, and the Wemby-Flagg duel didn't disappoint \u2014 semifinals are Celtics-Hawks and Spurs-Grizzlies on Tuesday."
-    },
-    {
-     "title": "Tatum, rounding into form, takes 'big step' in Celtics' NBA Cup win",
-     "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons",
+     "title": "Wizards win for first time under Caporn, hand Knicks 5th straight loss",
+     "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss",
      "source": "ESPN NBA",
-     "take": "Jayson Tatum, still early in his Achilles recovery, called his efficient 27-point night in Boston's Cup win over Detroit 'a big step.'"
+     "take": "The Wizards won for the first time under interim coach Adam Caporn, handing the defending champion Knicks their fifth straight loss."
     },
     {
-     "title": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
-     "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+     "title": "Klay Thompson's impressive journey up the NBA's 3-point list",
+     "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
      "source": "ESPN NBA",
-     "take": "Cam Spencer led a balanced Memphis attack with 24 points as the Grizzlies beat Portland to set up a Cup semifinal against San Antonio."
+     "take": "Klay Thompson passed Ray Allen for third on the all-time 3-point list \u2014 the most dangerous off-ball shooter in NBA history keeps climbing."
     },
     {
-     "title": "Wemby calls Spurs' starting five NBA's best after powering team to Cup semis",
-     "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+     "title": "Dort injures shoulder in Hawks' NBA Cup quarterfinal win",
+     "url": "https://www.espn.com/nba/story/_/id/50689282/hawks-lu-dort-exits-nba-cup-game-vs-76ers-left-shoulder-contusion",
      "source": "ESPN NBA",
-     "take": "Victor Wembanyama scored 40 and called the Spurs' starting five the NBA's best after powering San Antonio into the Cup semis."
+     "take": "Hawks guard Lu Dort suffered a left shoulder contusion in the first quarter of Atlanta's NBA Cup quarterfinal win over Philadelphia \u2014 his status is the cloud over the semifinal run."
     },
     {
-     "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
-     "url": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+     "title": "Tight ankle kept Kings G Monk from entering Christie's penultimate game as coach",
+     "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-monk-dnp-days-kings-fired-christie",
      "source": "ESPN NBA",
-     "take": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first clutch-game loss of the season and advance."
+     "take": "Malik Monk says a tight ankle kept him from entering Doug Christie's penultimate game as Kings coach \u2014 a scene from the same week Christie was fired."
     },
     {
-     "title": "Sources: Warriors expect Curry back vs. Pels on Monday",
-     "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
+     "title": "\ud83c\udfc0 New 2027 mock draft: Predicting all 60 picks",
+     "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
      "source": "ESPN NBA",
-     "take": "The Warriors expect Stephen Curry back Monday against the Pelicans after a nine-game absence \u2014 Golden State went 3-7 in the stretch that showed how much they need him."
-    },
-    {
-     "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
-     "url": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/",
-     "source": "CBS Sports NBA",
-     "take": "Banned for gambling, Jontay Porter tells '60 Minutes' in his first TV interview that addiction had him 'risking everything' \u2014 a cautionary tale the league keeps living."
+     "take": "ESPN's new 2027 mock draft goes all 60 picks \u2014 a first read on which top prospects are making early waves and which need more time."
     }
    ]
   },
@@ -153,164 +117,141 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "Baseball Hall of Fame: Breaking down the cases for all eight candidates on the contemporary ballot",
-     "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/",
+     "title": "Baseball Hall of Fame: Dusty Baker, Bruce Bochy elected to Cooperstown by Era Committee",
+     "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-dusty-baker-bruce-bochy-era-committee/",
      "source": "CBS Sports MLB",
-     "take": "Hall of Fame contemporary ballot breakdown: eight candidates \u2014 Alderson, Baker, Bochy, Maddon, Piniella, Sabean, Turner and White \u2014 and the case for each."
+     "take": "Dusty Baker and Bruce Bochy were elected to Cooperstown by the Era Committee \u2014 Baker is eighth all-time in managerial wins, and Bochy is one of only six managers with four World Series titles."
     },
     {
-     "title": "MLB rumors: Orioles infielder drew trade interest, Ketel Marte suitors and Yankees trade talks pre-lockout",
-     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-orioles-jordan-westburg-yankees-casey-schmitt-ketel-marte-trade/",
-     "source": "CBS Sports MLB",
-     "take": "MLB rumors pre-lockout: Orioles infielder Jordan Westburg drew trade interest, Ketel Marte has suitors, and the Yankees were in trade talks before owners shut the league down."
-    },
-    {
-     "title": "Padres, Mets and ... Twins!? MLB offseason winners and losers so far",
-     "url": "https://www.espn.com/mlb/story/_/id/50677325/winners-losers-offseason-free-agent-frenzy",
+     "title": "Sources: MLBPA to start stipend payments it says could last through 2028",
+     "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
      "source": "ESPN MLB",
-     "take": "Offseason winners and losers so far: Padres, Mets and \u2014 surprisingly \u2014 the Twins, in ESPN's read on the free-agent frenzy before baseball shut down."
+     "take": "The MLBPA will start stipend payments of $225,000 to players who opt in, and says its funds could last through the end of the 2028 season \u2014 the lockout war chest is real."
+    },
+    {
+     "title": "Seiya, later: Suzuki's deal with Padres includes deferred payments until 2050",
+     "url": "https://www.espn.com/mlb/story/_/id/50687535/padres-pay-deferred-payments-seiya-suzuki-2050",
+     "source": "ESPN MLB",
+     "take": "Seiya Suzuki's five-year, $110M Padres deal includes $21M in deferred money not fully paid until December 2050, when he's 56."
+    },
+    {
+     "title": "No verdict yet in Clase-Ortiz trial with jurors at impasse",
+     "url": "https://www.espn.com/mlb/story/_/id/50679767/clase-ortiz-betting-trial-no-verdict-impasse-resume",
+     "source": "ESPN MLB",
+     "take": "Jurors are at an impasse in the Clase-Ortiz betting trial \u2014 deliberations resume Monday after two days with no verdict."
+    },
+    {
+     "title": "Bobby Bonilla Day redux: Benge, Ewing to get Mets deferred money through 2050",
+     "url": "https://www.espn.com/mlb/story/_/id/50678462/carson-benge-aj-ewing-get-mets-deferred-money-2050",
+     "source": "ESPN MLB",
+     "take": "Bobby Bonilla Day redux: the Mets will pay Carson Benge and A.J. Ewing deferred money through 2050 \u2014 the tradition lives on."
+    },
+    {
+     "title": "MLBPA head says players won't be bullied into accepting salary cap",
+     "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
+     "source": "ESPN MLB",
+     "take": "The MLBPA's head vowed players won't be bullied into accepting a salary cap, hours after owners started the lockout."
     }
    ]
   },
   {
-   "name": "National",
+   "name": "National news",
    "stories": [
     {
-     "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
-     "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
-     "source": "PBS NewsHour",
-     "take": "A radar-confirmed tornado destroyed buildings in Siloam Springs, Arkansas, injuring at least 25, as a dangerous storm system pushed across the South with twisters also reported in Alabama, Louisiana, Texas and Mississippi."
+     "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
+     "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+     "source": "Guardian US",
+     "take": "Gadi Eisenkot announced he has formed an 'emergency government' to oust Benjamin Netanyahu, with a Knesset confidence vote expected this week \u2014 if it passes, the former military chief becomes Israel's 15th prime minister."
     },
     {
-     "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+     "title": "F-16 fighter jet went down after \u2018incorrect targeting\u2019 by US aircraft, military says",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
      "source": "Guardian US",
-     "take": "Nearly 5 million people are under a tornado watch Sunday as severe storms, power outages and strong winds hit the southern US."
+     "take": "The US military says an F-16 went down near the Strait of Hormuz after 'incorrect targeting' by another American aircraft; the pilot is in good condition."
+    },
+    {
+     "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+     "source": "Guardian US",
+     "take": "Houthis struck Riyadh's Al Faisaliah Tower and a power plant on a Saudi resort island \u2014 an escalation claimed by the Iran-backed group."
+    },
+    {
+     "title": "Ukraine war briefing: Zelenskyy looks to \u2018strengthen\u2019 cooperation with UK ahead of meeting with Burnham",
+     "url": "https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief",
+     "source": "Guardian US",
+     "take": "Zelenskyy heads into a Monday meeting with the UK prime minister looking to strengthen cooperation and air defence, as the CIA chief describes a strategic stalemate with Putin poised to fight through winter."
     },
     {
      "title": "Chuck Schumer aims to use the next two years to usher in \u2018Rooseveltian\u2019 era",
      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
      "source": "Guardian US",
-     "take": "Chuck Schumer, set to return as Senate majority leader, says he won't seek reelection in 2028 and aims to use his final two years to usher in a 'Rooseveltian' era and elect Democratic supermajorities."
+     "take": "Chuck Schumer confirmed he won't seek reelection in 2028 and says he wants his final two years to usher in a 'Rooseveltian' era \u2014 the end of a long Senate run is now dated."
     },
     {
-     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-     "source": "NPR News",
-     "take": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would make him Israel's 15th prime minister and end Netanyahu's tenure."
-    },
-    {
-     "title": "Israeli strike kills Hamas military chief in Gaza",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-     "source": "NPR News",
-     "take": "An Israeli strike killed Hamas's military chief in Gaza \u2014 the third leader of its military wing killed since Yahya Sinwar in October 2024 \u2014 as a US-backed Board of Peace tries to advance a disarmament plan."
-    },
-    {
-     "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-     "url": "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+     "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+     "url": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
      "source": "PBS NewsHour",
-     "take": "A skyscraper in Riyadh, the Faisaliah Tower, was hit in an attack claimed by Iran-backed Houthis, a day after they threatened the building and Aramco's headquarters."
+     "take": "GOP midterm losses have reopened the 2028 presidential field \u2014 politicians who had been tiptoeing around a run are reconsidering, and others are moving to raise their visibility."
     },
     {
-     "title": "RFK Jr loyalist as acting FDA chief is \u2018bad sign\u2019 for political meddling, experts say",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha",
+     "title": "Indiana reports state\u2019s first measles-related death amid ongoing outbreak",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
      "source": "Guardian US",
-     "take": "An RFK Jr. loyalist, Dr. Sara Brenner, is expected to return as acting FDA chief Monday \u2014 experts call it a bad sign for the agency's scientific independence."
+     "take": "Indiana reported its first measles-related death of the ongoing outbreak \u2014 a resident who died from congenital measles, passed from mother to infant during pregnancy."
     },
     {
-     "title": "\u2018Barbaric and politicized\u2019: outcry after firing-squad execution of Nidal Hasan",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/fort-hood-execution-nidal-hasan-reactions",
+     "title": "Wall Street\u2019s opening bell sounds a different tune as 23 hours-a-day trading begins",
+     "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
      "source": "Guardian US",
-     "take": "Outcry after the firing-squad execution of Fort Hood gunman Nidal Hasan: legal experts called it barbaric and politicized, and said Defense Secretary Pete Hegseth aggressively pushed it."
-    },
-    {
-     "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-     "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-     "source": "Guardian US",
-     "take": "CIA chief John Ratcliffe says Putin is unlikely to consider a Ukraine peace deal until at least the end of winter, planning to fight through it while Kyiv holds its ground."
-    },
-    {
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-     "source": "PBS NewsHour",
-     "take": "Trump picks UN Ambassador Mike Waltz \u2014 who added a journalist to a Signal chat \u2014 as his next press secretary, a sign Waltz has recovered his standing in Trump's inner circle."
+     "take": "Wall Street's opening bell matters less from tonight: US equities trading expands to 23 hours a day, five days a week, driven by global retail apps and round-the-clock crypto and FX dealing."
     }
    ]
   },
   {
-   "name": "California",
+   "name": "California news",
    "stories": [
     {
-     "title": "El Ni\u00f1o's fury is hitting California with full force as most severe forecasts come true",
-     "url": "https://www.latimes.com/california/story/2026-12-06/el-ninos-fury-is-hitting-california-with-full-force-as-most-severe-forecasts-come-true",
+     "title": "Magnitude 3.2 aftershock rumbles off the South Bay coast",
+     "url": "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast",
      "source": "LA Times California",
-     "take": "El Ni\u00f1o's fury is hitting California with full force as the most severe forecasts come true, with more challenging weather expected in the coming weeks."
+     "take": "A magnitude 3.2 aftershock was reported Sunday at 7:20 p.m. two miles from El Segundo, per the USGS \u2014 the South Bay coast keeps rumbling."
     },
     {
-     "title": "The picturesque California city under siege from the sea: \u2018We\u2019re constantly worried\u2019",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
-     "source": "Guardian US",
-     "take": "Pacifica, the picturesque coastal city south of San Francisco, is under siege from the sea \u2014 weeks of El Ni\u00f1o storms and king tides have left miles of destruction and residents constantly worried."
-    },
-    {
-     "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
-     "url": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
+     "title": "Windansea Beach bluff collapse spurs expanded closures in La Jolla",
+     "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-12-06/windansea-beach-bluff-collapse-spurs-expanded-closures-in-la-jolla",
      "source": "LA Times California",
-     "take": "Dead birds on beaches and pelicans far off course: a record marine heat wave colliding with El Ni\u00f1o is starving California's Pacific food web."
+     "take": "San Diego officials expanded closures around Windansea Beach in La Jolla after heavy rain and high surf collapsed a coastal bluff and staircase."
     },
     {
-     "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-     "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+     "title": "Huntington Park city manager put on paid leave after arrests in $24-million aquatic center corruption probe",
+     "url": "https://www.latimes.com/california/story/2026-12-05/huntington-park-city-manager-put-on-paid-leave-after-arrests-in-24-million-aquatic-center-corruption-probe",
      "source": "LA Times California",
-     "take": "Four years late and billions over budget, the LAX Skylink people mover may finally open next spring \u2014 if it passes its battery of tests and inspections."
+     "take": "Huntington Park's city manager was put on paid leave after arrests in the $24-million aquatic center corruption probe \u2014 Ricardo Reyes remains in custody."
     },
     {
-     "title": "California could be the first state to require standards for powerful AI models",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-     "source": "NPR News",
-     "take": "California could be the first state to require safety standards for powerful AI models: lawmakers passed a bill requiring large-model builders to test that their products don't cause catastrophes."
-    },
-    {
-     "title": "AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play",
-     "url": "https://www.latimes.com/california/story/2026-12-06/ai-toys-parents-holidays",
+     "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+     "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
      "source": "LA Times California",
-     "take": "AI toys are infiltrating holiday gifts in California, leaving parents to decide how much technology to introduce in the earliest years of childhood."
+     "take": "After Orange County voted to strip John Wayne's name from its airport, President Trump renamed San Bernardino National Forest and Santiago Peak after the actor."
     },
     {
-     "title": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
-     "url": "https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces",
+     "title": "Video shows San Bernardino County firefighters rescuing horse trapped in septic pit during storm",
+     "url": "https://www.latimes.com/california/story/2026-12-05/watch-san-bernardino-firefighters-rescue-horse-trapped-in-storm",
      "source": "LA Times California",
-     "take": "Roscoe's House of Chicken 'n Waffles, the iconic LA-area soul-food chain founded in 1975, announced it is shutting down \u2014 and says it is working to reopen."
+     "take": "San Bernardino County firefighters rescued Miss Krystal, a horse trapped in a septic tank pit during the storm \u2014 the department says she's doing fine."
     },
     {
-     "title": "Lopez: On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
-     "url": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
+     "title": "Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters",
+     "url": "https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans",
      "source": "LA Times California",
-     "take": "On this LA boulevard a big change is coming: the NoHo-Pasadena rapid bus will connect two valleys \u2014 bus riders will love it, drivers will fume, especially in Eagle Rock."
-    }
-   ]
-  },
-  {
-   "name": "\ud83c\udf99\ufe0f Podcasts",
-   "stories": [
-    {
-     "title": "The Global Story: The journalist who took on Rodrigo Duterte",
-     "url": "https://podcasts.apple.com/us/podcast/the-global-story-the-journalist-who-took-on-rodrigo-duterte/id135067274?i=1000806050745&uo=4",
-     "source": "Global News Podcast",
-     "take": "Nobel laureate Maria Ressa testified at The Hague as Duterte's ICC trial began \u2014 prosecutors allege his drug war murdered as many as 30,000 people \u2022 Ressa received 90 hate messages an hour and faced 11 criminal charges after Rappler documented the killings, losing 49% of ad revenue in four months \u2022 She argues Facebook's algorithms helped Duterte rise and silo the country \u2022 Her bottom line: do a 15-minute security audit, demand tech regulation, and rebuild community in the physical world"
-    },
-    {
-     "title": "Roscoe's closes down, Huntington Park pool scandal, Lakewood Center history \u2014 Sunday Edition",
-     "url": "https://podcasts.apple.com/us/podcast/roscoes-closes-down-huntington-park-pool-scandal-lakewood/id1508035189?i=1000806048352&uo=4",
-     "source": "The LA Report",
-     "take": "Roscoe's suspended operations at all locations indefinitely \u2014 the 1975-founded soul-food chain grew to seven locations \u2022 Huntington Park's city manager is on paid leave after arrests over $9 million allegedly embezzled from an unbuilt aquatic center \u2022 CVS pays $6.2 million over shelf-price overcharges in California \u2022 Lakewood Center turns 75 in February and is set for a mixed-use reimagining"
+     "take": "A former L.A. County sheriff's deputy was sentenced to state prison for smuggling heroin into the Santa Clarita Valley jail complex inside Pringles canisters, coordinating with alleged gang members."
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-06T13:04:44.388980-08:00",
+  "fetched_at": "2026-12-06T20:15:15.381124-08:00",
   "dates": [
    "2025-12-05",
    "2025-12-08",
@@ -978,7 +919,7 @@
       359.04,
       359.49,
       359.8,
-      359.76,
+      359.79,
       360.05,
       360.01,
       359.93,
@@ -1776,7 +1717,7 @@
       656.3,
       657.0,
       657.57,
-      657.81,
+      657.82,
       658.43,
       657.55,
       658.92,

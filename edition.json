@@ -1,57 +1,57 @@
 {
  "date": "2026-12-09",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:12 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:45 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "source": "TechCrunch",
-     "take": "The data-center backlash goes bipartisan \u2014 Hawley is the first Republican to propose a moratorium, as post-midterm voter anger over AI buildouts starts moving legislation.",
-     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+     "title": "AI attacks targeted at least 17 US states\u2019 unemployment systems",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+     "source": "Guardian US",
+     "take": "AI-driven attacks hit unemployment systems in at least 17 states over six days, forcing at least seven states to take their portals offline."
     },
     {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
      "source": "TechCrunch",
-     "take": "Exa, the search engine built for AI agents, has now raised $750M in seven months and says its mission is to organize all the world's information \u2014 Google's old line, aimed at machines.",
+     "take": "Nvidia's 10-Q is packed with warnings \u2014 export compliance, China sales and neocloud trouble \u2014 a rare dose of candor from the AI boom's bellwether."
+    },
+    {
      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "source": "TechCrunch",
+     "take": "Exa, the search engine built for AI agents, has raised $750M in seven months and now wants to 'organize all of the world's information.'"
     },
     {
+     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+     "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+     "source": "TechCrunch",
+     "take": "Valkai, run by 29-year-old Vignesh Rajendran, is the latest AI drug-discovery bet to clear a billion-dollar valuation before turning two."
+    },
+    {
+     "title": "Microsoft finally addresses years of complaints about Windows Search",
+     "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
      "source": "Ars Technica",
-     "take": "Google will build and operate a quantum computer for MIT starting in 2028, for an undisclosed fee \u2014 quantum hardware as a campus utility.",
+     "take": "Windows 11's taskbar Search finally ditches its WebView2 shell and preview pane \u2014 a fix users have been requesting for years."
+    },
+    {
      "title": "Google will spin up quantum computer at MIT in 2028",
-     "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/"
-    },
-    {
+     "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
      "source": "Ars Technica",
-     "take": "A unanimous court read the 1988 video privacy law broadly: you're a protected consumer even if you never bought the video, making it easier to sue streamers over tracking.",
-     "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-     "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/"
+     "take": "Google is being paid an undisclosed sum to build and operate a quantum computer for MIT, due online in 2028."
     },
     {
-     "source": "Ars Technica",
-     "take": "A backup company's web pages were quietly sending customers' file names to LinkedIn via a tracking pixel \u2014 the worst possible look for a service you trust with your data.",
-     "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-     "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+     "title": "OpenAI \u2018Power Users\u2019 Are Driving Up Water and Energy Use",
+     "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+     "source": "Wired",
+     "take": "A new report prices out the resource cost of individual AI queries \u2014 but OpenAI still won't disclose its total water or energy footprint."
     },
     {
+     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
      "source": "TechCrunch",
-     "take": "New research from Citadel Securities and Ramp suggests the Jevons-paradox logic underwriting the AI infrastructure boom \u2014 cheaper AI means infinitely more AI \u2014 is starting to crack.",
-     "title": "AI\u2019s Jevons paradox may be losing steam",
-     "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
-    },
-    {
-     "source": "MIT Tech Review",
-     "take": "MIT Tech Review re-scores the AI 2027 report, the viral doom forecast from ex-OpenAI researcher Daniel Kokotajlo, against what has actually happened since April 2025.",
-     "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
-     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-    },
-    {
-     "source": "TechCrunch",
-     "take": "Anthropic adds an explore page for finding artifacts your colleagues built in Claude, plus a curated gallery of public ones \u2014 artifacts become a shared work surface, not a solo trick.",
-     "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
-     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+     "take": "Data centers proved so unpopular with voters in the midterms that the first Republican moratorium bill has now landed in the Senate."
     }
    ]
   },
@@ -59,40 +59,46 @@
    "name": "Marketing",
    "stories": [
     {
-     "source": "Marketing Dive",
-     "take": "Lowe's is folding loyalty, retail media and more under the CMO in one push for share of the $1 trillion home-improvement market.",
-     "title": "How Lowe\u2019s is uniting loyalty, retail media and more to spur growth",
-     "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/"
+     "title": "OpenAI is paying advertisers to help ChatGPT Ads hit its first year numbers",
+     "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "source": "Digiday",
+     "take": "OpenAI is subsidizing advertisers to make ChatGPT Ads' first-year numbers \u2014 a sign the new channel still needs help proving itself."
     },
     {
-     "source": "Digiday",
-     "take": "Agentic media buying gets a concrete number: Butler/Till expects agents to handle ~10% of buying by January and 20% by December, with humans supervising.",
      "title": "Butler/Till will put a fifth of its buying through agents next year, under supervision",
-     "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
-    },
-    {
+     "url": "https://digiday.com/media-buying/butler-till-will-put-a-fifth-of-its-buying-through-agents-next-year-under-supervision/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Digiday argues CTV keeps failing performance marketers' scorecards because it's being judged on search-and-social metrics it was never built to hit.",
+     "take": "Butler/Till plans to route 20% of its media buying through agents next year \u2014 with humans supervising, not stepping aside."
+    },
+    {
      "title": "Future of TV Briefing: CTV ads need to stop being graded like Google & Meta",
-     "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
+     "url": "https://digiday.com/future-of-tv/future-of-tv-briefing-ctv-ads-need-to-stop-being-graded-like-google-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "source": "Digiday",
+     "take": "Digiday argues CTV keeps getting judged on performance metrics built for search and social \u2014 and that mismatch is holding TV budgets back."
     },
     {
-     "source": "Adweek",
-     "take": "Adweek's year-end damage report: the marketing missteps and product recalls that defined 2026, from Neutrogena to Target.",
-     "title": "The 10 Biggest Brand Controversies of 2026: Neutrogena, Novig, Target & More",
-     "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/"
+     "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+     "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
+     "source": "Marketing Dive",
+     "take": "Amazon is locking in Kai Cenat for years of content and ads, doubling down on creators as a core media channel."
     },
     {
-     "source": "Adweek",
-     "take": "The Laughing Cow's maker says a silent cow, culture timing and disciplined AI use drove 2 billion impressions \u2014 CEO Peter McGuinness walks through the playbook.",
-     "title": "How Bel Turned a Silent Cow Into Over 2 Billion Impressions",
-     "url": "https://www.adweek.com/brand-marketing/how-bel-turned-a-silent-cow-into-over-2-billion-impressions/"
+     "title": "How Lowe\u2019s is uniting loyalty, retail media and more to spur growth",
+     "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
+     "source": "Marketing Dive",
+     "take": "Lowe's is stitching loyalty, retail media and its broader business into one growth engine instead of running them as separate plays."
     },
     {
+     "title": "Publicis Made an AI Holiday Action Movie in a Week, With a Wink at WPP",
+     "url": "https://www.adweek.com/agencies/publicis-made-an-ai-holiday-action-movie-in-a-week-with-a-wink-at-wpp/",
      "source": "Adweek",
-     "take": "Lufthansa is selling more ad space to its passengers, premium cabins first, alongside a big Starlink Wi-Fi bet \u2014 the cabin becomes another media channel.",
-     "title": "Lufthansa Group Brings More Ads to Its Passengers, Starting With the Most Affluent",
-     "url": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/"
+     "take": "Publicis built an AI holiday action movie in a single week \u2014 part flex, part friendly jab at rival WPP."
+    },
+    {
+     "title": "Best Buy Ads\u2019 Chief Lisa Valentino Is Leaving, 2 Years Into Joining",
+     "url": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/",
+     "source": "Adweek",
+     "take": "Best Buy's retail media chief Lisa Valentino is out two years in, just as retailer ad networks are fighting for their next phase of growth."
     }
    ]
   },
@@ -100,40 +106,40 @@
    "name": "NBA",
    "stories": [
     {
-     "source": "CBS Sports NBA",
-     "take": "Beasley pleaded guilty Wednesday to one count of conspiracy to commit wire fraud for rigging games to hit prop bets \u2014 the gambling scandal now has a guilty plea from a rotation player.",
-     "title": "Malik Beasley pleads guilty on federal gambling charge for rigging games to win prop bets",
-     "url": "https://www.cbssports.com/nba/news/malik-beasley-pleads-guilty-federal-gambling-charges/"
-    },
-    {
-     "source": "CBS Sports NBA",
-     "take": "New Orleans is taking calls on Murphy, Poole, Jones and Mathurin \u2014 but not Zion, at least not yet, which is its own kind of decision looming.",
-     "title": "Pelicans landing spots: Best fits as New Orleans reportedly takes calls on Trey Murphy, Jordan Poole, more",
-     "url": "https://www.cbssports.com/nba/news/pelicans-landing-spots-trey-murphy-herbert-jones-jordan-poole-bennedict-mathurin-trade-deadline/"
-    },
-    {
-     "source": "CBS Sports NBA",
-     "take": "Washington reportedly won't extend Davis, making a deadline trade the obvious next step; Toronto and Golden State headline the suitor list.",
-     "title": "Anthony Davis landing spots: Ranking top fits for star big man as Raptors, Warriors, more emerge as suitors",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-landing-spots-trade-wizards-hawks-raptors-warriors-blazers/"
-    },
-    {
-     "source": "CBS Sports NBA",
-     "take": "Below .500 for the first time in almost four years and wrecked by injuries, OKC faces a real question: sell at the deadline instead of chasing a lost season.",
-     "title": "Should the Thunder punt the season? An argument for injury-riddled OKC to be trade deadline sellers",
-     "url": "https://www.cbssports.com/nba/news/thunder-trade-deadline-sellers-blow-it-up-injuries/"
-    },
-    {
+     "title": "Wemby drops 35 as Spurs steamroll Grizzlies to reach NBA Cup final",
+     "url": "https://www.espn.com/nba/story/_/id/50729150/victor-wembanyama-spurs-steamroll-grizzlies-reach-nba-cup-final",
      "source": "ESPN NBA",
-     "take": "The one cloud on San Antonio's Cup semifinal win: Dylan Harper rolled an ankle and left, though X-rays came back negative ahead of the final against Boston.",
-     "title": "Spurs' Harper exits NBA Cup win after rolling ankle; X-rays negative, per source",
-     "url": "https://www.espn.com/nba/story/_/id/50728431/spurs-dylan-harper-exits-nba-cup-semifinal-vs-grizzlies-ankle-injury"
+     "take": "Wembanyama scored 20 of his 35 in the first quarter as San Antonio rolled wire-to-wire, 109-91 over Memphis, into the NBA Cup final."
     },
     {
+     "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+     "url": "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/",
+     "source": "CBS Sports NBA",
+     "take": "It's Spurs vs. Celtics for the NBA Cup \u2014 Wembanyama's steamroll on one side, Boston's advance on the other, with the final set for Indianapolis."
+    },
+    {
+     "title": "King of New York: Knicks star Brunson named Time's 2026 Athlete of the Year",
+     "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
      "source": "ESPN NBA",
-     "take": "Kawhi says the knee swelling keeping him out in Toronto is frustrating, even as he credits teammates for winning without him \u2014 a familiar holding pattern.",
-     "title": "Raptors' Kawhi: 'Frustrating' to be sidelined with knee swelling",
-     "url": "https://www.espn.com/nba/story/_/id/50727843/raptors-kawhi-leonard-knee-says-not-playing-frustrating"
+     "take": "After a title and an NBA Cup, Jalen Brunson adds Time's Athlete of the Year \u2014 the 'King of New York' label is now official."
+    },
+    {
+     "title": "Ex-NBA player Beasley pleads guilty to altering play to help gamblers",
+     "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+     "source": "ESPN NBA",
+     "take": "Malik Beasley pleaded guilty to conspiracy to commit wire fraud, admitting he manipulated his play to help gamblers \u2014 and faces a possible jail sentence."
+    },
+    {
+     "title": "Lakers to hold out Doncic vs. Jazz due to calf",
+     "url": "https://www.espn.com/nba/story/_/id/50736875/lakers-rule-luka-doncic-vs-jazz-due-calf-contusion",
+     "source": "ESPN NBA",
+     "take": "Luka Don\u010di\u0107 sits Thursday against Utah with a right calf contusion \u2014 the Lakers are playing it safe with their star."
+    },
+    {
+     "title": "Kawhi assigned to G League for practice; optimism for return in coming weeks",
+     "url": "https://www.espn.com/nba/story/_/id/50734990/kawhi-leonard-assigned-g-league-latest-recovery-step",
+     "source": "ESPN NBA",
+     "take": "Kawhi Leonard's G League assignment is a practice step, not a demotion \u2014 there's real optimism he returns in the coming weeks."
     }
    ]
   },
@@ -141,34 +147,34 @@
    "name": "MLB",
    "stories": [
     {
+     "title": "MLB, MLBPA set to resume bargaining meetings Thursday at commissioner's office",
+     "url": "https://www.espn.com/mlb/story/_/id/50726030/mlb-players-union-set-resume-labor-talks-thursday",
      "source": "ESPN MLB",
-     "take": "Jack Quinlan, the Cubs' voice from 1955 until his death in a 1965 spring-training car crash, posthumously wins the Hall's Frick Award for broadcasting excellence.",
-     "title": "Former Cubs broadcaster Quinlan to get Baseball Hall of Fame's Frick Award",
-     "url": "https://www.espn.com/mlb/story/_/id/50733119/former-cubs-broadcaster-jack-quinlan-honored-hall-fame"
+     "take": "Owners and players resume bargaining Thursday for the first time since the lockout began \u2014 the sport's 10th work stoppage gets its first real test."
     },
     {
-     "source": "ESPN MLB",
-     "take": "A year after his death, longtime baseball writer Scott Miller wins the BBWAA Career Excellence Award \u2014 Cooperstown honors two storytellers in one day.",
-     "title": "Late writer Scott Miller wins BBWAA Career Excellence Award",
-     "url": "https://www.espn.com/mlb/story/_/id/50723479/late-writer-scott-miller-wins-bbwaa-career-excellence-award"
-    },
-    {
-     "source": "ESPN MLB",
-     "take": "Another lockout casualty: MLB and the union have suspended drug testing after the drug program expired with the old deal, per reports.",
-     "title": "Report: MLB drug testing program on hold after expiration of union deal",
-     "url": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report"
-    },
-    {
+     "title": "Emmanuel Clase found guilty on all counts in pitch-rigging case; Luis L. Ortiz cleared on all but one count",
+     "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/",
      "source": "CBS Sports MLB",
-     "take": "Boras pushes back on owners borrowing the NFL/NBA cap argument, pointing at baseball's attendance and viewership numbers ahead of Thursday's bargaining session.",
-     "title": "Scott Boras isn't buying the cross-sport comparison for why MLB owners insist they need a salary cap",
-     "url": "https://www.cbssports.com/mlb/news/mlb-salary-cap-scott-boras-popularity-attendance-tv-viewership/"
+     "take": "A jury found Guardians closer Emmanuel Clase guilty of rigging pitches for bettors; Luis Ortiz was cleared on all but one count. Sentencing and an MLB punishment come next."
     },
     {
+     "title": "Bally's Corp. files lawsuit against Athletics over stadium funding issues",
+     "url": "https://www.espn.com/mlb/story/_/id/50737578/bally-corp-sues-athletics-las-vegas-stadium-issues",
      "source": "ESPN MLB",
-     "take": "ESPN's running tracker for every major signing and trade of the lockout-shadowed offseason, as the remaining big free agents find homes.",
-     "title": "\u2194\ufe0f Free agency tracker: Offseason trades, moves",
-     "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+     "take": "Bally's is suing the Athletics after funding fell through on a $250 million plaza entrance for the club's Las Vegas stadium."
+    },
+    {
+     "title": "Report: MLB drug testing program on hold after expiration of union deal",
+     "url": "https://www.espn.com/mlb/story/_/id/50714680/mlb-union-suspend-drug-testing-according-report",
+     "source": "ESPN MLB",
+     "take": "With the drug agreement expired alongside the CBA, MLB drug testing is suspended \u2014 another pressure point in the lockout."
+    },
+    {
+     "title": "Sources: MLBPA to start stipend payments it says could last through 2028",
+     "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
+     "source": "ESPN MLB",
+     "take": "The union will pay opting-in players $225,000 and says its funds could last through the end of the 2028 season \u2014 a signal it's braced for a long fight."
     }
    ]
   },
@@ -176,46 +182,46 @@
    "name": "National",
    "stories": [
     {
+     "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+     "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+     "source": "Guardian US",
+     "take": "The Fed hiked a quarter point despite intense White House pressure to cut, and signaled more hikes next year."
+    },
+    {
+     "title": "House passes bill that would ban lawmakers from buying stocks",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
      "source": "NPR News",
-     "take": "The morning's pressure campaign failed: the Fed raised its benchmark rate a quarter point, unanimously, to fight re-accelerating inflation \u2014 and signaled more hikes next year.",
-     "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+     "take": "The House passed a stock-trading ban that would bar purchases by lawmakers \u2014 and also cover the president, vice president and Supreme Court justices."
     },
     {
-     "source": "Guardian US",
-     "take": "The House passed a stopgap, but Rubio says the White House prefers the Senate's rival package bundling several priorities \u2014 so the shutdown standoff isn't actually settled.",
-     "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms \u2013 live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"
-    },
-    {
+     "title": "Supreme Court weighs Trump's third-country deportations",
+     "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
      "source": "PBS NewsHour",
-     "take": "With measles surging, a leading pediatric group now recommends vaccinating more infants early \u2014 a shift in guidance driven by the outbreak's spread.",
-     "title": "As measles spreads, U.S. pediatricians advise vaccinating more babies early",
-     "url": "https://www.pbs.org/newshour/health/as-measles-spreads-u-s-pediatricians-advise-vaccinating-more-babies-early"
+     "take": "Justices from both wings raised concerns over deporting migrants to countries they've never lived in \u2014 nearly 30,000 people have been sent to third countries so far."
     },
     {
+     "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
      "source": "Guardian US",
-     "take": "Sanders and Wyden team up on a Medicare for All bill, promising investigations of insurers and drug companies as they push single-payer back onto the agenda.",
-     "title": "\u2018What Americans want\u2019: Sanders and Wyden to introduce Medicare for All bill",
-     "url": "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden"
+     "take": "FBI Director Kash Patel made an unannounced trip to Moscow and reportedly met the FSB's director \u2014 the first such visit by an FBI head since 2013."
     },
     {
+     "title": "Trump administration removes American Bar Association as official accreditor of law schools",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
      "source": "Guardian US",
-     "take": "A 49-year-old Jacksonville man was killed when a driver fleeing ICE agents struck his vehicle near I-95 \u2014 enforcement tactics under fresh scrutiny.",
-     "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
-     "url": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash"
+     "take": "The Education Department ended the ABA's 74-year run as the federally recognized law-school accreditor; schools may now need alternative accreditors for federal aid."
     },
     {
-     "source": "PBS NewsHour",
-     "take": "AOC makes it official: she's running for Senate in 2028, not president \u2014 reshaping both races before they start.",
-     "title": "News Wrap: Alexandria Ocasio-Cortez announces 2028 bid for Senate",
-     "url": "https://www.pbs.org/newshour/show/news-wrap-alexandria-ocasio-cortez-announces-2028-bid-for-senate"
+     "title": "Republican senator calls decision to convict Trump \u2018the best vote I ever took\u2019 in emotional farewell speech",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/bill-cassidy-trump-impeachment-vote-farewell-speech",
+     "source": "Guardian US",
+     "take": "In his farewell speech, Bill Cassidy stood by his vote to convict Trump after January 6 \u2014 a vote that ultimately cost him his Louisiana Senate seat."
     },
     {
-     "source": "PBS NewsHour",
-     "take": "The Senate declined to block Trump's Saudi nuclear deal, letting a controversial agreement move forward over proliferation concerns.",
-     "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
-     "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+     "title": "Sanders and Wyden to introduce Medicare for All bill and investigate insurers",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/medicare-for-all-bill-bernie-sanders-ron-wyden",
+     "source": "Guardian US",
+     "take": "Sanders and Wyden are pairing a new Medicare for All bill with promised investigations of insurers and drug companies."
     }
    ]
   },
@@ -223,46 +229,46 @@
    "name": "California",
    "stories": [
     {
+     "title": "C\u00e9sar Ch\u00e1vez accused of rape and sexual misconduct involving children in two new lawsuits",
+     "url": "https://www.latimes.com/california/story/2026-12-09/cesar-chavez-lawsuits-allegations",
      "source": "LA Times California",
-     "take": "An 11-year-old in Calabasas, focused on Pok\u00e9mon, walked right past a mountain lion and came away unharmed \u2014 doorbell cameras caught the now-viral near miss.",
-     "title": "SoCal girl escapes mountain lion encounter unharmed. 'I don't think ... I looked very tasty'",
-     "url": "https://www.latimes.com/california/story/2026-12-09/socal-girl-escapes-mountain-lion-encounter-unharmed-i-dont-think-i-looked-very-tasty"
+     "take": "Two new lawsuits accuse C\u00e9sar Ch\u00e1vez of sexually abusing girls under 10 in the 1980s, alleging he used his position of authority to groom and molest them."
     },
     {
+     "title": "Trump administration threatens California's coastal authority in clash over oil drilling and SpaceX",
+     "url": "https://www.latimes.com/environment/story/2026-12-09/trump-administration-final-czma-evaluation-will-strip-california-coastal-protections",
      "source": "LA Times California",
-     "take": "The Lake Sherwood man swept away in a debris flow outside his home has been identified, his body found after a three-day search, as the storm's toll comes into focus.",
-     "title": "SoCal super storm victims were overwhelmed by debris flow, flash floods",
-     "url": "https://www.latimes.com/california/story/2026-12-09/socal-super-storm-victims-were-overwhelmed-by-debris-flow-flash-floods"
+     "take": "Washington's coastal-zone evaluation threatens California's coastal authority after months of fighting over oil drilling and SpaceX \u2014 and more than 30,000 public comments."
     },
     {
+     "title": "A polite request to ICE sparks public feud between O.C. sheriff and L.A.'s top federal prosecutor",
+     "url": "https://www.latimes.com/california/story/2026-12-09/oc-sheriff-request-to-ice-sparks-backlash-from-bill-essayli",
      "source": "LA Times California",
-     "take": "Los Angeles is suing LA28, the nonprofit Olympics organizer, claiming it's owed the financial records \u2014 a transparency fight two years out from the Games.",
-     "title": "L.A. wants judge to demand Olympics organizing group LA28 release financial records",
-     "url": "https://www.latimes.com/california/story/2026-12-09/la-wants-judge-to-demand-olympics-organizers-release-financial-records"
+     "take": "O.C. Sheriff Don Barnes asked ICE to make arrests away from the jail lobby \u2014 and L.A.'s top federal prosecutor turned the polite request into a public feud."
     },
     {
-     "source": "LA Times California",
-     "take": "Metropolitan Water District's board voted to use dramatically less Colorado River water, part of a plan to live within a shrinking river.",
+     "title": "Beachfront property owners are armoring the coast with boulders. Who makes sure the rocks come out?",
+     "url": "https://calmatters.org/environment/2026/12/california-coastal-emergency-permits-el-nino/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "California has approved 99 emergency coastal permits this year \u2014 the most in at least a decade \u2014 with little review of whether the boulders ever come back out."
+    },
+    {
      "title": "Southern California cities are about to use a lot less Colorado River water",
-     "url": "https://www.latimes.com/environment/story/2026-12-09/metropolitan-colorado-river"
-    },
-    {
+     "url": "https://www.latimes.com/environment/story/2026-12-09/metropolitan-colorado-river",
      "source": "LA Times California",
-     "take": "A man and a child were killed at a Grandview Avenue crossing in Glendale just before 7 a.m.; what led them into the train's path isn't yet clear.",
-     "title": "Man, child fatally struck in Metrolink train crash in Glendale",
-     "url": "https://www.latimes.com/california/story/2026-12-09/two-struck-killed-in-metrolink-train-crash-in-glendale"
+     "take": "The Metropolitan Water District board voted to use dramatically less Colorado River water as part of a plan to live with a severe shortage."
     },
     {
-     "source": "CalMatters",
-     "take": "CalMatters picks the five defining Newsom criminal-justice moments: closed prisons, a suspended death penalty, police accountability laws \u2014 and the post-COVID crime surge that complicated all of it.",
-     "title": "Newsom changed criminal justice in California. These 5 moments will define his legacy",
-     "url": "https://calmatters.org/justice/2026/12/how-gavin-newsom-changed-criminal-justice/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+     "title": "L.A. wants judge to order Olympics organizing group LA28 to release financial records",
+     "url": "https://www.latimes.com/california/story/2026-12-09/la-wants-judge-to-demand-olympics-organizers-release-financial-records",
+     "source": "LA Times California",
+     "take": "The city is suing LA28, claiming the nonprofit Olympics organizing committee owes it financial records."
     },
     {
-     "source": "CalMatters",
-     "take": "The 9th Circuit upheld California's limits on open-carry licenses in urban counties, calling them reasonable and in line with other states.",
-     "title": "Californians can\u2019t openly carry a gun everywhere in the state, federal court agrees",
-     "url": "https://calmatters.org/justice/2026/12/open-carry-9th-circuit/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed"
+     "title": "SoCal girl escapes mountain lion encounter unharmed. 'I don't think ... I looked very tasty'",
+     "url": "https://www.latimes.com/california/story/2026-12-09/socal-girl-escapes-mountain-lion-encounter-unharmed-i-dont-think-i-looked-very-tasty",
+     "source": "LA Times California",
+     "take": "An 11-year-old in Calabasas, focused on Pok\u00e9mon, walked right past a mountain lion unharmed \u2014 doorbell cameras caught the now-viral moment."
     }
    ]
   },
@@ -270,35 +276,71 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "Instant Reaction: Fed Raises Rates & Projects More Hikes in 2027",
-     "url": "https://podcasts.apple.com/us/podcast/instant-reaction-fed-raises-rates-projects-more-hikes/id326301337?i=1000806628507&uo=4",
+     "title": "The Quiet Nationalization of AI",
+     "url": "https://podcasts.apple.com/us/podcast/the-quiet-nationalization-of-ai/id1680633614?i=1000806670760&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "Anthropic found a weakness in elliptic-curve cryptography in October and OpenAI replicated it in November \u2014 the NSA has since asked the labs to restrict crypto research to small coordinated teams, and Anthropic now bars Claude from offensive crypto work \u2022 The CIA and ODNI are sharing top-secret intelligence with leading labs, breaking a long-standing policy \u2014 the host's bottom line is that AI policy is becoming a referendum on power concentration \u2022 Also: $2.5B in alleged Megaspeed/Super Micro chip-smuggling charges and three export-control bills folded into the NDAA"
+    },
+    {
+     "title": "Instant Reaction: Kevin Warsh on Fed Policy",
+     "url": "https://podcasts.apple.com/us/podcast/instant-reaction-kevin-warsh-on-fed-policy/id326301337?i=1000806649472&uo=4",
      "source": "Bloomberg Intelligence",
-     "take": "Unanimous 25bp hike to 4.25%, with median dots at two more hikes in 2027 and two cuts in 2028 \u2014 but 8 of 18 policymakers want three hikes next year \u2022 Projections turned hawkish: 2026 GDP up to 2.9%, core inflation still 2.7% next year, neutral rate nudged to 3.4% \u2022 Clarida: the committee agrees on beating inflation and splits only on how much tightening it takes; guests flag a credibility gap between Warsh's 'timely manner' talk and a forecast that accepts years above target"
+     "take": "A split screen: the statement and dots were hawkish (unanimous 25bp hike, median dot implying 50bp more) while Warsh's press conference leaned dovish \u2014 conditions are 'tighter, but not tight' \u2022 Markets took the dovish cue at first (10-year fell ~9bp to 4.93%) before equities slid again, with the S&P down 1.3% at session lows \u2022 Apollo's Torsten Slok argues the hike was a mistake with core CPI at 2.6% \u2014 and flags Nvidia's $688B in commitments, about 2% of GDP, as a macro risk"
     },
     {
-     "title": "Lululemon Cuts Outlook as New CEO Resets Expectations",
-     "url": "https://podcasts.apple.com/us/podcast/lululemon-cuts-outlook-as-new-ceo-resets-expectations/id326301337?i=1000806608945&uo=4",
+     "title": "Instant Reaction: Nvidia Makes Delayed SEC Filing, Warns of 'Material' Fines",
+     "url": "https://podcasts.apple.com/us/podcast/instant-reaction-nvidia-makes-delayed-sec-filing-warns/id326301337?i=1000806659951&uo=4",
      "source": "Bloomberg Intelligence",
-     "take": "2027 is a reset year: sales guided down, Q4 down more, as ex-Nike product chief Heidi O'Neill takes over \u2014 analyst verdict is 'wait and watch' \u2022 The fix is product, especially women's bottoms, and it's slow: a 90-week development cycle they hope to cut to 60 weeks in 2\u20133 years \u2022 Second segment: Apple's AI tabletop robot won't move revenue, but puts Apple at the center of home interactions to feed its AI context"
+     "take": "Nvidia's delayed 10-Q cuts Jensen Huang's salary to $1 through fiscal 2028, confirms he forfeited $189M in equity, and admits a material weakness in internal controls \u2022 The filing discloses a December 2025 grand jury subpoena over MegaSpeed, SEC/DOJ/Commerce probes, and possible material fines over Taiwan deliveries \u2022 Next up: Huang faces a closed, classified House Intelligence Committee hearing"
     },
     {
-     "title": "At The Money: How Can Artists Also Be Investors?",
-     "url": "https://podcasts.apple.com/us/podcast/masters-in-business/id730188152?uo=4",
-     "source": "Masters in Business",
-     "take": "AJ Ayers' answer: for a windfall, spend 1% on something awesome you've wanted in advance, then protect your mental health and build a team (advisor, CPA, therapist) \u2022 Skip budgets \u2014 'a law you tell yourself about who you wish you were' \u2014 and chase small wins; if you're busy but broke you're mispriced, so price for your best-paying client and carve out exceptions \u2022 For a concentrated position, pick a 10\u201330% of net worth target and sell ~5% a quarter until you're there; and plan your business's ending, because only selling it funds your retirement"
+     "title": "You Can Play GTA 6 WITHOUT a Console! - Kinda Funny Games Daily 12.09.26",
+     "url": "https://podcasts.apple.com/us/podcast/you-can-play-gta-6-without-a-console-kinda-funny/id1247343210?i=1000806634727&uo=4",
+     "source": "Kinda Funny Games Daily",
+     "take": "The answer: stream GTA 6 via Xbox Cloud Gaming in the Xbox app on select Samsung smart TVs through Samsung Gaming Hub \u2014 buy in-app or sign in if you own it on Xbox, pair a Bluetooth controller, and use Game Pass cloud time, purchased cloud time, or the ad-supported option; no console and no 200 GB download (phones/PCs aren't included the same way) \u2022 Sony set a PlayStation disc cutoff: orders by Dec 1, 2027, with new-game disc production ending January 2028 \u2022 Bonfire Studios closed just 11 days after Arkheron's early-access launch, and BlizzCon skips 2027, returning Nov 18\u201319, 2028"
     },
     {
-     "title": "AOC chooses the Senate",
-     "url": "https://podcasts.apple.com/us/podcast/aoc-chooses-the-senate/id1346207297?i=1000806623807&uo=4",
-     "source": "Today, Explained",
-     "take": "AOC will run for Schumer's Senate seat in 2028, not the presidency \u2014 removing the left's expected Sanders heir from the presidential board \u2022 Three readings: disaster for the left (Mamdani is ineligible, El-Sayed just arrived), don't panic (a Sanders-style late riser like Ro Khanna could emerge), or opportunity (mainstream Democrats may now court the left on Medicare for All and a wealth tax) \u2022 Ex-AOC comms director Corbin Trent: she never wanted the presidency badly enough, and a progressive Senate bench is a win, not a setback"
+     "title": "After a Fed rate hike, what happens to borrowers?",
+     "url": "https://podcasts.apple.com/us/podcast/after-a-fed-rate-hike-what-happens-to-borrowers/id201853034?i=1000806660574&uo=4",
+     "source": "Marketplace",
+     "take": "The answer: borrowing costs rise but demand holds unevenly \u2014 First Pacific's business lines are up ~0.5% and CRE loans up 1% with clients still borrowing, Sunrise Banks sees cracks and is tightening, and La Salle State Bank says demand is recovering (it was down 5\u20136%) now that borrowers have certainty rates will keep rising \u2022 Wholesale power prices are forecast to fall 6% this winter, yet retail bills keep climbing on grid-upgrade pass-throughs \u2022 Manufacturing construction is down 33% from its 2024 peak while data-center construction has more than doubled"
+    },
+    {
+     "title": "SCOTUS weighs changing voter registration rules",
+     "url": "https://podcasts.apple.com/us/podcast/scotus-weighs-changing-voter-registration-rules/id1057255460?i=1000806631818&uo=4",
+     "source": "NPR Politics Podcast",
+     "take": "The Court is weighing Arizona's 2022 laws \u2014 documentary proof of citizenship on the state form and monthly voter purges \u2014 against the federal NVRA and its 90-day pre-election quiet period \u2022 Roberts and Kavanaugh's questions at oral argument are the tea leaves to watch \u2022 The voters most exposed are naturalized citizens and young, transient voters \u2014 complicated by Arizona's legislature and governorship having flipped blue since the laws passed"
+    },
+    {
+     "title": "Meet Armen Tamzarian, CA judge who inspired 'The Simpsons'",
+     "url": "https://podcasts.apple.com/us/podcast/meet-armen-tamzarian-ca-judge-who-inspired-the-simpsons/id807752117?i=1000806668260&uo=4",
+     "source": "Press Play with Madeleine Brand",
+     "take": "Writer Ken Keeler borrowed the name Armen Tamzarian from his 1992 insurance adjuster after a car accident and reused it five years later for 'The Principal and the Pauper' \u2014 this episode captures Keeler's first in-person meeting with the now-judge \u2022 Also: Pelosi's farewell and the 2028 scramble (AOC's Senate run, Harris, Vance) \u2022 Kevin Roose on the Nvidia chip-smuggling indictment and AI/encryption risks"
+    },
+    {
+     "title": "CA Supreme Court takes up Miranda right case, New Cesar Chavez allegations surface, Santa Ana swears in progressive leadership \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/ca-supreme-court-takes-up-miranda-right-case-new-cesar/id1508035189?i=1000806674813&uo=4",
+     "source": "The LA Report",
+     "take": "California's Supreme Court takes up a Miranda case involving an undercover informant, stemming from a 2023 LA conviction \u2014 prosecutors warn a ruling for the defense could reverse hundreds of murder convictions \u2022 Two women sued alleging Cesar Chavez abused them as girls, with claims the foundation covered it up \u2022 Santa Ana swore in a DSA-backed mayor and council with an ICE-facility ban pending, and the CalAccess revamp ($92M projected) slipped from November to February"
+    },
+    {
+     "title": "What are so-called \"hidden\" immigration courts, LAPD's  body cameras and taser contract rejected over AI concerns, OC firefighters save Xmas\u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/ca-supreme-court-takes-up-miranda-right-case-new-cesar/id1508035189?i=1000806674813&uo=4",
+     "source": "The LA Report",
+     "take": "The answer: 'hidden' immigration courts are unlisted federal hearing sites \u2014 like basement room B118, where the judge and government lawyer appear on Zoom and an ICE agent doubles as clerk; miss your hearing and you can get an automatic deportation order \u2022 LA's police commission sent back the LAPD body-camera and taser contract over the AI 911-dispatch component \u2022 Mission Viejo firefighters finished a widowed resident's Christmas lights display"
+    },
+    {
+     "title": "Fed Raises Interest Rates, Signals More Hikes To Come",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "The Fed raised rates unanimously by a quarter point to 4%\u20134.25% and signaled two more hikes next year, despite White House pressure on Chair Warsh \u2022 Home sales fell 6.2% to their lowest since 2010 \u2022 Also: the House funding bill versus the Senate shutdown fight, and FBI Director Kash Patel's Moscow trip"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-09T13:12:40.506870-08:00",
+  "fetched_at": "2026-12-09T20:45:22.238664-08:00",
   "dates": [
    "2025-12-10",
    "2025-12-11",
@@ -807,7 +849,7 @@
      359.9,
      356.1,
      357.76,
-     357.98
+     357.97
     ],
     "intraday": {
      "t": [
@@ -888,7 +930,8 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM"
+      "12:55 PM",
+      "1:00 PM"
      ],
      "c": [
       357.72,
@@ -968,7 +1011,8 @@
       356.04,
       356.36,
       357.07,
-      357.98
+      357.98,
+      357.97
      ]
     },
     "dayHigh": 359.5,
@@ -1230,7 +1274,7 @@
      728.08,
      721.14,
      724.36,
-     724.69
+     724.75
     ],
     "intraday": {
      "t": [
@@ -1393,10 +1437,10 @@
       721.03,
       722.61,
       724.63,
-      724.69
+      724.75
      ]
     },
-    "dayHigh": 727.61,
+    "dayHigh": 727.64,
     "dayLow": 714.55,
     "hi52": 781.62,
     "lo52": 629.28
@@ -2246,7 +2290,7 @@
       352.27
      ]
     },
-    "dayHigh": 353.84,
+    "dayHigh": 353.85,
     "dayLow": 348.14,
     "hi52": 360.83,
     "lo52": 243.42
@@ -2595,7 +2639,7 @@
       132.52,
       131.79,
       132.46,
-      132.0,
+      131.99,
       132.17,
       132.52,
       132.45,
@@ -2623,7 +2667,7 @@
       132.19,
       132.34,
       132.63,
-      132.49,
+      132.48,
       132.8,
       132.63,
       132.41,
@@ -2667,7 +2711,7 @@
       130.38,
       130.01,
       130.65,
-      132.89,
+      132.96,
       132.82
      ]
     },

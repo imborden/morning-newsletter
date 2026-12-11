@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_label": "EVENING UPDATE \u00b7 8:19 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:39 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
@@ -274,13 +274,49 @@
      "url": "https://podcasts.apple.com/us/podcast/the-npr-politics-podcast/id1057255460?uo=4",
      "source": "NPR Politics Podcast",
      "take": "This shutdown fight is Republicans vs. Republicans: the Senate wanted a megabill (funding plus defense and farm bills), the House passed a narrow funding-only patch, and Thune conceded this morning \u2014 a shutdown will most likely be averted \u2022 Democrats blocked the megabill overnight and failed to win language barring unauthorized Iran operations, a fight that returns when they take Congress in January \u2022 Why this keeps happening: funding votes were Democrats' main lever on the White House, and polarization keeps hooking every leftover priority onto must-pass bills"
+    },
+    {
+     "title": "What'll it take to un-stick inflation?",
+     "url": "https://podcasts.apple.com/us/podcast/whatll-it-take-to-un-stick-inflation/id201853034?i=1000806865539&uo=4",
+     "source": "Marketplace",
+     "take": "The answer from the economists: it won't un-stick itself \u2014 core inflation rose to 2.9%, the Fed hiked yesterday with more hikes expected, and getting to 2% likely takes some economic pain, not a soft glide \u2022 Headline prices fell 0.1% only because energy dropped 4.6%; shelter, medical care and corporate margin-widening keep core sticky \u2022 Credit card APRs average ~20% (retail cards ~30%) just as holiday bills land, and the Dow fell 1,586 points (\u22123.1%) on the day \u2022 Also: a Denver small business has only ~40% of its February tariff refunds back, and the Fed loosened bank capital rules on a rare 4\u20133 vote"
+    },
+    {
+     "title": "I Made 47 Predictions About AI. Here\u2019s How I Did",
+     "url": "https://podcasts.apple.com/us/podcast/i-made-47-predictions-about-ai-heres-how-i-did/id1680633614?i=1000806848423&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "The scorecard: three AI judges graded NLW's 47 predictions for 2026 \u2014 Fable gave 28 correct / 3 wrong / 15 partial, GPT 6.2 gave 22 / 9 / 16, and the judges agreed on only 17 of 47 \u2022 Biggest hits: coding's total dominance, Anthropic's coding lead, assistants and agents blending together, data-center politics becoming a midterm issue \u2022 Biggest miss: he said neither OpenAI nor Anthropic would IPO in 2026 \u2014 Anthropic did, and lapped OpenAI on revenue \u2022 The sleeper story he under-called: fine-tuning's comeback, with companies building on open weights instead of just picking a lab"
+    },
+    {
+     "title": "Checking in on LA's speed cameras, Santa Ana looking for applicants for council seat, 100-year-old CA mystery solved \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/checking-in-on-las-speed-cameras-santa-ana-looking/id1508035189?i=1000806880362&uo=4",
+     "source": "The LA Report",
+     "take": "LA's first 26 speed cameras caught ~10,000 speeders a day and issued 200,000+ warnings in under a month \u2014 fines of $50\u2013$500 start in January as the program grows to 125 sites \u2022 LA County buried 2,200+ unclaimed dead in its annual Boyle Heights ceremony, among the highest counts in 45 years \u2022 The Thomas Bros. map pioneer's 1928 disappearance is partly solved: a skull found near Truckee was DNA-matched to Gilbert Thomas this year \u2022 Santa Ana is taking applications for its vacant Ward 3 council seat, and La Ca\u00f1ada Flintridge and Burbank start enforcing gas leaf-blower bans on New Year's Day"
+    },
+    {
+     "title": "LA City Council freezes permits for Lineage warehouse, Housing grants for Eaton fire survivors, Grammy nominated Getchen Parlato on \"The Wise Ones\"\u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/la-city-council-freezes-permits-for-lineage-warehouse/id1508035189?i=1000806843814&uo=4",
+     "source": "The LA Report",
+     "take": "The City Council froze permits for 45 days on the Lineage cold-storage warehouse that burned in Boyle Heights \u2014 and blocked other large cold-storage builds in the neighborhood \u2014 while the owner blames rooftop solar (12,000+ panels) and the fire's cause stays undetermined \u2022 Eaton Fire survivors in Altadena can now apply for county housing grants: $8,000 for small households, up to $18,000 for multi-generational homes \u2022 Grammy nominee Gretchen Parlato talks The Wise Ones, her Best Jazz Vocal Album contender, and teaching the next generation at UCLA"
+    },
+    {
+     "title": "Raman wants 100,000 trees by the Olympics. Can LA do it?",
+     "url": "https://podcasts.apple.com/us/podcast/press-play-with-madeleine-brand/id807752117?uo=4",
+     "source": "Press Play with Madeleine Brand",
+     "take": "Can LA do it? Yes on planting, says Shade author Sam Bloch \u2014 ~170 trees a day, and LA has hit comparable volumes before \u2014 but survival is the catch: past campaigns had no real accounting, and street trees need 3\u20135 years of weekly watering while the city's trim cycle has slipped to ~17 years \u2022 His recipe: plant first in the neediest neighborhoods (200,000+ empty tree wells), fund maintenance not just planting, and fix the shrunken forestry department's permit backlog \u2022 Lead segment: Haaretz's Aluf Benn on how Eisenkot built his coalition, the promised October 7 inquiry, and why Netanyahu's third comeback bid is his hardest \u2022 Film critics split on Jesse Eisenberg's The Debut but rave about Sandra H\u00fcller in Rose and Mike Leigh's Tender Loving Care"
+    },
+    {
+     "title": "The Game Awards Pre-Show! - Kinda Funny Games Daily 12.10.26",
+     "url": "https://podcasts.apple.com/us/podcast/the-game-awards-pre-show-kinda-funny-games-daily-12-10-26/id1247343210?i=1000806871414&uo=4",
+     "source": "Kinda Funny Games Daily",
+     "take": "Game Awards day: the crew expects a GTA 6 sweep and is quietly hyped by confirmed appearances (Resident Evil, CD Projekt Red) rather than Keighley's hype \u2022 Kotaku reports GTA 6's online mode likely won't arrive until summer 2027 or later \u2014 the hosts bet even later and say there's no rush while everyone savors single-player \u2022 A Microsoft Store page leak all but confirms the KOTOR remake's return tonight, and BioShock's Legacy Collection shadow-dropped a free 4K60 update with new lore collectibles for existing owners \u2022 Marathon's new PvE mode spiked it from ~4,000 daily players to 50,538 concurrent"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-10T20:19:20.642002-08:00",
+  "fetched_at": "2026-12-10T20:39:47.843770-08:00",
   "dates": [
    "2025-12-11",
    "2025-12-12",

@@ -1,57 +1,57 @@
 {
  "date": "2026-12-16",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:23 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:17 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
-     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
      "source": "TechCrunch",
-     "take": "State attorneys general say existing law already lets them rein in frontier AI \u2014 the follow-up to this morning's multi-state lawsuit, and a warning they plan to use it."
+     "take": "Meta's Muse model now generates images and video inside Meta AI \u2014 expect a fresh wave of holiday AI slop in your feed."
     },
     {
-     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
      "source": "TechCrunch",
-     "take": "Google pays $1 billion in an FTC settlement and lets schools turn off AI in Search \u2014 the price of pushing AI answers into classrooms."
+     "take": "Former researchers say OpenAI and Anthropic quietly bent their own safety standards to stay competitive \u2014 the race is rewriting the rules."
+    },
+    {
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "source": "TechCrunch",
+     "take": "Google's Titanium is its first dedicated frontier cyber model \u2014 offense and defense AI are now the same product category."
+    },
+    {
+     "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+     "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+     "source": "TechCrunch",
+     "take": "Tesla has started the regulatory push to bring robotaxis to California \u2014 the permit fight is the real launch date."
+    },
+    {
+     "title": "Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff",
+     "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+     "source": "TechCrunch",
+     "take": "Apple's own retail staff reportedly call Vision Pro a dead product \u2014 brutal verdict from inside the store."
     },
     {
      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
      "source": "TechCrunch",
-     "take": "Cyera raises $1 billion to secure AI agents \u2014 agent safety is now a billion-dollar category of its own."
+     "take": "Agent-safety startup Cyera raised $1B \u2014 securing AI agents is now a billion-dollar market on its own."
     },
     {
-     "title": "Muse arrives on Meta AI glasses in the US",
-     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+     "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+     "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
      "source": "TechCrunch",
-     "take": "Meta brings its Muse creative model to AI glasses in the US \u2014 generation moves from the phone to your face."
+     "take": "North Korean hackers stole a record $7.4B in crypto in 2026 \u2014 state theft is still crypto's biggest business model."
     },
     {
-     "title": "AP report: New York attorney general is investigating Nvidia",
-     "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
-     "source": "PBS NewsHour",
-     "take": "New York's AG is investigating Nvidia, per AP \u2014 the chip giant's legal pile grows alongside the Jensen Huang timeline dominating tech coverage today."
-    },
-    {
-     "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-     "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+     "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
+     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
      "source": "TechCrunch",
-     "take": "Fervo gets a $4.8 billion DOE loan to expand geothermal power for Google \u2014 clean, always-on power for data centers wins big federal backing."
-    },
-    {
-     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-     "source": "TechCrunch",
-     "take": "Cognition buys Zellic, its second cyber acquisition in two months \u2014 the coding-agent maker is buying security expertise as fast as it can."
-    },
-    {
-     "title": "My AI Agents Are Starting to Anticipate My Needs And I\u2019m Scared",
-     "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-     "source": "Wired",
-     "take": "Wired's writer finds proactive agents both useful and unnerving \u2014 anticipation is the new AI battleground, and the creep factor is real."
+     "take": "Ramp raised $3B and nearly doubled its valuation in six months \u2014 fintech's AI spend-management bet keeps paying."
     }
    ]
   },
@@ -62,43 +62,43 @@
      "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
      "url": "https://digiday.com/media-buying/applovin-makes-formal-1-5-billion-offer-for-criteo-after-years-of-takeover-specluation/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "AppLovin formalizes its $1.5 billion Criteo bid \u2014 Digiday's afternoon angle on adtech's clearance sale, after this morning's breaking offer."
+     "take": "AppLovin formally bid $1.5B for Criteo \u2014 adtech consolidation just went from speculation to paperwork."
+    },
+    {
+     "title": "Tinder CMO Unmatches With Dating App After 4 Years",
+     "url": "https://www.adweek.com/brand-marketing/tinder-cmo-unmatches-with-dating-app-after-4-years/",
+     "source": "Adweek",
+     "take": "Tinder's CMO is out after four years \u2014 the dating app is swiping left on its own marketing leadership."
     },
     {
      "title": "Philippe Krakowsky Resigns From Omnicom One Year After IPG Acquisition",
      "url": "https://www.adweek.com/agencies/philippe-krakowsky-resigns-from-omnicom-1-year-after-ipg-acquisition/",
      "source": "Adweek",
-     "take": "Philippe Krakowsky resigns from Omnicom a year after the IPG acquisition \u2014 the holding-company reshuffle claims its biggest name yet."
+     "take": "Philippe Krakowsky resigned from Omnicom a year after the IPG acquisition \u2014 the mega-merger's leadership shuffle continues."
     },
     {
-     "title": "NBCUniversal Unveils New Targeting Capabilities for Advertisers",
-     "url": "https://www.adweek.com/media/nbcuniversal-unveils-new-targeting-capabilities-for-advertisers/",
+     "title": "Retail Media Is Entering Its Differentiation Era",
+     "url": "https://www.adweek.com/brand-marketing/retail-media-is-entering-its-differentiation-era/",
      "source": "Adweek",
-     "take": "NBCUniversal rolls out new advertiser targeting \u2014 upfront sellers are racing to match the precision buyers get from platforms."
+     "take": "Retail media is past the land-grab: networks now have to prove they're different, not just available."
     },
     {
-     "title": "Why Ubisoft put one game engine inside another to make Rayman Legends Retold",
-     "url": "https://www.creativebloq.com/news/why-ubisoft-put-one-game-engine-inside-another-to-make-rayman-legends-retold",
-     "source": "Creative Bloq",
-     "take": "Ubisoft nested one engine inside another to remake Rayman Legends \u2014 a clever technical workaround that preserved the original's feel."
-    },
-    {
-     "title": "Why Rocket created a podcast to meet the needs of consumers and LLMs",
-     "url": "https://www.marketingdive.com/news/why-rocket-created-a-podcast-to-meet-the-needs-of-consumers-and-llms/885931/",
+     "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
+     "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
      "source": "Marketing Dive",
-     "take": "Rocket built a podcast for both homebuyers and LLMs \u2014 content marketing now optimizes for the answer engines, not just the audience."
+     "take": "Coke and Mercedes-Benz put Santa in the driver's seat for a joint holiday push \u2014 two heritage brands, one sleigh."
     },
     {
-     "title": "Marketers seeking distinctive ads mull limits of creator-led production",
-     "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-     "source": "Digiday",
-     "take": "Brands love creator-led ads but worry about sameness \u2014 Digiday on the distinctiveness problem when everyone hires the same playbook."
-    },
-    {
-     "title": "In AppLovin\u2019s $1.5B Criteo Bid, Adtech\u2019s Clearance Sale Continues",
-     "url": "https://www.adweek.com/media/in-applovins-15b-criteo-bid-adtechs-clearance-sale-continues/",
+     "title": "Sam\u2019s Club Debuts In-Store Ad Units, Meta Retargeting",
+     "url": "https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/",
      "source": "Adweek",
-     "take": "Adweek reads the Criteo bid as adtech consolidation at clearance prices \u2014 independent adtech's standalone era keeps shrinking."
+     "take": "Sam's Club launched in-store ad units with Meta retargeting \u2014 the warehouse aisle is now a media channel."
+    },
+    {
+     "title": "Adobe\u2019s new 'AI off' button is a welcome response to frustrated users",
+     "url": "https://www.creativebloq.com/news/adobes-new-ai-off-button-is-a-welcome-response-to-frustrated-users",
+     "source": "Creative Bloq",
+     "take": "Adobe added an 'AI off' button \u2014 a small toggle that says a lot about how frustrated creative users have been."
     }
    ]
   },
@@ -106,46 +106,40 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Cavs in crisis: Cavaliers desperately need to shake it up, but there's no easy (or good) solution",
-     "url": "https://www.cbssports.com/nba/news/cavaliers-shake-it-up-kenny-atkinson-donovan-mitchell-jarrett-allen-evan-mobley/",
-     "source": "CBS Sports NBA",
-     "take": "Cleveland is in crisis with no easy fix \u2014 CBS breaks down why the Cavs desperately need a shake-up and why every option is bad."
+     "title": "NBA expected to award expansion teams to Las Vegas and Seattle in $21bn deal",
+     "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029",
+     "source": "Guardian US",
+     "take": "The NBA is expected to award expansion teams to Las Vegas and Seattle in a $21B deal \u2014 Vegas alone priced at $10.5B, with Seattle's process running into 2027."
     },
     {
-     "title": "NBA blow-it-up rankings: How badly all 30 teams need to tear down their rosters and start over",
-     "url": "https://www.cbssports.com/nba/news/nba-blow-it-up-rankings-2026-27/",
-     "source": "CBS Sports NBA",
-     "take": "How badly does each team need to blow it up? CBS ranks all 30 \u2014 useful context as trade season heats up."
+     "title": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+     "url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+     "source": "ESPN NBA",
+     "take": "Denver is trading Aaron Gordon to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn \u2014 the West's arms race just escalated."
+    },
+    {
+     "title": "Haliburton suffers another 'unlucky' setback, exits with left hamstring injury",
+     "url": "https://www.espn.com/nba/story/_/id/50804751/pacers-tyrese-haliburton-exits-vs-warriors-sore-left-leg",
+     "source": "ESPN NBA",
+     "take": "Tyrese Haliburton exited with another left hamstring injury \u2014 the Pacers' season keeps hinging on his health."
+    },
+    {
+     "title": "Mavericks' Irving exits return with left knee soreness",
+     "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+     "source": "ESPN NBA",
+     "take": "Kyrie Irving's return was cut short by left knee soreness \u2014 a short, worrying cameo for Dallas."
     },
     {
      "title": "NBA Power Rankings: 76ers crashing back to net-rating reality; Heat take over top spot",
      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-crashing-reality/",
      "source": "CBS Sports NBA",
-     "take": "Philadelphia crashes back to net-rating reality while Miami takes the top spot \u2014 the afternoon power-ranking reset."
+     "take": "Miami takes over the top spot in the power rankings while the 76ers crash back to their net-rating reality."
     },
     {
-     "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
-     "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
+     "title": "Cavs in crisis: Cavaliers desperately need to shake it up, but there's no easy (or good) solution",
+     "url": "https://www.cbssports.com/nba/news/cavaliers-shake-it-up-kenny-atkinson-donovan-mitchell-jarrett-allen-evan-mobley/",
      "source": "CBS Sports NBA",
-     "take": "Golden State would reportedly move Draymond Green before Jimmy Butler, and the Knicks are hunting a big man \u2014 today's rumor mill in one place."
-    },
-    {
-     "title": "Kyrie Irving (thumb fracture) cleared to play in Mavs' game Wednesday",
-     "url": "https://www.espn.com/nba/story/_/id/50801026/mavs-kyrie-irving-thumb-cleared-play-wednesday",
-     "source": "ESPN NBA",
-     "take": "Kyrie Irving is cleared to return Wednesday for Dallas after his thumb fracture \u2014 a real boost for a Mavs team that needs him."
-    },
-    {
-     "title": "Nurse says Sixers can't react to trade rumors amid Embiid-AD report",
-     "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
-     "source": "ESPN NBA",
-     "take": "Nick Nurse tells the Sixers to ignore the Embiid\u2013Anthony Davis chatter \u2014 Philadelphia tries to play through a very loud rumor."
-    },
-    {
-     "title": "What's next for Damian Lillard? Here's everything we know so far",
-     "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
-     "source": "ESPN NBA",
-     "take": "ESPN lays out everything known about Damian Lillard's next step \u2014 the health review still hangs over Portland's star."
+     "take": "Cleveland is in crisis with no easy fix \u2014 the Cavs desperately need a shake-up the roster may not allow."
     }
    ]
   },
@@ -153,28 +147,34 @@
    "name": "MLB",
    "stories": [
     {
+     "title": "MLB, MLBPA meet for 1st time since lockout, remain far apart on salary cap",
+     "url": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap",
+     "source": "ESPN MLB",
+     "take": "MLB and the players met for the first time since the lockout \u2014 and remain far apart on a salary cap, the issue that caused it."
+    },
+    {
+     "title": "Guardians' Clase rigged pitches, Ortiz conspired to launder money, jury finds",
+     "url": "https://www.espn.com/mlb/story/_/id/50715063/jury-finds-guardians-closer-clase-guilty-rigged-pitches-case",
+     "source": "ESPN MLB",
+     "take": "A jury found Emmanuel Clase rigged pitches and Emmanuel Ortiz conspired to launder money \u2014 the gambling scandal now has verdicts."
+    },
+    {
      "title": "Skenes denies long-term deal with Pirates is 'off the board'",
      "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board",
      "source": "ESPN MLB",
-     "take": "Paul Skenes says a long-term Pirates deal isn't off the board \u2014 pushing back, a little, on reports he won't discuss an extension."
+     "take": "Paul Skenes denies a long-term Pirates deal is 'off the board' \u2014 Pittsburgh's ace is keeping every option open."
     },
     {
-     "title": "Late-night calls, crash courses and care packages: How MLB teams planned for not being able to talk to players during lockout",
-     "url": "https://www.espn.com/mlb/story/_/id/50743263/lockout-communication-teams-players-talk",
+     "title": "Cactus League letter to Manfred warns of lockout's economic toll on Arizona",
+     "url": "https://www.espn.com/mlb/story/_/id/50746100/cactus-league-letter-warns-mlb-lockout-impact-arizona",
      "source": "ESPN MLB",
-     "take": "How MLB teams prepped for silence during the lockout \u2014 late-night calls and care packages before the lines went dead."
+     "take": "The Cactus League warned Manfred about the lockout's economic toll on Arizona \u2014 spring training towns are feeling a season that hasn't started."
     },
     {
-     "title": "Ranking the best MLB trade deadline moves of the century: Yoenis Cespedes, CC Sabathia and an August surprise",
-     "url": "https://www.cbssports.com/mlb/news/best-mlb-trade-deadline-moves-of-the-century/",
-     "source": "CBS Sports MLB",
-     "take": "Cespedes, Sabathia and an August surprise top CBS's ranking of the century's best deadline deals \u2014 a fun history lesson in a quiet market."
-    },
-    {
-     "title": "Dodgers owner told two of his companies no longer under investigation",
-     "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated",
+     "title": "U.S. representatives question Manfred, urge league to 'bargain in good faith'",
+     "url": "https://www.espn.com/mlb/story/_/id/50746182/us-representatives-query-manfred-mlb-lockout",
      "source": "ESPN MLB",
-     "take": "Two companies of the Dodgers' owner are no longer under investigation, per ESPN \u2014 one off-field cloud lifts in Los Angeles."
+     "take": "U.S. representatives pressed Manfred to 'bargain in good faith' \u2014 Congress is now part of the labor story."
     }
    ]
   },
@@ -182,52 +182,52 @@
    "name": "National",
    "stories": [
     {
-     "title": "Canada spy chief says Iran likely behind targeting of synagogues and US consulate in Toronto",
-     "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+     "title": "House approves short-term extension of powerful surveillance law",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
      "source": "Guardian US",
-     "take": "Canada's spy chief says Iran was likely behind attacks targeting synagogues and the US consulate in Toronto \u2014 a major attribution with cross-border stakes."
+     "take": "The House approved a short-term extension of the powerful surveillance law \u2014 the warrantless-spying fight gets kicked down the road, again."
     },
     {
-     "title": "Israel approves new settlement expansion in occupied West Bank",
-     "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
-     "source": "Guardian US",
-     "take": "Israel approves new settlement expansion in the occupied West Bank \u2014 a move certain to draw international condemnation."
+     "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+     "source": "PBS NewsHour",
+     "take": "Russia and Ukraine carried out their biggest prisoner swap of the war, with U.S. envoys Witkoff and Kushner traveling to witness the exchange."
     },
     {
-     "title": "Senate Democrats push for ban on electric shock gloves bought by ICE",
-     "url": "https://www.theguardian.com/us-news/2026/dec/16/senate-democrats-electric-shock-gloves-ban-ice",
+     "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+     "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+     "source": "PBS NewsHour",
+     "take": "The Supreme Court will hear Trump's appeal of the $83M E. Jean Carroll defamation verdict \u2014 the case heads to its final arena."
+    },
+    {
+     "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+     "url": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
+     "source": "PBS NewsHour",
+     "take": "Minnesota's charges against the agent in the Pretti killing set up a state-federal legal battle over who prosecutes a federal officer."
+    },
+    {
+     "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
+     "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul",
      "source": "Guardian US",
-     "take": "Senate Democrats push to ban electric shock gloves bought by ICE \u2014 the latest fight over immigration-enforcement equipment."
+     "take": "Democrats released a report denouncing the U.S. immigration court system and calling for its overhaul."
     },
     {
      "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
      "source": "Guardian US",
-     "take": "Homebuilder confidence hits a 15-year low \u2014 a warning sign for the 2027 economy and for housing supply already short nationwide."
+     "take": "Homebuilder confidence fell to a 15-year low \u2014 a warning light for the 2027 economy and housing supply."
     },
     {
-     "title": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
-     "url": "https://www.pbs.org/newshour/politics/trump-will-sit-for-deposition-starting-jan-19-in-10b-defamation-lawsuit-against-bbc",
+     "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+     "url": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
      "source": "PBS NewsHour",
-     "take": "Trump will sit for a deposition starting January 19 in his $10 billion defamation suit against the BBC \u2014 the case moves to sworn testimony."
+     "take": "After dinner with Xi, Trump signaled openness to AI cooperation with China \u2014 a notable softening in the chip-war posture."
     },
     {
-     "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
-     "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
-     "source": "PBS NewsHour",
-     "take": "Commerce Secretary Lutnick faces Senate questioning over Nvidia chip exports to China \u2014 export controls get a public stress test."
-    },
-    {
-     "title": "MacKenzie Scott donates record $1bn to Feeding America amid rising food bank demand",
-     "url": "https://www.theguardian.com/us-news/2026/dec/16/mackenzie-scott-feeding-america-donation",
+     "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+     "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
      "source": "Guardian US",
-     "take": "MacKenzie Scott gives a record $1 billion to Feeding America as food-bank demand rises \u2014 the largest single gift in the charity's history."
-    },
-    {
-     "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
-     "url": "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
-     "source": "Guardian US",
-     "take": "Congress is urged to question Elon Musk over a surge in hate speech on X after a mosque attack \u2014 platform accountability returns to the Hill."
+     "take": "The Supreme Court will consider New Jersey's ammunition limits \u2014 another Second Amendment test with national reach."
     }
    ]
   },
@@ -235,70 +235,53 @@
    "name": "California",
    "stories": [
     {
-     "title": "Trump administration backs clean geothermal power with $4.3-billion loan",
-     "url": "https://www.latimes.com/environment/story/2026-12-16/trump-administration-backs-clean-geothermal-power-with-4-3-billion-loan",
+     "title": "Sinking earth threatens a critical California water canal. Regulators have a dire solution",
+     "url": "https://www.latimes.com/environment/story/2026-12-16/friant-kern-canal-subsidence-groundwater",
      "source": "LA Times California",
-     "take": "The Trump administration backs geothermal with a $4.3 billion loan \u2014 California's clean-power buildout gets an unlikely federal boost."
+     "take": "Sinking earth is threatening a critical California water canal, and regulators' fix is dire \u2014 subsidence is eating the state's plumbing."
     },
     {
-     "title": "Newsom could still win Supreme Court approval of his death penalty commutations, despite setback",
-     "url": "https://calmatters.org/commentary/2026/12/newsom-could-still-win-commutations/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "Newsom could still win Supreme Court approval for his death-penalty commutations despite a setback, CalMatters reports \u2014 the legal path isn't closed."
+     "title": "$200 million in Nvidia chips found inside stolen tractor trailers in the Inland Empire",
+     "url": "https://www.latimes.com/california/story/2026-12-16/200-million-nvidia-chips-recovered",
+     "source": "LA Times California",
+     "take": "$200M in Nvidia chips were found inside stolen tractor trailers in the Inland Empire \u2014 GPU theft is now a nine-figure crime."
     },
     {
      "title": "California high-speed rail won\u2019t meet target to lay track this year",
      "url": "https://calmatters.org/politics/2026/12/california-high-speed-rail-track-end-of-year/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "High-speed rail will miss its target to lay track this year \u2014 another slipped milestone for California's most-watched project."
+     "take": "High-speed rail won't meet its target to lay track this year \u2014 another missed milestone for the state's longest-running project."
     },
     {
-     "title": "Supreme Court will decide if states may bar extra ammunition for AR-15 rifles",
-     "url": "https://www.latimes.com/politics/story/2026-12-16/supreme-court-will-decide-if-states-may-bar-extra-ammunition-for-ar-15-rifles",
-     "source": "LA Times California",
-     "take": "The Supreme Court will decide whether states can bar extra ammunition for AR-15 rifles \u2014 a California-style magazine limit goes national."
-    },
-    {
-     "title": "High levels of \u2018forever chemicals\u2019 found in wake of 2025 Los Angeles wildfires",
-     "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
-     "source": "Guardian US",
-     "take": "High levels of forever chemicals were found after the 2025 Los Angeles wildfires \u2014 the fires' chemical footprint is still being mapped."
-    },
-    {
-     "title": "California missed the deadline for testing drinking water for the presence of microplastics",
-     "url": "https://calmatters.org/commentary/2026/12/microplastics-testing-california-missed-deadline/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "title": "Newsom could still win Supreme Court approval of his death penalty commutations, despite setback",
+     "url": "https://calmatters.org/commentary/2026/12/newsom-could-still-win-commutations/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "California missed its deadline to test drinking water for microplastics \u2014 a first-in-the-nation law is already behind schedule."
-    }
-   ]
-  },
-  {
-   "name": "\ud83c\udf99\ufe0f Podcasts",
-   "stories": [
-    {
-     "title": "Paul Kedrosky: No One Believes Nvidia\u2019s Numbers Anymore",
-     "url": "https://podcasts.apple.com/us/podcast/paul-kedrosky-no-one-believes-nvidias-numbers-anymore/id1744631325?i=1000807808585&uo=4",
-     "source": "Prof G Markets",
-     "take": "Kedrosky's bottom line: no one believes Nvidia's numbers \u2014 analyst targets imply a near-double yet nobody is pounding the table, and he expects Jensen Huang to eventually go 'out the door' \u2022 Nvidia gave Amazon 364 days and Meta 90 days to pay for chips while booking the revenue now; collection time is up from 51 to 64 days, and the stock is around $120, roughly halved \u2022 On SoftBank (CDS ~600bp) he thinks the market is wrong: at the lows, sum-of-the-parts valued its OpenAI stake at ~zero, and past 'Masayoshi is an idiot' episodes returned ~26% in 12 months \u2022 Housing: existing-home sales fell 6% in November, sellers outnumber buyers 73% but won't cut prices; Redfin's Fairweather says only new supply fixes it"
+     "take": "Newsom could still win Supreme Court approval of his death penalty commutations despite a setback \u2014 the legal path isn't closed."
     },
     {
-     "title": "Do you really want to talk to your computer?",
-     "url": "https://podcasts.apple.com/us/podcast/do-you-really-want-to-talk-to-your-computer/id430333725?i=1000807815364&uo=4",
-     "source": "The Vergecast",
-     "take": "The answer: largely no \u2014 not voice-only. People learn visually, verbally and kinesthetically, so the winning interface is multimodal, like Her's Samantha moving between earbud, phone and big screen \u2022 On 'is AI Windows or multi-touch?' Pierce lands on multi-touch, only bigger: an input and output layer on every device \u2014 rework apps to flow across devices, don't throw them away for agents \u2022 Trust is a UI problem: the risk isn't an agent holding your card, it's an agent that can spend, recommend products it has deals on, and never has to tell you \u2022 Kattan Plus, Chris Kattan's empty new streaming service, scores 89.5/90 on the Go90 doom scale"
+     "title": "Senator demands to know why California's largest immigrant prison restricts family contact, including hugs",
+     "url": "https://www.latimes.com/california/story/2026-12-16/senator-demands-to-know-why-californias-largest-immigrant-prison-restricts-family-contact-including-hugs",
+     "source": "LA Times California",
+     "take": "A senator is demanding answers on why California's largest immigrant detention facility restricts family contact, including hugs."
     },
     {
-     "title": "Netflix\u2019s $4 Billion World Cup Bet Raises Stakes for Streaming",
-     "url": "https://podcasts.apple.com/us/podcast/netflixs-%244-billion-world-cup-bet-raises-stakes-for/id326301337?i=1000807883253&uo=4",
-     "source": "Bloomberg Intelligence",
-     "take": "Netflix is paying up to $4 billion for US rights to the 2030 and 2034 World Cups, outbidding Fox \u2014 about $2 billion for 2030 alone vs Fox's ~$485 million this year, a bet on global reach and ad dollars \u2022 The urgency: Netflix's share of US TV viewing fell from 10\u201312% to ~6% as YouTube dominates, and the stock has dropped hard with no big hit this year \u2022 Saudi Arabia folds its EA stake into Savvy Games: ~$13 billion in combined gaming revenue, about 6% of the industry, making it the fifth-largest publisher \u2022 OpenAI may file for an IPO as early as February; Anthropic has the better margins, and token-price pressure is the metric to watch"
+     "title": "Rival gangs are teaming up to steal from L.A. residents, police chief says",
+     "url": "https://www.latimes.com/california/story/2026-12-16/lapd-westside-break-ins-rival-gangs-unite",
+     "source": "LA Times California",
+     "take": "LAPD's chief says rival gangs are teaming up to steal from L.A. residents \u2014 an alliance built purely for burglary."
+    },
+    {
+     "title": "U.S. is slashing the number of free national park entry days next year. Here's what to expect",
+     "url": "https://www.latimes.com/california/story/2026-12-16/us-slashing-number-of-free-national-park-entry-days-next-year",
+     "source": "LA Times California",
+     "take": "Free national park entry days get slashed next year \u2014 plan California park trips around a much shorter list."
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-16T13:23:22.183039-08:00",
+  "fetched_at": "2026-12-16T20:15:47.177383-08:00",
   "dates": [
    "2025-12-17",
    "2025-12-18",
@@ -973,8 +956,8 @@
       343.82
      ]
     },
-    "dayHigh": 345.1,
-    "dayLow": 339.79,
+    "dayHigh": 345.11,
+    "dayLow": 339.78,
     "hi52": 385.12,
     "lo52": 310.4
    },
@@ -1399,7 +1382,7 @@
      ]
     },
     "dayHigh": 698.62,
-    "dayLow": 687.77,
+    "dayLow": 687.76,
     "hi52": 781.62,
     "lo52": 629.28
    },
@@ -2248,7 +2231,7 @@
       326.57
      ]
     },
-    "dayHigh": 328.48,
+    "dayHigh": 328.5,
     "dayLow": 323.2,
     "hi52": 360.83,
     "lo52": 243.42

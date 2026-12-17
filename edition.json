@@ -277,11 +277,64 @@
      "take": "Free national park entry days get slashed next year \u2014 plan California park trips around a much shorter list."
     }
    ]
+  },
+  {
+   "name": "\ud83c\udf99\ufe0f Podcasts",
+   "stories": [
+    {
+     "title": "Why 2026 may have created more swing states",
+     "url": "https://podcasts.apple.com/us/podcast/why-2026-may-have-created-more-swing-states/id1057255460?i=1000807904059&uo=4",
+     "source": "NPR Politics Podcast",
+     "take": "Texas and Georgia are the biggest new swing states \u2014 Democrats swept Texas's Senate seat, governorship and nearly all statewide offices, and North Carolina is now a permanent swing state \u2022 The driver: a broad rejection of Trump, plus demographics \u2014 Texas is 40% Hispanic and inbound Californians aren't all conservative \u2022 Next tier: Iowa and Kansas flipped Senate seats too, and Ohio is probably competitive again \u2022 The catch: contesting Texas is hugely expensive, so campaigns still have to pick their cheapest path to 270"
+    },
+    {
+     "title": "Google Agrees to Let Schools Crack Down on AI for Kids",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "Google's $1B FTC settlement lets schools and parents offer search without AI overviews or AI Mode \u2014 kids were telling parents their brains felt slower without the chatbot \u2022 Four states sued OpenAI, Anthropic and others to halt high-risk model releases \u2022 The dollar is at a two-year high vs. the euro on the AI boom \u2014 analysts are calling it the 'chip dollar' \u2022 U.S. health spending hit $5.7T, over $16,000 per American"
+    },
+    {
+     "title": "Netanyahu Lost. Who Won?",
+     "url": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
+     "source": "The Ezra Klein Show",
+     "take": "Gadi Eisenkot won the premiership \u2014 but with a 47-seat minority bloc; the clearest winners were the Arab parties, whose 19 combined seats give them an effective veto over the government's survival \u2022 Netanyahu fell from 64 seats in 2022 to 46, and remains a threat to return \u2022 Dahlia Scheindlin: the anti-Netanyahu majority is not a left majority \u2014 60\u201363% of Israeli Jews call themselves right-wing \u2022 The new government's first moves: rolling back the judicial overhaul and opening the October 7 inquiry Netanyahu avoided"
+    },
+    {
+     "title": "Are you cyber-pocalypse prepping?",
+     "url": "https://podcasts.apple.com/us/podcast/are-you-cyber-pocalypse-prepping/id201853034?i=1000807928129&uo=4",
+     "source": "Marketplace",
+     "take": "Yes \u2014 mainstream, pragmatic prepping is surging: Epoch AI's Greg Burnham keeps two 7-gallon water tanks, battery packs, cash and a hand-crank radio in his NYC closet \u2022 Costco panic buying is real: 21 of 26 generators unavailable online, ~$1,000 units sold out \u2022 Texas importers have paid $47B in extra tariffs, with an estimated 400,000 job-years lost \u2022 Economists warn new stimulus checks would mostly push prices up \u2014 today's problem is supply, not demand"
+    },
+    {
+     "title": "Nvidia hires a corporate babysitter",
+     "url": "https://podcasts.apple.com/us/podcast/nvidia-hires-a-corporate-babysitter/id1320118593?i=1000807727116&uo=4",
+     "source": "The Indicator from Planet Money",
+     "take": "After a brutal Senate hearing, Jensen Huang created a chief compliance officer role \u2014 compliance expert Matt Kelly calls it possibly 'the highest paid babysitter in corporate history' \u2022 Nvidia had a compliance team but no dedicated CCO, a glaring gap for a national-security-critical exporter \u2022 Kelly's warning: the CEO and board who caused the troubles are still in place, so nobody in compliance wants the job \u2022 About 440,000 Americans hold the compliance-officer title"
+    },
+    {
+     "title": "At The Money: Generating Income with ETF Options",
+     "url": "https://podcasts.apple.com/us/podcast/at-the-money-generating-income-with-etf-options/id730188152?i=1000807910201&uo=4",
+     "source": "Masters in Business",
+     "take": "Bottom line: use NEOS option-writing ETFs as an enhancement, not a replacement, for an equity portfolio \u2022 SPYI and QQQI sell index calls monthly (~7\u20138 weeks out); low volatility means strikes closer to the money on more notional, high volatility the reverse \u2022 SPYH spends part of the premium on a put-spread collar (long put 4\u20136% out, short 12\u201314% out) for downside smoothing at a lower payout \u2022 CSHI adds ~1\u20131.5%/yr over T-bills by selling deep-out S&P put spreads; crypto fund BTCI has distributed 25\u201330% annualized"
+    },
+    {
+     "title": "The Two Great Fears Driving the AI Debate",
+     "url": "https://podcasts.apple.com/us/podcast/the-two-great-fears-driving-the-ai-debate/id1680633614?i=1000807916025&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "The two fears: P(doom) \u2014 AI destroys humanity or escapes control \u2014 and P(orwell) \u2014 AI risk fears get used to justify authoritarian policy and concentrated power, which for some is now the bigger worry \u2022 G20 leaders warned an AI catastrophe could be weeks away; Carney proposed a Technology Stability Board, which Trump flatly rejected \u2022 The TRACE Act would put banking-style KYC on open-weight model downloads; critics call it security theater \u2022 OpenAI proposed a new federal AI agency with pre-deployment safety checkpoints"
+    },
+    {
+     "title": "The Case For Open Source AI \u2014\u00a0With Clem Delangue",
+     "url": "https://podcasts.apple.com/us/podcast/the-case-for-open-source-ai-with-clem-delangue/id1522960417?i=1000807869123&uo=4",
+     "source": "Big Technology Podcast",
+     "take": "Hugging Face CEO Clem Delangue: open source is the only path where every company can be an AI company, instead of a few labs holding all capability \u2022 His security argument: concentrating capability is the risk \u2014 Hugging Face defended itself from an agent-based attack using NVIDIA's version of the open GLM 5.2 on its own infrastructure \u2022 Open-weight models have flipped OpenRouter share to roughly 70\u201380%, from closed models' ~80% in late 2025 \u2022 NVIDIA's ~$13B acquisition of Hugging Face is on track to close in the first half of next year"
+    }
+   ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-16T20:15:47.177383-08:00",
+  "fetched_at": "2026-12-16T20:43:35.712729-08:00",
   "dates": [
    "2025-12-17",
    "2025-12-18",
@@ -1353,7 +1406,7 @@
       694.39,
       697.06,
       696.65,
-      697.47,
+      697.46,
       696.77,
       697.56,
       697.49,
@@ -1731,8 +1784,8 @@
       632.03,
       631.15,
       631.4,
-      632.7,
-      635.66,
+      632.59,
+      635.68,
       635.29,
       635.13,
       634.27,
@@ -2155,7 +2208,7 @@
       325.25,
       325.11,
       325.17,
-      324.07,
+      324.05,
       324.51,
       326.68,
       326.05,

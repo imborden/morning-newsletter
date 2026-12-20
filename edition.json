@@ -1,57 +1,57 @@
 {
- "date": "2026-12-19",
- "updated_label": "EVENING UPDATE \u00b7 8:14 PM PT",
+ "date": "2026-12-20",
+ "updated_label": "MORNING EDITION \u00b7 9:00 AM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-     "source": "Ars Technica",
-     "take": "Google drops the version numbers and ships Helium as its new lightweight option, replacing a Hydrogen release that is barely a month old \u2014 the naming churn tells the story."
+     "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+     "source": "TechCrunch",
+     "take": "Anthropic says its tighter research limits are a safety call and admits the approach will be unpopular \u2014 rivals hear a competitive edge dressed up as caution."
     },
     {
-     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-     "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-     "source": "Ars Technica",
-     "take": "Ars calls it a sci-fi trilogy for the ages; Wired is cooler, praising the spectacle and calling the story shallow \u2014 a split verdict for opening weekend."
-    },
-    {
-     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-     "source": "NPR News",
-     "take": "Former insiders tell NPR both labs put winning ahead of safety \u2014 the sharpest version yet of a charge both companies keep having to answer."
-    },
-    {
-     "title": "Leading Google AI researcher resigns, warning of \u2018AI Chernobyl\u2019 and calling for slowdown",
-     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "title": "As AI upends cybersecurity, \u2018bug bounty\u2019 hunters navigate a rapidly changing industry",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
      "source": "Guardian US",
-     "take": "A leading DeepMind researcher quit warning of an 'AI Chernobyl' and calling for a slowdown; his own essay says development must slow now."
+     "take": "AI is flooding maintainers with bug reports, and hunters and maintainers alike worry the volume itself becomes the next breach risk."
     },
     {
-     "title": "State Department takes systems offline amid cybersecurity investigation",
-     "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-     "source": "Ars Technica",
-     "take": "State pulled systems offline for a cybersecurity investigation, the second big federal-adjacent outage story of the day."
+     "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "source": "Wired",
+     "take": "OpenAI's desktop agent played Candy Crush, answered TikTok DMs and haggled $20 off Doc Martens \u2014 scary fast is the verdict."
     },
     {
-     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-     "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-     "source": "Ars Technica",
-     "take": "Chemists turned CO2 pulled from air into recyclable plastic \u2014 early-stage, but a genuinely elegant carbon loop if it scales."
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "source": "TechCrunch",
+     "take": "A controller calls the SMART system's integration hasty, in the one workplace where confused and frustrated is not an acceptable UX outcome."
     },
     {
-     "title": "Anthropic wants to solve biology. It needs scientists\u2019 help.",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "source": "Ars Technica",
-     "take": "Anthropic is recruiting scientists for a biology push \u2014 the frontier labs are now competing for wet-lab talent, not just GPUs."
+     "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+     "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "source": "TechCrunch",
+     "take": "Casado has gone all-in: a persistent Westworld-inspired world at home, with Grokbot building a 'Weird Science' house around him."
     },
     {
-     "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-     "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+     "title": "The Xteink X4 Classic is a great mini-reader, but it\u2019s not really distraction-free",
+     "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+     "source": "TechCrunch",
+     "take": "At $59 the X4 Classic punches above its weight \u2014 just beware the app store undermining the distraction-free pitch. Relevant if the X3 ever needs a sibling."
+    },
+    {
+     "title": "What drove 2026\u2019s extraordinary heat and storms? El Ni\u00f1o is only part of the answer.",
+     "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
      "source": "Ars Technica",
-     "take": "E-commerce skimmers are back, meaner and stealthier \u2014 a holiday-shopping warning worth heeding before the last-minute rush."
+     "take": "A whole month averaged more than 2\u00b0C above baseline \u2014 El Ni\u00f1o explains some of 2026's extremes, not all of them."
+    },
+    {
+     "title": "Kathy Hochul\u2019s veto looks like good news for NYC surveillance pricing ban",
+     "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+     "source": "TechCrunch",
+     "take": "NYC passed its own ban on surveillance pricing on December 12, and Hochul's veto elsewhere may leave that stronger local rule standing."
     }
    ]
   },
@@ -59,46 +59,40 @@
    "name": "Marketing",
    "stories": [
     {
-     "title": "Ticker: Chris Jansing Signs Off From MS NOW, Skydance 60 Minutes Report Leaked",
-     "url": "https://www.adweek.com/tvnewser/ticker-chris-jansing-signs-off-from-ms-now-skydance-60-minutes-report-leaked/",
-     "source": "Adweek",
-     "take": "Chris Jansing signs off at MS NOW, and a Skydance 60 Minutes report leaked \u2014 a busy day in TV-news churn, via Adweek's ticker."
-    },
-    {
-     "title": "I predicted 2026\u2019s biggest graphic design trends. Here\u2019s what I got wrong",
-     "url": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong",
-     "source": "Creative Bloq",
-     "take": "Creative Bloq's trend forecaster grades his own 2026 predictions and owns what he got wrong \u2014 a useful, honest year-end design audit."
+     "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+     "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+     "source": "Guardian US",
+     "take": "Agencies say bookings are already disappearing to AI models as cost pressure mounts \u2014 they want disclosure before the substitution becomes invisible."
     },
     {
      "title": "Netflix viewer numbers could fall off a cliff in 2027 \u2013 here's why",
      "url": "https://www.creativebloq.com/news/netflix-viewer-numbers-could-fall-off-a-cliff-in-2027-heres-why",
      "source": "Creative Bloq",
-     "take": "Creative Bloq flags why Netflix viewing could drop sharply in 2027 \u2014 the measurement and licensing shifts behind the cliff are the real story."
+     "take": "The big hits are over, the best new shows are elsewhere and the ads keep coming \u2014 a rough case for what subscribers are paying for."
     },
     {
-     "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-     "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-     "source": "Guardian US",
-     "take": "Modelling agencies want brands to disclose AI-generated models \u2014 disclosure is becoming the industry's line in the sand."
-    },
-    {
-     "title": "Ikea's ingenious wardrobe jacket has Ryan Air trembling",
-     "url": "https://www.creativebloq.com/news/ikeas-ingenious-wardrobe-jacket-has-ryan-air-trembling",
+     "title": "I predicted 2026\u2019s biggest graphic design trends. Here\u2019s what I got wrong",
+     "url": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong",
      "source": "Creative Bloq",
-     "take": "Ikea's wardrobe-jacket stunt is the kind of physical, shareable product joke Ryanair's baggage fees made inevitable."
+     "take": "A designer marks his own homework a year on \u2014 useful calibration for anyone about to publish a 2027 trends deck."
     },
     {
-     "title": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
-     "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+     "title": "2026 was a landmark year for video game art \u2013 here are 10 games that impressed",
+     "url": "https://www.creativebloq.com/features/2026-was-a-landmark-year-for-video-game-art-here-are-10-games-that-impressed",
      "source": "Creative Bloq",
-     "take": "Frutiger Jolly, the tacky Y2K gloss trend everyone loves to hate, explained \u2014 nostalgia cycles keep eating design."
+     "take": "From GTA 6 to Control Resonant, the games that made a critic stop playing and just admire the view."
     },
     {
-     "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-     "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-     "source": "Guardian US",
-     "take": "Dune: Part Three's first China showings were reportedly cancelled after a Dalai Lama comment \u2014 a reminder how fast geopolitics can hit a global rollout."
+     "title": "5 reasons Apple's new iPad mini is a creative's best friend",
+     "url": "https://www.creativebloq.com/features/5-reasons-apples-new-ipad-mini-is-a-creatives-best-friend",
+     "source": "Creative Bloq",
+     "take": "Creative Bloq makes the case the new mini is the perfect match for digital artists \u2014 small canvas, serious tool."
+    },
+    {
+     "title": "Cinema's hilarious remake of \"paywalled\" Avengers Doomsday scene goes viral",
+     "url": "https://www.creativebloq.com/news/cinema-goes-viral-for-hilarious-remake-of-paywalled-avengers-doomsday-scene",
+     "source": "Creative Bloq",
+     "take": "A cinema chain remade a paywalled Doomsday scene on the cheap and went viral \u2014 who needs Disney's Infinity Vision?"
     }
    ]
   },
@@ -106,46 +100,46 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
-     "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+     "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
+     "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+     "source": "ESPN NBA",
+     "take": "ESPN's insiders unpack the Gary Trent Jr. cap circumvention case and how the punishment compares with the Kawhi Leonard affair."
+    },
+    {
+     "title": "The Bucks were mismanaged long before they were caught cheating, and now they need an organizational overhaul",
+     "url": "https://www.cbssports.com/nba/news/bucks-gary-trent-jr-salary-cap-circumvention-jon-horst-mismanagement/",
      "source": "CBS Sports NBA",
-     "take": "Final word: Milwaukee loses two first-round picks and pays $15M for circumventing the cap in the Gary Trent Jr. deal, with the GM suspended \u2014 the NBA's hardest cap punishment in years."
+     "take": "Milwaukee is reportedly evaluating its basketball leadership while Jon Horst is suspended \u2014 CBS argues the cheating was a symptom, not the disease."
+    },
+    {
+     "title": "In final outing as teenager, Flagg pours in 48 points in Mavericks' victory",
+     "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+     "source": "ESPN NBA",
+     "take": "Cooper Flagg, 19, went for 48 with 7 rebounds, 8 assists, 3 steals and 2 blocks in Dallas's 128-107 win \u2014 one last teenage statement game."
+    },
+    {
+     "title": "Shorthanded Lakers stay 'connected' in victory over Nuggets",
+     "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
+     "source": "ESPN NBA",
+     "take": "Down two starters including Luka Don\u010di\u0107, on a back-to-back to end a road trip, the Lakers still outlasted Denver 114-106."
     },
     {
      "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
      "source": "CBS Sports NBA",
-     "take": "After a loss to Washington and Mike Brown calling out his starters, reports say everyone except Brunson and Towns is up for grabs in New York's sluggish title defense."
+     "take": "Seven losses in 10 have the defending champs reportedly willing to break up their core \u2014 everyone but Brunson and Towns is in play."
     },
     {
-     "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
-     "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
-     "source": "CBS Sports NBA",
-     "take": "Ajay Mitchell's season is over with torn ACL and MCL ligaments \u2014 another key man down for an injury-ravaged Thunder team that now has to look at trade options."
-    },
-    {
-     "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
-     "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
-     "source": "CBS Sports NBA",
-     "take": "A'ja Wilson and Bam Adebayo are engaged and expecting their first child \u2014 the happiest headline of the NBA day."
-    },
-    {
-     "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-     "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
-     "source": "CBS Sports NBA",
-     "take": "Haliburton is set to miss extended time with another hamstring injury, leaving Indiana in a real bind."
-    },
-    {
-     "title": "The Nuggets are making moves for Nikola Joki\u0107. Will the Warriors do the same for Stephen Curry?",
-     "url": "https://www.cbssports.com/nba/news/warriors-trade-rumors-nba-stephen-curry-nuggets-nikola-jokic/",
-     "source": "CBS Sports NBA",
-     "take": "Denver is building aggressively around Joki\u0107; the open question is whether Golden State will do the same for Curry while his window is open."
+     "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+     "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+     "source": "ESPN NBA",
+     "take": "Ajay Mitchell tore his ACL and MCL against Charlotte \u2014 another key rotation player gone for a Thunder team running out of healthy bodies."
     },
     {
      "title": "NBA expansion is coming to Las Vegas and Seattle: Everything we know right now",
      "url": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
      "source": "ESPN NBA",
-     "take": "Expansion to Las Vegas and Seattle is coming \u2014 ESPN lays out ownership, timing and what we actually know right now."
+     "take": "The league is expected to approve ownership groups for Las Vegas and Seattle \u2014 what expansion means for both cities and the other 30 teams."
     }
    ]
   },
@@ -153,40 +147,40 @@
    "name": "MLB",
    "stories": [
     {
+     "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+     "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+     "source": "ESPN MLB",
+     "take": "The final CBA talks of the year ended with no movement toward ending the lockout \u2014 baseball's labor war rolls into 2027."
+    },
+    {
      "title": "MLB CBA negotiations timeline: Where everything stands as the lockout drags on",
      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
      "source": "CBS Sports MLB",
-     "take": "Where the lockout stands tonight: MLB and the union stuck to details in the final talks of 2026 with no movement \u2014 CBS maps the timeline from here."
+     "take": "A step-by-step tracker of the 10th work stoppage in baseball history, for when you need to check what has actually happened versus what was rumored."
     },
     {
-     "title": "MLB says teams can no longer wear Pride Night uniforms, citing 'needless, counterproductive controversy'",
-     "url": "https://www.cbssports.com/mlb/news/mlb-prohibits-pride-night-uniforms-controversy/",
-     "source": "CBS Sports MLB",
-     "take": "Settled today: Manfred's memo ends special Pride Night uniforms and rainbow caps, citing 'needless, counterproductive controversy' \u2014 the Giants are the team most visibly affected."
+     "title": "After liaison to Latino players resigns, MLBPA chief defends union solidarity",
+     "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
+     "source": "ESPN MLB",
+     "take": "Bruce Meyer calls it offensive that owners think Latino players might break ranks \u2014 solidarity is the union's whole leverage play right now."
     },
     {
-     "title": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
-     "url": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/",
-     "source": "CBS Sports MLB",
-     "take": "18-year-old sensation Shoki Oda signed with the Yomiuri Giants despite strong MLB interest, pitching in NPB first ahead of a potential later move."
+     "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+     "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+     "source": "ESPN MLB",
+     "take": "Teams can still hold Pride Night events, but the special uniforms and hats the Dodgers and Giants wore since 2023 are gone."
     },
     {
      "title": "Skenes denies long-term deal with Pirates is 'off the board'",
      "url": "https://www.espn.com/mlb/story/_/id/50801161/paul-skenes-says-extension-pirates-not-board",
      "source": "ESPN MLB",
-     "take": "Paul Skenes says a long-term Pirates extension is not off the board \u2014 notable pushback on the assumption Pittsburgh can't keep him."
+     "take": "Paul Skenes says he hasn't talked extension with Pittsburgh in over two years \u2014 but he hasn't ruled one out, either."
     },
     {
-     "title": "Biggest contender holes coming from free agent frenzy",
-     "url": "https://www.espn.com/mlb/story/_/id/50732182/contender-holes-free-agency-lockout",
+     "title": "Japanese sensation Oda, 18, to pitch in NPB ahead of potential MLB move",
+     "url": "https://www.espn.com/mlb/story/_/id/50816115/mlb-hopeful-shoki-oda-pitch-npb-yomiuri-giants",
      "source": "ESPN MLB",
-     "take": "ESPN grades the biggest contender holes left by the free-agent frenzy and where all 30 teams stand heading into the lockout winter."
-    },
-    {
-     "title": "'That division stinks': State of the AL West, from best moves to biggest needs",
-     "url": "https://www.espn.com/mlb/story/_/id/50810378/al-west-state-mariners-rangers-astros-angels-athletics",
-     "source": "ESPN MLB",
-     "take": "State of the AL West: best moves, biggest needs, and one verdict \u2014 'that division stinks.'"
+     "take": "Shoki Oda, 18 with a near-100 mph fastball, chose Tokyo's Yomiuri Giants over MLB interest \u2014 for now."
     }
    ]
   },
@@ -194,52 +188,52 @@
    "name": "National",
    "stories": [
     {
-     "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+     "title": "Trump says US report on election fraud and foreign interference submitted",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
      "source": "Guardian US",
-     "take": "A U.S. strike on an alleged drug vessel in the Pacific left three survivors \u2014 the latest in the administration's maritime campaign, with details still thin tonight."
+     "take": "Trump says the report is comprehensive and will be declassified 'at the appropriate time' \u2014 no details, no date."
     },
     {
-     "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
-     "source": "Guardian US",
-     "take": "Vance fought through jeers and boos at Turning Point's AmericaFest in Phoenix to deliver his populist pitch \u2014 not the coronation lap the stage was built for."
-    },
-    {
-     "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-     "source": "Guardian US",
-     "take": "Rubio determined Somali refugees without permanent residence can be deported and called them a threat \u2014 thousands of people are now in legal limbo."
-    },
-    {
-     "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-     "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+     "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+     "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
      "source": "PBS NewsHour",
-     "take": "Ohio's Supreme Court upheld the state's ban on hormone therapy and puberty blockers for trans youth."
+     "take": "The batch included a new CFPB head, two SEC members and five U.S. attorneys, confirmed as the majority's session wound down."
+    },
+    {
+     "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+     "url": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+     "source": "PBS NewsHour",
+     "take": "The NDAA \u2014 pay raises and Pentagon policy, usually must-pass \u2014 broke a six-decade streak and did not advance."
+    },
+    {
+     "title": "U.S. spy powers set for temporary extension as Congress gives final approval",
+     "url": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+     "source": "PBS NewsHour",
+     "take": "Supporters call the surveillance tool essential for national security; civil-liberties critics wanted stronger privacy protections and got a temporary extension instead."
+    },
+    {
+     "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+     "source": "NPR News",
+     "take": "The Senate passed the Protect College Sports Act 71-27: national rules on athlete pay and transfers, booster limits, and international athletes capped at 20% from 2029."
     },
     {
      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
      "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
      "source": "PBS NewsHour",
-     "take": "'Pack your patience,' DOT says: a massive storm threatens Christmas travel across the eastern half of the U.S. in the busiest week of the year."
+     "take": "Snow, wind and severe storms could snarl holiday travel for millions starting Tuesday \u2014 DOT's advice is to pack patience."
     },
     {
-     "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
-     "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-     "source": "PBS NewsHour",
-     "take": "A U.S. soldier was convicted of wire fraud over bets on Maduro's ouster in Venezuela \u2014 the prediction-market case NPR breaks down tonight."
-    },
-    {
-     "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-     "source": "NPR News",
-     "take": "The House ethics panel referred Rep. Cory Mills to DOJ for a criminal investigation \u2014 a rare, serious escalation."
-    },
-    {
-     "title": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
-     "url": "https://www.theguardian.com/us-news/2026/dec/18/oklahoma-sues-trump-administration-epstein",
+     "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: \u2018This is insane\u2019",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
      "source": "Guardian US",
-     "take": "Deeply conservative Oklahoma became the first state to sue the Trump administration over the Epstein files, after the president's veto \u2014 the politics are scrambling fast."
+     "take": "The FDA greenlit a trial of chlorine dioxide on 100 cancer patients by a self-described independent inventor \u2014 critics are stunned."
+    },
+    {
+     "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+     "source": "Guardian US",
+     "take": "Organizers reportedly played pre-recorded cheers as critics disrupted Vance at the event Charlie Kirk founded \u2014 a sign of the fractures on the right."
     }
    ]
   },
@@ -247,59 +241,100 @@
    "name": "California",
    "stories": [
     {
-     "title": "Bear roaming Thousand Oaks captured and released into national forest",
-     "url": "https://www.latimes.com/environment/story/2026-12-19/bear-roaming-thousand-oaks-captured-released-into-national-forest",
-     "source": "LA Times California",
-     "take": "The bear roaming Thousand Oaks was captured and released into a national forest \u2014 a clean ending to the day's most-watched local wanderer."
-    },
-    {
-     "title": "A win for UC faculty on clean energy as judge orders Trump admin to reinstate $1.25 billion",
-     "url": "https://www.latimes.com/environment/story/2026-12-19/judge-orders-trump-admin-to-reinstate-1-25-billion-in-canceled-california-clean-energy-funds",
-     "source": "LA Times California",
-     "take": "A judge ordered the Trump administration to reinstate $1.25 billion in cancelled California clean-energy funds \u2014 a big win for UC faculty and the state's energy projects."
-    },
-    {
      "title": "Snow, high tides headed to Southern California during Christmas week. Expect travel disruptions",
      "url": "https://www.latimes.com/california/story/2026-12-19/snow-high-tides-headed-to-southern-california-during-christmas-week",
      "source": "LA Times California",
-     "take": "Snow and high tides are headed to Southern California during Christmas week \u2014 expect travel disruptions on top of the holiday crush."
-    },
-    {
-     "title": "Trio of earthquakes rattle the Los Angeles area Saturday",
-     "url": "https://www.latimes.com/california/story/2026-12-19/two-earthquakes-rattle-los-angeles-area-early-saturday",
-     "source": "LA Times California",
-     "take": "A trio of earthquakes rattled the Los Angeles area Saturday \u2014 no major damage reported, but a jittery start to the weekend."
-    },
-    {
-     "title": "Gangs, Wi-Fi jamming, GPS: A new breed of burglary ring targeting L.A.'s rich, police say",
-     "url": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
-     "source": "LA Times California",
-     "take": "Police say a new breed of burglary ring is using Wi-Fi jamming and GPS to target L.A.'s rich \u2014 the methods are the warning."
-    },
-    {
-     "title": "Newport Beach cop used Flock cameras to track wife, teen daughter for 2 years, D.A. says",
-     "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-     "source": "LA Times California",
-     "take": "Prosecutors say a Newport Beach officer used Flock cameras to track his wife and teen daughter for two years \u2014 a surveillance-abuse case with statewide implications."
-    },
-    {
-     "title": "FAA lifts partial ground stop at LAX after reported radar issue",
-     "url": "https://www.latimes.com/california/story/2026-12-18/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue",
-     "source": "LA Times California",
-     "take": "The FAA lifted its partial LAX ground stop after a reported radar issue \u2014 flights moving again ahead of the holiday peak."
+     "take": "Strong storms, 70 mph winds, mountain snow and extreme king tides threaten SoCal travel over Christmas week, with Amtrak service suspended."
     },
     {
      "title": "California\u2019s minimum wage is climbing above $17 an hour. It\u2019s even more in these cities",
      "url": "https://calmatters.org/politics/2026/12/new-law-california-minimum-wage/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "California's minimum wage climbs above $17 an hour, and higher still in many cities \u2014 CalMatters breaks down who gets what, where."
+     "take": "The statewide floor hits $17.40 next year on inflation adjustments \u2014 fast-food workers are already at $20, and many cities go higher."
+    },
+    {
+     "title": "A win for UC faculty on clean energy as judge orders Trump admin to reinstate $1.25 billion",
+     "url": "https://www.latimes.com/environment/story/2026-12-19/judge-orders-trump-admin-to-reinstate-1-25-billion-in-canceled-california-clean-energy-funds",
+     "source": "LA Times California",
+     "take": "UC researchers challenged the cancellation of 284 projects in 2025; a judge ordered the $1.25 billion restored."
+    },
+    {
+     "title": "FEMA unlocks $1 billion for 2028 Olympics security \u2014 far below L.A.'s estimated bill",
+     "url": "https://www.latimes.com/california/story/2026-12-19/fema-unlocks-1b-for-2028-olympics-safety-still-shy-of-la-ask",
+     "source": "LA Times California",
+     "take": "FEMA opened applications for about $1 billion in public-safety funding for the 2028 Games \u2014 well short of what L.A. says it needs."
+    },
+    {
+     "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
+     "url": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
+     "source": "LA Times California",
+     "take": "Chief Jim McDonnell has found policy violations far less often than his two predecessors, a Times data analysis of 74 shootings shows."
+    },
+    {
+     "title": "Raman puts pragmatism over politics in her first week as L.A. mayor",
+     "url": "https://www.latimes.com/california/story/2026-12-20/raman-puts-pragmatism-over-politics-in-her-first-week-as-la-mayor",
+     "source": "LA Times California",
+     "take": "L.A.'s new mayor spent week one on junk-strewn roadsides and El Ni\u00f1o preparedness, steering clear of divisive fights."
+    },
+    {
+     "title": "The cost of going to college came down during the Newsom era. Here\u2019s how",
+     "url": "https://calmatters.org/education/higher-education/2026/12/college-cost-newsom/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "State spending added about $1.5 billion in student aid eligibility and grants since Newsom took office \u2014 and college got cheaper for it."
+    },
+    {
+     "title": "Bear roaming Thousand Oaks captured and released into national forest",
+     "url": "https://www.latimes.com/environment/story/2026-12-19/bear-roaming-thousand-oaks-captured-released-into-national-forest",
+     "source": "LA Times California",
+     "take": "The Ventura County bear's GPS collar had failed in November, which is why tracking it took weeks; it is now back in the national forest."
+    }
+   ]
+  },
+  {
+   "name": "\ud83c\udf99\ufe0f Podcasts",
+   "stories": [
+    {
+     "title": "12 Ways Real People Are Using AI",
+     "url": "https://podcasts.apple.com/us/podcast/12-ways-real-people-are-using-ai/id1680633614?i=1000808516178&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "The 12, in order: 1) a non-coder Michigan superintendent built a student-behavior app replacing a commercial product \u2022 2) a cybersecurity engineer built 50+ tools with Kiro and Claude Code mapping what runs where across AWS \u2022 3) a transit dispatch manager built a Claude skill that runs the driver run-pick and checks payroll codes \u2022 4) a 73-year-old renovation owner uses Claude as chief of staff across email, calendar and QuickBooks \u2022 5) a family acrylic business built one platform for five storefronts with Claude Code and Codex, no software team \u2022 6) a solo game maker had Codex build his whole Wordle-meets-Scrabble game from a spec \u2022 7) a Moroccan real-estate team turns recorded calls into CRM next-step cards \u2022 8) two founders with day jobs run a continuing-ed business with AI and no staff \u2022 9) a solo horror dev shipped a Steam game with AI code, video and 3D \u2014 now paused over player hostility to AI games \u2022 10) a neurosurgeon built a HIPAA-compliant practice system with Claude Code and Codex \u2022 11) a fall-detection firm built an internal deck app that keeps health data out of outside AI tools \u2022 12) a Swedish math teacher built a text expander adopted company-wide \u2022 Pattern: the person who does the job builds the tool, coding background or not"
+    },
+    {
+     "title": "The newest AI panic",
+     "url": "https://podcasts.apple.com/us/podcast/the-newest-ai-panic/id1346207297?i=1000808516242&uo=4",
+     "source": "Today, Explained",
+     "take": "The panic: AI progress in math and cryptography might break RSA encryption far sooner than quantum computers were supposed to \u2022 Anthropic's lattice-cryptography papers were theoretical \u2014 experts called the result a 'galactic algorithm' no existing quantum machine can run \u2022 Then on Dec. 2 the NSA told everyone to accelerate the switch to post-quantum cryptography anyway \u2022 Bottom line: the threat is hypothetical today, but AI's pace means it might not be in a year or five \u2014 a Y2K-style scramble may follow"
+    },
+    {
+     "title": "This List Will Make Your Life Better in 2027",
+     "url": "https://podcasts.apple.com/us/podcast/this-list-will-make-your-life-better-in-2027/id1200361736?i=1000808506851&uo=4",
+     "source": "The Daily",
+     "take": "The list itself: two minutes of unbroken eye contact with someone you love \u2022 a nightly 9:30 p.m. 'tell me something good' alarm and a running list of the day's good things \u2022 turn habits into month-long projects \u2014 a month of guitar, 20 minutes of nightly Tai Chi, a friend called daily \u2022 call regular dinners a 'club,' take walks ('it is solved by walking'), introduce yourself to strangers at shows and on planes \u2022 learn a word like komorebi \u2014 sunlight filtering through trees \u2014 and share it when you see it \u2022 show up: go to the funeral, and mail cards for no occasion at all"
+    },
+    {
+     "title": "Trump\u2019s billion-dollar National Guard deployments",
+     "url": "https://podcasts.apple.com/us/podcast/trumps-billion-dollar-national-guard-deployments/id1222114325?i=1000808294859&uo=4",
+     "source": "Up First",
+     "take": "More than a year in, thousands of armed Guard troops still patrol D.C. \u2014 about 3,000 from some 20 states, with no arrest power and no law-enforcement training \u2022 The Supreme Court ruled Trump could not send the Guard into Illinois over the governor's objection, and troops pulled out of Illinois, California and Oregon \u2022 D.C. is the exception because the president controls its Guard, so that deployment is much harder to challenge and a case is still pending \u2022 Residents told an eight-hour council hearing no child should get used to a city 'crawling with National Guard'"
+    },
+    {
+     "title": "A Third of Everything Is Now Made in China",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "China now accounts for 30% of global manufacturing per the UN, up from 5% at the start of the millennium \u2022 It dominates both ends at once \u2014 textiles and low-end goods plus advanced chemicals, shipbuilding and increasingly semiconductors \u2022 The system behind it: ports, cheap credit and industrial policy, with an estimated $5 trillion in industrial spending 2019-2024 \u2022 Xi chose factories over a U.S.-style consumer economy; U.S. tariffs and tech cutoffs have done little to rein it in, and economists warn there may not be enough customers for what China produces"
+    },
+    {
+     "title": "Violent anti-government protests in Israel",
+     "url": "https://podcasts.apple.com/us/podcast/violent-anti-government-protests-in-israel/id135067274?i=1000808472307&uo=4",
+     "source": "Global News Podcast",
+     "take": "For a second weekend, Netanyahu supporters rallied in Tel Aviv against PM Eisenkot; 29 police were injured, the Ayalon Highway was blocked for hours and dozens were arrested \u2022 Netanyahu addressed the crowd by video \u2014 'We will fight in the streets\u2026 everywhere' \u2014 and opposes Eisenkot's October 7 inquiry \u2022 Correspondents note Eisenkot is right-wing and pro-settlement, so the 'left-wing' label is about bringing the government down, not policy \u2022 Also in the episode: Romania shot down a suspected Russian drone after three cargo ships were attacked off its coast"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-19T20:15:25.779003-08:00",
+  "fetched_at": "2026-12-20T09:01:52.945229-08:00",
   "dates": [
    "2025-12-19",
    "2025-12-22",

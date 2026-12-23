@@ -265,11 +265,94 @@
      "take": "A lawsuit says taxpayer-funded veterans housing promised stability and delivered hardship instead."
     }
    ]
+  },
+  {
+   "name": "\ud83c\udf99\ufe0f Podcasts",
+   "stories": [
+    {
+     "title": "Claude Opus 5.6: Everything You Need to Know",
+     "url": "https://podcasts.apple.com/us/podcast/claude-opus-5-6-everything-you-need-to-know/id1680633614?i=1000808962860&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "Answer: Opus 5.6 is the new benchmark leader (Intelligence Index 65, #1), but testers call it spiky, slow and over-guarded \u2014 plan with Opus, consider building with GPT-6.3 Astra, use High/XHigh not Max, and give it a deadline and the full task up front \u2022 It beat Gemini 4 Neon by ~8 points on Terminal-Bench 4.1, yet matched Astra on BugBench at nearly 10x the cost \u2022 Guardrail refusals on legitimate work drove much of the backlash"
+    },
+    {
+     "title": "Netflix Looks for New Growth Opportunities as Competition Gains Ground",
+     "url": "https://podcasts.apple.com/us/podcast/netflix-looks-for-new-growth-opportunities-as-competition/id326301337?i=1000808928604&uo=4",
+     "source": "Bloomberg Intelligence",
+     "take": "Netflix has won the streaming wars but is losing the attention wars: Nielsen puts it at 6.4% of U.S. viewing vs. YouTube's 13.5%, despite a $20B content budget \u2022 Growth is slowing (~16% to ~10% projected), so price hikes (expected in 2027) and ads are the levers \u2022 Big bet: nearly $2B for the 2030 men's World Cup, with more aggressive sports rights likely"
+    },
+    {
+     "title": "DF Direct Special: Digital Foundry's Best Game Graphics of 2026",
+     "url": "https://podcasts.apple.com/us/podcast/df-direct-special-digital-foundrys-best-game-graphics/id1596728253?i=1000808879239&uo=4",
+     "source": "Digital Foundry Direct Weekly",
+     "take": "Answer \u2014 Best Game Graphics of 2026: 1. GTA VI, 2. Gears of War: E-Day, 3. Crimson Desert, 4. Zelda: Ocarina of Time (Switch 2), 5. Halo: Campaign Evolved, 6. 007 First Light, 7. Assassin's Creed Black Flag Resynced, 8. Resident Evil Requiem, 9. Pragmata, 10. Saros \u2022 GTA VI was called arguably the most technically impressive game of the generation \u2014 caveat: 30 FPS and ~170\u2013180 ms input lag \u2022 Honorable mentions: Star Wars Galactic Racer, Ace Combat 8, Marathon"
+    },
+    {
+     "title": "Interim head chosen to lead United Nations",
+     "url": "https://podcasts.apple.com/us/podcast/interim-head-chosen-to-lead-united-nations/id135067274?i=1000808801453&uo=4",
+     "source": "Global News Podcast",
+     "take": "Catherine Pollard will be interim UN Secretary-General Jan 1\u2013Feb 28, 2027 \u2014 the first woman to lead the UN \u2014 after 11 deadlocked voting rounds blocked other candidates \u2022 The ECB warned people to keep cash at home, singling out Anthropic's Claude Mythos as a hacker game-changer \u2022 A dementia jab cut tau by nearly three quarters in an early trial"
+    },
+    {
+     "title": "US Congress passes export controls on AI chips",
+     "url": "https://podcasts.apple.com/us/podcast/us-congress-passes-export-controls-on-ai-chips/id135067274?i=1000808904691&uo=4",
+     "source": "Global News Podcast",
+     "take": "Congress passed the most comprehensive AI chip export controls in its history, per Rep. Brian Mast \u2014 China threatened countermeasures and the EU objected \u2022 A report says 7,000+ were killed in Iran's January protest crackdown, with 200+ still on death row \u2022 DRC Ebola has killed 6,000+ as fighting fuels spread; a 4th-century BC mosaic was unearthed where Aristotle taught Alexander"
+    },
+    {
+     "title": "A precarious oil market stasis",
+     "url": "https://podcasts.apple.com/us/podcast/a-precarious-oil-market-stasis/id201853034?i=1000808955034&uo=4",
+     "source": "Marketplace",
+     "take": "Oil's calm is fragile: gas averages $3.35/gal, but 5\u20136M+ barrels/day of capacity is inaccessible and refineries skipped maintenance, raising outage risk \u2022 Consumer confidence plunged (102.4 to 92.2) as prices sit a third above pre-pandemic \u2022 California wildfire insurance: FAIR Plan policies ballooned from ~270k in 2022 to nearly 700k"
+    },
+    {
+     "title": "\"Dear Kelvin\": Investigating the Secret Origin of Sports Video Games",
+     "url": "https://podcasts.apple.com/us/podcast/dear-kelvin-investigating-the-secret-origin-of/id1685093486?i=1000808836070&uo=4",
+     "source": "Pablo Torre Finds Out",
+     "take": "A 13-year-old's 1993 letter to Sega proposed 'NFL Prime-Time Football' \u2014 and Sega replied it would pass his ideas to R&D \u2022 The show's fact-check found nearly every feature he listed was already in Madden by 1993 \u2022 Twist: EA built Sega's Joe Montana Football from ~98% Madden code in six weeks \u2014 the series that became Prime Time NFL"
+    },
+    {
+     "title": "Holly Mitchell wants LA Sheriff to identify deputy gangs",
+     "url": "https://podcasts.apple.com/us/podcast/holly-mitchell-wants-la-sheriff-to-identify-deputy-gangs/id807752117?i=1000808957980&uo=4",
+     "source": "Press Play with Madeleine Brand",
+     "take": "Supervisor Holly Mitchell wants the Sheriff to name deputy gangs \u2014 naming, she says, is what makes the ban enforceable; settlements cost tens of millions a year \u2022 Deportees were stuck shackled 30 hours in Bogot\u00e1 and 28 hours in Guayaquil on ICE charter flights \u2022 South LA burglary crews are using GPS trackers and Wi-Fi jammers to hit high-end homes"
+    },
+    {
+     "title": "City to investigate Project Homekey, Possible data center in Victorville, Holiday travel heads up \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/city-to-investigate-project-homekey-possible-data-center/id1508035189?i=1000808972704&uo=4",
+     "source": "The LA Report",
+     "take": "LA's controller is investigating Project Homekey: $900M+ spent, 3,000+ units, 40% still empty \u2022 Victorville is exploring a data center powered by its city utility and cooled with recycled water, with resident pushback \u2022 Holiday travel peaks Wednesday \u2014 LA to Bakersfield at 5 p.m. runs 155% longer, nearly 4 hours"
+    },
+    {
+     "title": "SoCal's history of El Ni\u00f1o, CA asks court to stop DraftKings, MusiCares Grammy auction\u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/socals-history-of-el-ni%C3%B1o-ca-asks-court-to/id1508035189?i=1000808932063&uo=4",
+     "source": "The LA Report",
+     "take": "The 1997\u201398 El Ni\u00f1o brought 40+ storms, over $1B in damage and 17 deaths \u2014 and this winter's is comparable in strength, amplified by climate change \u2022 AG Bonta sued to stop DraftKings' fantasy contests in California, calling them disguised sports betting \u2022 MusiCares' Grammy auction (McCartney, Rodrigo, Swift items) is Feb 7"
+    },
+    {
+     "title": "Wicked weather & flooding threats, El Nino's kelp catastrophe, \"Trash Tower\" charges\u2014 Morning Edition",
+     "url": "https://podcasts.apple.com/us/podcast/wicked-weather-flooding-threats-el-ninos-kelp/id1508035189?i=1000808872138&uo=4",
+     "source": "The LA Report",
+     "take": "About 100 cars got stuck near Big Bear as a winter storm hit; king tides threaten coastal flooding through Friday \u2022 El Ni\u00f1o's record ocean warmth may have irreversibly damaged SoCal kelp forests \u2022 Prosecutors charged two men over 30-foot 'Trash Towers' dumped in the Antelope Valley; Lakers beat the Pacers 109\u2013108"
+    },
+    {
+     "title": "America\u2019s self-storage addiction",
+     "url": "https://podcasts.apple.com/us/podcast/americas-self-storage-addiction/id1346207297?i=1000808917429&uo=4",
+     "source": "Today, Explained",
+     "take": "About 90% of the world's self-storage capacity is in the U.S. \u2014 a low-labor cash cow where units sit for years, sometimes decades \u2022 Only about a third of thrift-store items actually sell; the rest is exported, turned into rags, or landfilled \u2022 Cheap new goods and resale apps are squeezing thrift stores from both sides"
+    },
+    {
+     "title": "Why Data Centers Are Going to Canada Now",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "Answer: developers are fleeing harder U.S. conditions \u2014 power competition, local pushback, AI skepticism \u2014 for Canada's abundant land and energy, cool climate, and welcoming governments with tax incentives, especially Alberta \u2022 Canada has 8 GW under construction or planned, 8x what exists today; Meta broke ground on a $10B campus \u2022 Also: Congress's chip export controls anger allies, Nvidia shifts to renting chips, and the $25M Red Cross HQ deal draws fire"
+    }
+   ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-22T20:17:05.611818-08:00",
+  "fetched_at": "2026-12-22T20:39:09.983337-08:00",
   "dates": [
    "2025-12-23",
    "2025-12-24",
@@ -1292,7 +1375,7 @@
       727.56,
       727.91,
       727.25,
-      726.84,
+      726.83,
       727.12,
       726.28,
       726.0,
@@ -1343,7 +1426,7 @@
       728.22,
       728.2,
       727.99,
-      727.85,
+      727.83,
       727.57,
       727.33,
       727.39,
@@ -1363,7 +1446,7 @@
       727.87,
       727.87,
       728.03,
-      727.94,
+      727.9,
       728.1,
       728.68,
       728.7
@@ -1742,7 +1825,7 @@
       666.33,
       666.5,
       666.57,
-      665.97,
+      665.96,
       664.28,
       664.8,
       664.98,
@@ -2142,7 +2225,7 @@
       342.76,
       343.25,
       343.45,
-      343.33,
+      343.3,
       343.14,
       343.31,
       342.66,
@@ -2172,7 +2255,7 @@
       341.66,
       341.55,
       341.32,
-      341.18,
+      341.17,
       340.86,
       341.02,
       341.08,
@@ -2215,7 +2298,7 @@
       342.1,
       341.93,
       341.3,
-      341.55,
+      341.6,
       341.54
      ]
     },

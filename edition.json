@@ -1,80 +1,92 @@
 {
  "date": "2026-12-23",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:08 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:33 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
+     "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "source": "TechCrunch",
+     "take": "Altman wants a dedicated federal AI safety agency \u2014 a notable shift from self-regulation as models pass human benchmarks in some areas."
+    },
+    {
+     "title": "SpaceX recovered Starship and its booster together for the first time",
+     "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+     "source": "TechCrunch",
+     "take": "SpaceX recovered Starship and its booster together for the first time on flight 16 \u2014 the full-reuse milestone the program has chased for years."
+    },
+    {
      "title": "Tesla delivers its first Cybercab to a private customer",
      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
      "source": "TechCrunch",
-     "take": "Tesla has delivered its first Cybercab to a private customer \u2014 the robotaxi moves from demo to someone's driveway."
+     "take": "Tesla sold its first steering-wheel-free Cybercab to a private customer, even as federal regulators still probe whether it meets safety standards."
     },
     {
      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
      "source": "TechCrunch",
-     "take": "Inside Anthropic, AI agents already run much of the show \u2014 and the humans are scrambling to keep up."
+     "take": "Inside Anthropic, tens of thousands of AI agents now run much of the operation while human staff scramble to keep up, per embedded researchers."
     },
     {
-     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
      "source": "TechCrunch",
-     "take": "Palo Alto Networks is buying Terra Security to tackle AI security threats \u2014 consolidation in AI defense accelerates."
-    },
-    {
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "source": "Guardian US",
-     "take": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use \u2014 a reminder of how much warfighting now runs through a private network."
+     "take": "Cloudflare says cyberattack response calls jumped 3,000% in December as AI-powered hacking lets attackers move faster and hit overlooked flaws."
     },
     {
      "title": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
      "source": "Ars Technica",
-     "take": "The chip crunch is expected to worsen in 2027, with Trump warning of a 'large-scale trade war' on top of it."
+     "take": "The chip crunch looks set to worsen in 2027, with a feared China rare-earths crackdown and talk of a large-scale trade war hanging over supply."
     },
     {
-     "title": "Hundreds of papers include randomly generated data",
-     "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-     "source": "Ars Technica",
-     "take": "Hundreds of published papers include randomly generated data \u2014 a stark data point in science's AI-era credibility problem."
+     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+     "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+     "source": "TechCrunch",
+     "take": "Palo Alto Networks is buying Terra Security to patch flaws before AI attackers can exploit them \u2014 security consolidation keeps rolling."
     }
    ]
   },
   {
-   "name": "Marketing",
+   "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "How Wendy\u2019s and Asics drove full-funnel outcomes with Sponsored Snaps",
-     "url": "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "title": "Bought or Earned? How Brands Got Into AI Answers in 2026",
+     "url": "https://www.adweek.com/media/how-brands-bought-their-way-into-ai-answers-in-2026/",
+     "source": "Adweek",
+     "take": "From ChatGPT's first ads to YouTube overtaking Reddit in AI citations \u2014 how brands bought and earned their way into AI answers in 2026."
+    },
+    {
+     "title": "7 Moves That Shaped Agentic Shopping in 2026",
+     "url": "https://www.adweek.com/commerce/7-moves-that-shaped-agentic-shopping-in-2026/",
+     "source": "Adweek",
+     "take": "Seven moves that shaped agentic shopping in 2026, with more than half of consumers worldwide now using AI to shop, per McKinsey."
+    },
+    {
+     "title": "Fashion\u2019s AI shopping agents need a better brief from brands",
+     "url": "https://digiday.com/marketing/fashions-ai-shopping-agents-need-a-better-brief-from-brands/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Wendy's and Asics drove full-funnel results with Sponsored Snaps \u2014 Digiday's case for Snapchat as more than a top-of-funnel buy."
+     "take": "Fashion's AI shopping agents need a better brief: a product page that says 'embroidered maxi' tells an assistant almost nothing about formality."
+    },
+    {
+     "title": "Crumbl\u2019s new CMO on using the holidays to jump-start a turnaround",
+     "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
+     "source": "Marketing Dive",
+     "take": "Crumbl's new CMO Nitya Madhavan, ex-Cava, plans to use the holidays to jump-start a turnaround after closures and layoffs."
     },
     {
      "title": "2026 in Review: 5 Lessons From the World\u2019s Leading CMOs",
      "url": "https://www.adweek.com/brand-marketing/2026-in-review-5-lessons-from-the-worlds-leading-cmos/",
      "source": "Adweek",
-     "take": "Five lessons from the world's leading CMOs in 2026 \u2014 Adweek's year-end distillation for brand leaders."
+     "take": "Five lessons from the world's leading CMOs in 2026 \u2014 the CMO Podcast and Marketing Vanguard look back and ahead to 2027."
     },
     {
-     "title": "6 things to consider before building a website with AI",
-     "url": "https://www.creativebloq.com/features/6-things-to-consider-before-building-a-website-with-ai",
-     "source": "Creative Bloq",
-     "take": "Six things to consider before building a website with AI \u2014 a practical checklist before you let a model ship your site."
-    },
-    {
-     "title": "\"Cold and muted\" Zelda trailer leaves fans divided",
-     "url": "https://www.creativebloq.com/news/cold-and-muted-zelda-trailer-leaves-fans-divided",
-     "source": "Creative Bloq",
-     "take": "The new Zelda trailer's 'cold and muted' look has fans divided \u2014 a live test of how far a beloved franchise's look can stretch."
-    },
-    {
-     "title": "What 2026 got wrong (and what it got right), according to creatives",
-     "url": "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives",
-     "source": "Creative Bloq",
-     "take": "Creatives grade 2026: what the industry got wrong, and what it quietly got right."
+     "title": "What marketers need to know about messaging as a media channel",
+     "url": "https://digiday.com/sponsored/what-marketers-need-to-know-about-messaging-as-a-media-channel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "source": "Digiday",
+     "take": "Messaging is becoming a media channel in its own right as audiences shift from public feeds to private conversations."
     }
    ]
   },
@@ -82,34 +94,40 @@
    "name": "NBA",
    "stories": [
     {
+     "title": "NBA owners unanimously approve Las Vegas expansion team",
+     "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+     "source": "ESPN NBA",
+     "take": "Owners voted unanimously to award Las Vegas the NBA's 31st team \u2014 to Nancy Walton Laurie and Bill Laurie for a reported $10.5 billion."
+    },
+    {
      "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
      "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
      "source": "CBS Sports NBA",
-     "take": "Adam Silver explains why Las Vegas got approved before Seattle \u2014 and says he's 'confident' a Sonics deal still gets done."
+     "take": "Silver says Vegas had to come first, but he's 'confident' a Seattle Sonics deal gets done next."
     },
     {
-     "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
-     "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/",
-     "source": "CBS Sports NBA",
-     "take": "Jaden McDaniels on the Wolves winning without Anthony Edwards, as Minnesota hosts its first Christmas game."
-    },
-    {
-     "title": "76ers, already without Embiid, rule LeBron out Wednesday vs. Rockets",
-     "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
+     "title": "Bucks fire GM Horst in wake of suspension over Trent deal",
+     "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
      "source": "ESPN NBA",
-     "take": "The 76ers, already without Embiid, ruled LeBron out Wednesday vs. Houston \u2014 a star-light matchup."
+     "take": "Milwaukee fired GM Jon Horst in the wake of his suspension over the Gary Trent Jr. deal the league ruled was salary-cap circumvention."
     },
     {
-     "title": "Taurasi, Rose among first-time Hall of Fame candidates; Red Panda on list too",
-     "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
-     "source": "ESPN NBA",
-     "take": "Diana Taurasi and Derrick Rose are first-time Hall of Fame candidates \u2014 and yes, Red Panda is on the list too."
-    },
-    {
-     "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
-     "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
+     "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+     "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
      "source": "CBS Sports NBA",
-     "take": "A Knicks mock trade deadline: four potential deals for the reigning champions, including a reunion with an old friend."
+     "take": "Nike parted ways with Kevin Durant just three years into his lifetime deal, reportedly over his investment in a rival youth league."
+    },
+    {
+     "title": "LeBron dissolving interest in youth circuit: 'Nothing is changing with Nike and me'",
+     "url": "https://www.espn.com/nba/story/_/id/50870505/lebron-james-dissolving-interest-competitor-nike-programs",
+     "source": "ESPN NBA",
+     "take": "LeBron is dissolving his own interest in that competing youth circuit and insists nothing is changing between him and Nike."
+    },
+    {
+     "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
+     "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+     "source": "ESPN NBA",
+     "take": "Power rankings with a holiday twist: the wish list for each of the 30 teams heading into the Christmas games."
     }
    ]
   },
@@ -117,116 +135,128 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "MLB CBA negotiations timeline: League claims it's lost money in seven straight seasons in response to Congress",
-     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-     "source": "CBS Sports MLB",
-     "take": "MLB told Congress it has lost money for seven straight seasons \u2014 the league's salary-cap case, now in writing, as lockout talks end for 2026."
+     "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+     "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+     "source": "ESPN MLB",
+     "take": "Manfred told Congress MLB has lost money seven straight seasons \u2014 the league's case for a salary cap, in its own numbers."
     },
     {
-     "title": "Bobby Shantz dies at 101: 1952 American League MVP was the last living member of Philadelphia Athletics",
-     "url": "https://www.cbssports.com/mlb/news/bobby-shantz-dies-101-mvp-philadelphia-athletics-yankees-world-series/",
-     "source": "CBS Sports MLB",
-     "take": "Bobby Shantz, the 1952 AL MVP and last living Philadelphia Athletic, has died at 101."
+     "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+     "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+     "source": "ESPN MLB",
+     "take": "League and union held their final lockout talks of 2026 with no movement \u2014 the sides stuck on details as the year ends."
+    },
+    {
+     "title": "After liaison to Latino players resigns, MLBPA chief defends union solidarity",
+     "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
+     "source": "ESPN MLB",
+     "take": "After the liaison to Latino players resigned, MLBPA chief Bruce Meyer called it 'offensive' that owners think Latino players might break ranks."
     },
     {
      "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
      "source": "ESPN MLB",
-     "take": "MLB is doing away with Pride Night uniforms, citing 'needless, counterproductive controversy.'"
+     "take": "MLB will no longer allow Pride Night uniforms or hats, calling them a 'needless, counterproductive controversy.'"
     },
     {
-     "title": "DraftKings sued by California for offering daily fantasy sports contests",
-     "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+     "title": "Bobby Shantz, '52 AL MVP and 3-time All-Star, dies at 101",
+     "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101",
      "source": "ESPN MLB",
-     "take": "California is suing DraftKings over daily fantasy contests \u2014 the state's fight with fantasy operators escalates."
-    },
-    {
-     "title": "Sources: Angels significantly pare down candidate list for head of baseball ops",
-     "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
-     "source": "ESPN MLB",
-     "take": "The Angels have significantly pared down their candidate list for head of baseball operations."
+     "take": "Bobby Shantz, the 1952 AL MVP and last living Philadelphia Athletic, has died at 101."
     }
    ]
   },
   {
-   "name": "National",
+   "name": "National news",
    "stories": [
     {
-     "title": "Federal judge temporarily blocks Trump administration\u2019s effort to deport Somali refugees \u2013 live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+     "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+     "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+     "source": "PBS NewsHour",
+     "take": "A federal judge in Boston halted the plan to deport thousands of Somali refugees, granting a stay through Jan. 8 while the lawsuit proceeds."
+    },
+    {
+     "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
      "source": "Guardian US",
-     "take": "A federal judge temporarily blocked the Trump administration's effort to deport Somali refugees \u2014 the latest court check on the directive."
+     "take": "DHS fired the ICE officer who fatally shot a Colombian man in Maine in July, citing improper use of a database."
+    },
+    {
+     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+     "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+     "source": "PBS NewsHour",
+     "take": "The US and China extended their trade truce six more months, to July 10, 2027, keeping tariffs low and easing export restrictions."
     },
     {
      "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
      "source": "Guardian US",
-     "take": "A winter storm is bringing tornadoes, blizzard warnings and wind alerts across the US right into peak holiday travel."
+     "take": "A 1,000-mile winter storm is gathering strength right into Christmas travel \u2014 tornadoes, blizzard warnings and wind alerts across the US."
     },
     {
-     "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-     "source": "Guardian US",
-     "take": "Russian attacks killed at least 19 people in Ukraine just before a proposed Christmas truce."
+     "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+     "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+     "source": "PBS NewsHour",
+     "take": "Russia bombarded Ukraine with drones and missiles hours before a brief Christmas ceasefire took hold."
     },
     {
-     "title": "Six people arrested in Panama over deaths of two American women",
-     "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-     "source": "Guardian US",
-     "take": "Six people have been arrested in Panama over the deaths of two American women."
+     "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
+     "source": "PBS NewsHour",
+     "take": "Trump signed a five-year farm bill expanding ethanol in gasoline and delaying SNAP changes, shoring up the farm safety net."
     },
     {
-     "title": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
-     "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
-     "source": "Guardian US",
-     "take": "A US contractor missing since 2022 is dead, according to DNA provided by the Taliban."
-    },
-    {
-     "title": "Different type of mpox on the rise in US, warns CDC",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc",
-     "source": "Guardian US",
-     "take": "A different type of mpox is on the rise in the US, the CDC warns."
+     "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
+     "url": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
+     "source": "PBS NewsHour",
+     "take": "A rep.-elect is calling on Trump to unfreeze $125 million in approved Minnesota disaster aid, halted amid fraud allegations."
     }
    ]
   },
   {
-   "name": "California",
+   "name": "California news",
    "stories": [
     {
-     "title": "Becerra taps former classroom teacher as new education commissioner",
-     "url": "https://calmatters.org/education/k-12-education/2026/12/california-education-commissioner/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "Becerra tapped a former classroom teacher as California's new education commissioner, with a mandate to streamline a fragmented K-12 system."
-    },
-    {
-     "title": "State Farm extends living expense payments to Eaton and Palisades fire victims, county officials say",
-     "url": "https://www.latimes.com/business/story/2026-12-23/state-farm-extends-living-expense-payments-to-eaton-palisades-fire-victims-county-officials-say",
+     "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
+     "url": "https://www.latimes.com/california/story/2026-12-23/spacex-rocket-launch-delayed-due-to-unauthorized-aircraft",
      "source": "LA Times California",
-     "take": "State Farm is extending living-expense payments for Eaton and Palisades fire victims, county officials say."
+     "take": "A SpaceX launch from Vandenberg was halted with seconds to spare Wednesday after an unauthorized aircraft intruded."
     },
     {
-     "title": "San Diego braces for record high tides as El Ni\u00f1o wreaks havoc on the coast",
-     "url": "https://calmatters.org/environment/2026/12/san-diego-high-tides/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "San Diego is bracing for record high tides as El Ni\u00f1o wreaks havoc on the coast."
-    },
-    {
-     "title": "How Santa Monica\u2019s use of \u2018tectonic\u2019 Supreme Court case imperils California voting rights law",
-     "url": "https://calmatters.org/commentary/2026/12/santa-monica-california-voting-rights/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "Santa Monica's use of a 'tectonic' Supreme Court case could imperil California's voting rights law."
-    },
-    {
-     "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
-     "url": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
+     "title": "Former Oakland Mayor Sheng Thao convicted in federal corruption case",
+     "url": "https://www.latimes.com/california/story/2026-12-23/former-oakland-mayor-sheng-thao-convicted-federal-corruption",
      "source": "LA Times California",
-     "take": "Flock plans to delete police search logs \u2014 raising the question of whether evidence of surveillance abuses goes with them."
+     "take": "Former Oakland Mayor Sheng Thao was convicted in federal court of using her office for political favors and personal gain."
     },
     {
-     "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
-     "url": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+     "title": "Becerra taps ex-LAUSD leader Karla Estrada as state's first education commissioner",
+     "url": "https://www.latimes.com/california/story/2026-12-23/becerra-ex-lausd-leader-karla-estrada-california-department-of-education",
      "source": "LA Times California",
-     "take": "New cameras caught 400,000 drivers speeding in L.A. County \u2014 whether motorists will actually pay is the open question."
+     "take": "Governor-elect Becerra tapped ex-LAUSD leader Karla Estrada as California's first education commissioner and top education adviser."
+    },
+    {
+     "title": "Major storm coming to Southern California. Will it rain on the Rose Parade again?",
+     "url": "https://www.latimes.com/california/story/2026-12-23/major-storm-is-coming-to-socal-will-it-rain-on-rose-parade",
+     "source": "LA Times California",
+     "take": "A major storm could drop up to 6 inches of rain on Southern California next week \u2014 Rose Parade weather is suddenly a question."
+    },
+    {
+     "title": "'It's outrageous': Trump administration takes away funding from L.A. River revitalization",
+     "url": "https://www.latimes.com/environment/story/2026-12-23/trump-administration-funding-cut-los-angeles-river",
+     "source": "LA Times California",
+     "take": "The Trump administration pulled funding for L.A. River revitalization and Bay Area flood protection; Democratic lawmakers call it outrageous."
+    },
+    {
+     "title": "A new California tax will have you paying more for software in 2027",
+     "url": "https://calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "A new California tax means you'll pay more for software like Salesforce and Photoshop in 2027, mostly passed through by vendors."
+    },
+    {
+     "title": "L.A. puts limits on police traffic 'pretext stops' blamed for racial discrimination",
+     "url": "https://www.latimes.com/california/story/2026-12-23/los-angeles-police-commission-traffic-pretext-stops",
+     "source": "LA Times California",
+     "take": "Los Angeles put new limits on LAPD 'pretext stops' blamed for racial discrimination."
     }
    ]
   },
@@ -234,29 +264,53 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "This relic of U.S. politics may be on its way out",
-     "url": "https://podcasts.apple.com/us/podcast/this-relic-of-u-s-politics-may-be-on-its-way-out/id1057255460?i=1000806803996&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "The relic is the Electoral College \u2014 the National Popular Vote Interstate Compact would make member states' electors back the national popular vote winner \u2022 The compact sits at 222 of the 270 electoral votes needed; five new Democratic-trifecta battlegrounds (PA, MI, WI, NV, AZ, ~61 votes) could put it over the top \u2022 Bottom line: momentum is real, but litigation and battleground politics make a 2028 start very unlikely"
+     "title": "SpaceX Acknowledges Throttling Ukrainian Drones",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "SpaceX admitted it deliberately capped Starshield speeds in Ukraine this fall \u2014 drones flying over ~100 mph lost connection \u2014 saying the service was never meant for aviation, which Ukrainian officials dispute \u2022 PCE inflation rose just 0.1% in November but is still 3.8% year over year, while Q3 GDP grew 4.3%, the strongest since 2023 \u2022 Wall Street is rattled by AI-driven cyberattacks: banks are spending heavily on defense (BofA +$200M a quarter) and analysts call it a macro risk \u2022 Inside Anthropic, autonomous agents reportedly write code and monitor each other while humans supervise, raising control questions"
     },
     {
-     "title": "US New Home Sales Slow to Weakest Pace in Four Years",
-     "url": "https://podcasts.apple.com/us/podcast/us-new-home-sales-slow-to-weakest-pace-in-four-years/id326301337?i=1000809105943&uo=4",
-     "source": "Bloomberg Intelligence",
-     "take": "New home sales fell 11% to a 562,000 annual rate \u2014 the weakest pace in four years \u2014 as builders stop breaking ground and owners cling to sub-3% mortgages \u2022 Core PCE ran 3.4% vs. 3.3% expected, so the Fed has made no progress toward 2% yet \u2022 2027 outlook from Carol Pepper: tight money now, an AI-led correction early, and don't buy housing stocks yet \u2022 Baird calls the ~21% bank selloff the best buying opportunity since 2023"
+     "title": "The economy's year-end outlook",
+     "url": "https://podcasts.apple.com/us/podcast/the-economys-year-end-outlook/id201853034?i=1000809152312&uo=4",
+     "source": "Marketplace",
+     "take": "Q3 GDP beat expectations but November core PCE hit a three-year high at 3.4% \u2014 consumers are pinched while companies prosper anyway \u2022 CEOs' two words for 2026 were 'resilience' and 'value'; 2027 price hikes will be surgical \u2014 hold staples, charge more for 'innovative' items \u2022 Durable goods orders fell 1.6% in November after five up months; if the slide runs 3\u20136 months, job losses could follow \u2022 Small businesses expect a record $118B holiday season; new-home sales fell sharply as high mortgage rates sideline buyers"
     },
     {
-     "title": "How to make a Christmas classic",
-     "url": "https://podcasts.apple.com/us/podcast/how-to-make-a-christmas-classic/id1346207297?i=1000809115188&uo=4",
-     "source": "Today, Explained",
-     "take": "The recipe: sleigh bells, old-fashioned diminished and chromatic chords, lyrics about snow, trees, family and home \u2014 then about 10 years to age into the canon \u2022 A holiday hit is one of music's last surefire money makers, which is why artists from Olivia Rodrigo to Lana Del Rey shot their shot in 2026 \u2022 The sound of Christmas was largely created by Jewish composers \u2014 'White Christmas,' 'Let It Snow,' 'Rudolph' \u2014 immigrants writing their way into belonging"
+     "title": "At The Money: How Rational Are Markets Really?",
+     "url": "https://podcasts.apple.com/us/podcast/at-the-money-how-rational-are-markets-really/id730188152?i=1000809129172&uo=4",
+     "source": "Masters in Business",
+     "take": "The answer: no \u2014 Justin Fox says prices are not always a rational reflection of real worth; markets process information fast and are very hard to beat, but they overshoot, and high valuations reliably mean lower forward returns \u2022 Fama himself has narrowed his claim to 'hard to make money off the inefficiencies'; the host's wrap: markets are 'mostly, kind of, eventually rational' \u2022 The practical lesson is about leverage, not timing: Shiller warned in 1996 and the market rose for years \u2014 don't fund investments with debt that can't survive a swing"
+    },
+    {
+     "title": "The Coming Two-Tier AI Economy",
+     "url": "https://podcasts.apple.com/us/podcast/the-ai-daily-brief-artificial-intelligence-news/id1680633614?uo=4",
+     "source": "The AI Daily Brief",
+     "take": "The answer: Tier 1 is a small set of vetted R&D partners getting frontier models like OpenAI's GPT-Ada via the Voyager program under controlled deals; Tier 2 \u2014 everyone else \u2014 gets the broadly available models, with no promise the frontier model itself ships publicly \u2022 GPT-Ada designed CPUs with 5x reference throughput and a Mazda body with 9% less drag, and built the strongest heads-up poker bot ever in a weekend \u2022 The House passed a chip-control package 331\u20130 (Blackwell controls, chip geolocation, allied alignment); Nvidia fell 4.6% and Trump threatened a veto over trade-war risk \u2022 Princeton's Narayanan: labs are pivoting from enterprise to R&D customers, who pay far more and use fewer tokens"
+    },
+    {
+     "title": "Trump admin deports SoCal Filipino cruise workers, Remembering Will Rogers and Topanga State Parks, Yogurt the pig \u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/trump-admin-deports-socal-filipino-cruise-workers-remembering/id1508035189?i=1000809128809&uo=4",
+     "source": "The LA Report",
+     "take": "Hundreds of Filipino cruise workers were deported from LA, San Diego and other ports after child-pornography accusations \u2014 advocates say no evidence was presented and no charges filed; the government says 130 removed, the Filipino Workers Center counts 300+ \u2022 CBP can cancel visas at the border for almost any reason, leaving workers no chance to clear their names; FOIA requests were denied \u2022 State Parks is taking public input through Jan. 15 on how to remember the Will Rogers ranch house and Topanga Ranch Motel, lost in the Palisades Fire \u2022 Yogurt, the 50-pound pig found roaming Bellflower, may go home \u2014 pending a city pig permit"
+    },
+    {
+     "title": "Pasadena settles with SoCal Edison, Newsom's final budget, Sea turtle sighting \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/pasadena-settles-with-socal-edison-newsoms-final/id1508035189?i=1000809169014&uo=4",
+     "source": "The LA Report",
+     "take": "Pasadena settled with SoCal Edison over Eaton fire damages for $25M+, part of a $285M settlement covering 15 public institutions \u2022 State Farm extended housing payments for displaced fire policyholders to Jan. 24 (from Jan. 7) under a county agreement \u2022 Newsom's final budget outlook: deficit-free through July 2028 on AI-driven revenue $9.6B above projections \u2014 though the legislative analyst warns of a possible $2B deficit next year \u2022 King tides peak around 8 feet this week through Saturday; a first confirmed olive ridley sea turtle nest in San Diego County, at Mission Beach"
+    },
+    {
+     "title": "Clint Eastwood's political legacy, from Carmel to 'The Chair'",
+     "url": "https://podcasts.apple.com/us/podcast/clint-eastwoods-political-legacy-from-carmel-to-the-chair/id807752117?i=1000809159732&uo=4",
+     "source": "Press Play with Madeleine Brand",
+     "take": "Eastwood, who died at 96, defied party lines: a libertarian-leaning fiscal conservative and social liberal who served two years as Carmel's mayor and sat on the State Parks Commission under governors of both parties \u2022 Biographer Sean Levy on the 2012 RNC empty-chair speech: the Romney campaign never asked what he'd do \u2014 'if you put him on a stage and don't ask, that's on you' \u2022 As Carmel mayor he repealed old laws (including a ban on ice cream parlors), then didn't run again as tourists overwhelmed the 5,000-person town \u2022 Despite Dirty Harry's right-wing-hero status, Eastwood backed handgun control petitions and later the Brady Bill"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-23T13:09:13.431732-08:00",
+  "fetched_at": "2026-12-23T20:33:41.359041-08:00",
   "dates": [
    "2025-12-24",
    "2025-12-26",
@@ -507,6 +561,7 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-21",
+   "2026-12-22",
    "2026-12-23"
   ],
   "tickers": [
@@ -763,7 +818,8 @@
      354.71,
      359.8,
      361.91,
-     362.13
+     359.13,
+     362.11
     ],
     "intraday": {
      "t": [
@@ -844,7 +900,8 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM"
+      "12:55 PM",
+      "1:00 PM"
      ],
      "c": [
       359.18,
@@ -924,7 +981,8 @@
       361.42,
       361.73,
       362.01,
-      362.13
+      362.06,
+      362.11
      ]
     },
     "dayHigh": 362.26,
@@ -1185,7 +1243,8 @@
      719.14,
      727.39,
      731.48,
-     734.46
+     728.7,
+     734.44
     ],
     "intraday": {
      "t": [
@@ -1346,13 +1405,13 @@
       733.28,
       733.01,
       733.69,
-      734.34,
+      734.33,
       734.46,
-      734.46
+      734.44
      ]
     },
-    "dayHigh": 734.81,
-    "dayLow": 726.95,
+    "dayHigh": 734.82,
+    "dayLow": 726.94,
     "hi52": 781.62,
     "lo52": 629.28
    },
@@ -1609,6 +1668,7 @@
      667.39,
      677.9,
      677.99,
+     669.19,
      677.26
     ],
     "intraday": {
@@ -1776,7 +1836,7 @@
      ]
     },
     "dayHigh": 677.74,
-    "dayLow": 666.4,
+    "dayLow": 666.39,
     "hi52": 762.86,
     "lo52": 555.6
    },
@@ -2033,6 +2093,7 @@
      328.73,
      337.76,
      342.01,
+     341.54,
      342.43
     ],
     "intraday": {
@@ -2457,6 +2518,7 @@
      137.77,
      141.22,
      141.44,
+     134.93,
      140.81
     ],
     "intraday": {
@@ -2623,7 +2685,7 @@
       140.81
      ]
     },
-    "dayHigh": 141.15,
+    "dayHigh": 141.33,
     "dayLow": 133.61,
     "hi52": 243.37,
     "lo52": 118.25

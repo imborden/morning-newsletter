@@ -1,45 +1,51 @@
 {
  "date": "2026-12-25",
- "updated_label": "MORNING EDITION \u00b7 9:04 AM PT",
+ "updated_label": "AFTERNOON UPDATE \u00b7 1:04 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
+     "title": "New York governor extends moratorium on datacenters until end of 2027",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+     "source": "Guardian US",
+     "take": "New York extends its datacenter moratorium through 2027 \u2014 the AI buildout's power and water fight is now state policy, not just local zoning."
+    },
+    {
+     "title": "How AI companies can avoid paying their fair share",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+     "source": "NPR News",
+     "take": "Planet Money digs into how AI firms structure deals to dodge taxes \u2014 a useful map of where the money actually flows."
+    },
+    {
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "source": "NPR News",
+     "take": "Trump says he'll sign a bill tightening China's access to advanced U.S. chips \u2014 export controls move from executive orders toward law."
+    },
+    {
      "title": "Dutch court bans sale of Meta \u2018pervert glasses,\u2019 citing public privacy risks",
      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
      "source": "TechCrunch",
-     "take": "A Dutch court says Meta's camera glasses make it too easy to record people without them knowing \u2014 and barred using Dutch residents' recordings to train AI."
+     "take": "A Dutch court bans Meta's camera glasses over privacy risks \u2014 Europe draws a harder line on always-on wearables than the U.S. has."
     },
     {
      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
      "source": "TechCrunch",
-     "take": "The settlement also requires changes to protect children from predators and inappropriate content \u2014 another big platform paying for safety failures."
+     "take": "Roblox settles Texas's child safety suit for $75M \u2014 platform safety is becoming a real line item, not just PR."
     },
     {
-     "title": "Popular to-do app Things now works with ChatGPT and Claude",
-     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-     "source": "TechCrunch",
-     "take": "Things users can now have an AI assistant create to-dos, organize projects and manage schedules \u2014 agents moving into everyday productivity apps."
+     "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+     "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+     "source": "Guardian US",
+     "take": "Doctors are alarmed that medical AI caves when patients push back \u2014 sycophancy is a safety bug when the advice is clinical."
     },
     {
-     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-     "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-     "source": "Ars Technica",
-     "take": "Cheap hardware, custom firmware and doing it yourself beat the flagship pitch this year \u2014 a repairability-first look back at 2026 gadgets."
-    },
-    {
-     "title": "Folding Phones Finally Broke Through in 2026",
-     "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-     "source": "Wired",
-     "take": "Apple's iPhone Duo finally made folding phones impossible to ignore \u2014 and, ironically, gave Android rivals a boost too."
-    },
-    {
-     "title": "AI is giving people an extreme case of future shock",
-     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+     "title": "Tiny trackers are unlocking the lives of insects",
+     "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
      "source": "MIT Tech Review",
-     "take": "A book review on why the pace of AI change now feels disorienting even to people paying close attention."
+     "take": "Miniature trackers are revealing insect behavior at a scale researchers couldn't reach before \u2014 small tech, big ecology."
     }
    ]
   },
@@ -47,34 +53,40 @@
    "name": "Marketing",
    "stories": [
     {
-     "title": "Chase Lets Quinta Brunson Steal Jalen Brunson\u2019s 3-Point Celebration",
-     "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
-     "source": "Adweek",
-     "take": "Quinta Brunson puts her own spin on the Knicks star's celebration in a Chase Freedom campaign debuting for the NBA Finals rematch."
-    },
-    {
      "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
      "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Walmart is arming up with Vizio, Vibe.co and new DSP ties, but Amazon still dominates retail media and measurement gaps persist."
+     "take": "Walmart is arming up in retail media for 2027 \u2014 Amazon still towers, but the #2 spot is getting expensive to defend."
     },
     {
      "title": "The creator economy\u2019s 2027 hot takes: less engagement, more creativity and longer-form storytelling",
      "url": "https://digiday.com/media/the-creator-economys-2027-hot-takes-less-engagement-more-creativity-and-longer-form-storytelling/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Creator-economy leaders predict 2027 will reward longer-form storytelling and creativity over raw engagement chasing."
+     "take": "Digiday's creator-economy outlook for 2027: less engagement-chasing, more creativity and longer-form storytelling."
+    },
+    {
+     "title": "Chase Lets Quinta Brunson Steal Jalen Brunson\u2019s 3-Point Celebration",
+     "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
+     "source": "Adweek",
+     "take": "Chase pairs Quinta and Jalen Brunson in a name-play spot \u2014 simple pun, clean execution, built for Knicks-season attention."
+    },
+    {
+     "title": "How Sainsbury's sleighed Christmas advertising with its stunning flying van stunt",
+     "url": "https://www.creativebloq.com/news/how-sainsburys-sleighed-christmas-advertising-with-its-stunning-flying-van-stunt",
+     "source": "Creative Bloq",
+     "take": "How Sainsbury's pulled off its flying-van Christmas stunt \u2014 the kind of practical spectacle that cuts through holiday ad noise."
     },
     {
      "title": "The worst AI slop of 2026, from Colgate to Samsung",
      "url": "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung",
      "source": "Creative Bloq",
-     "take": "A year-end shaming of brands that shipped obvious AI slop \u2014 these brands should have known better."
+     "take": "Creative Bloq's rogues' gallery of 2026 AI slop, Colgate to Samsung \u2014 a field guide to what brands should not ship."
     },
     {
      "title": "The Google logo redesign is so subtle that almost nobody noticed",
      "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
      "source": "Creative Bloq",
-     "take": "Tiny refinements align Google's logo with the rest of its branding \u2014 2026's most subtle redesign, by design."
+     "take": "Google's logo redesign is so subtle almost nobody noticed \u2014 sometimes the rebrand brief is 'same, but fresher.'"
     }
    ]
   },
@@ -82,40 +94,40 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "NBA on Christmas: What to watch in LeBron's return to L.A. and a Finals rematch",
-     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-     "source": "ESPN NBA",
-     "take": "Five Christmas matchups start with Spurs-Knicks, a Finals rematch, and end with Nuggets-Warriors \u2014 with LeBron's return to L.A. in between."
+     "title": "Wembanyama pours in 41 as Spurs edge Knicks in Christmas Day NBA finals rematch",
+     "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+     "source": "Guardian US",
+     "take": "Wembanyama drops 41 as the Spurs edge the Knicks in the Christmas Day Finals rematch \u2014 the holiday headliner delivered."
+    },
+    {
+     "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
+     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+     "source": "CBS Sports NBA",
+     "take": "CBS sorts the Christmas slate's winners and losers, with Wembanyama and the Spurs at the top of the pile."
     },
     {
      "title": "Knicks lock up All-Star center Towns with four-year, $220 million extension",
      "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
      "source": "ESPN NBA",
-     "take": "The reigning champion Knicks secure Karl-Anthony Towns through 2030-31 \u2014 a cornerstone deal, even as his longer-term contract questions lingered."
+     "take": "The Knicks lock up Karl-Anthony Towns for four years and $220M \u2014 New York is paying to keep its window wide open."
     },
     {
      "title": "Lakers' Doncic out with quad injury for Christmas Day clash with LeBron, 76ers",
      "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
      "source": "ESPN NBA",
-     "take": "Luka Doncic's right quad contusion from Wednesday's loss to Denver sidelines him for the Lakers' Christmas clash with LeBron and the 76ers."
-    },
-    {
-     "title": "The NBA's most fearsome duo? It might be Wemby and the backboard",
-     "url": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
-     "source": "ESPN NBA",
-     "take": "Victor Wembanyama has found a new way to torment defenses \u2014 throwing himself alley-oops off the backboard."
-    },
-    {
-     "title": "Wolves' star guard Edwards (knee) targeting mid-to-late January return",
-     "url": "https://www.espn.com/nba/story/_/id/50874652/timberwolves-anthony-edwards-knee-targeting-january-return",
-     "source": "ESPN NBA",
-     "take": "Anthony Edwards has begun on-court workouts and is targeting a mid-to-late January return, per Shams Charania."
+     "take": "Luka Don\u010di\u0107 sits the Christmas clash with a quad injury, taking some shine off Lakers\u201376ers and LeBron's return to L.A."
     },
     {
      "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
      "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
      "source": "ESPN NBA",
-     "take": "Frustrated by a diminishing role, DeMar DeRozan isn't expected to rejoin Denver soon while a trade or release is explored."
+     "take": "DeRozan and the Nuggets are exploring a split over his role \u2014 a veteran scorer looking for a bigger part elsewhere."
+    },
+    {
+     "title": "Curry's flurry falls short as star still bothered by 'mysterious' injury in loss",
+     "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+     "source": "ESPN NBA",
+     "take": "Curry's flurry wasn't enough, and he's still bothered by a 'mysterious' injury \u2014 worth watching in Golden State."
     }
    ]
   },
@@ -126,13 +138,13 @@
      "title": "MLB CBA negotiations timeline: League claims it's lost money for last seven seasons in response to Congress",
      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
      "source": "CBS Sports MLB",
-     "take": "With baseball's 10th work stoppage underway, the league told Congress it has lost money for seven seasons \u2014 the latest step in a long CBA fight."
+     "take": "The CBA fight sharpens: the league tells Congress it has lost money for seven straight seasons \u2014 posture or ledger, it's now on the record."
     },
     {
      "title": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
      "url": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
      "source": "CBS Sports MLB",
-     "take": "What all 30 teams should be asking Santa for \u2014 breakouts, health, and in a few cases, new ownership."
+     "take": "CBS's Christmas wish list for all 30 clubs \u2014 breakouts, health, and in a few cases, new ownership."
     }
    ]
   },
@@ -140,40 +152,40 @@
    "name": "National",
    "stories": [
     {
-     "title": "Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power",
-     "url": "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
-     "source": "PBS NewsHour",
-     "take": "Christmas storms stranded travelers, canceled flights and left thousands navigating flooded roads and power outages."
-    },
-    {
-     "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
-     "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-     "source": "PBS NewsHour",
-     "take": "Trump plans to sign the bipartisan bill curbing advanced chip exports to China, even as the U.S.-China trade truce is extended another six months."
-    },
-    {
-     "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-     "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+     "title": "Potent US Christmas storm knocks out power and disrupts travel",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
      "source": "Guardian US",
-     "take": "Pete Hegseth named evangelical activist Ryan Higgins to head the Pentagon's new religious affairs office, drawing abuse-of-power accusations."
+     "take": "A potent Christmas storm knocks out power and disrupts travel across the U.S. \u2014 the holiday getaway runs into winter head-on."
     },
     {
      "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
      "source": "Guardian US",
-     "take": "Congress overriding a Trump veto means the Epstein scandal \u2014 and its document fights \u2014 will roll into 2027."
+     "take": "Congress overrides a Trump veto, keeping the Epstein scandal rolling into 2027 \u2014 Washington's longest-running wound reopens again."
     },
     {
-     "title": "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker",
-     "url": "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
-     "source": "PBS NewsHour",
-     "take": "A judge ordered the government to halt the policy change that made detainees disappear from ICE's online tracker while the lawsuit proceeds."
+     "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+     "source": "Guardian US",
+     "take": "Hegseth taps a man who reportedly shared homophobic and racist posts for a Pentagon religious-affairs role \u2014 a pick already drawing fire."
     },
     {
-     "title": "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
-     "url": "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+     "title": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
+     "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
      "source": "PBS NewsHour",
-     "take": "Catherine Pollard will be the first woman to lead the U.N. in its 81-year history, however briefly, after members failed to pick a leader."
+     "take": "Rep. Khanna readies a '21st-century New Deal' pitch as he eyes a White House bid \u2014 the 2028 shadow primary is quietly underway."
+    },
+    {
+     "title": "ICE must disclose location of detainees subject to final removal, judge rules",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+     "source": "Guardian US",
+     "take": "A judge orders ICE to disclose where detainees subject to final removal are held \u2014 a transparency win for families and lawyers."
+    },
+    {
+     "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+     "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+     "source": "PBS NewsHour",
+     "take": "A Russian attack kills two as Moscow and Kyiv trade blame for Christmas ceasefire violations \u2014 the truce talk isn't holding."
     }
    ]
   },
@@ -181,40 +193,46 @@
    "name": "California",
    "stories": [
     {
+     "title": "Landslide shuts down Pacific Coast Highway near Malibu",
+     "url": "https://www.latimes.com/california/story/2026-12-25/landslide-shuts-down-pacific-coast-highway-near-malibu",
+     "source": "LA Times California",
+     "take": "A landslide shuts down PCH near Malibu \u2014 holiday coastal drives need a detour and a patience check."
+    },
+    {
+     "title": "Bird flu threat: L.A. County issues health order as new cases are tied to live poultry markets",
+     "url": "https://www.latimes.com/california/story/2026-12-24/bird-flu-threat-la-county-issues-health-order-as-new-cases-are-tied-to-live-poultry-markets",
+     "source": "LA Times California",
+     "take": "L.A. County issues a bird flu health order as new cases tie to live poultry markets \u2014 officials are moving early."
+    },
+    {
+     "title": "Prosecutors charge 2 motorists in death of CHP officer",
+     "url": "https://www.latimes.com/california/story/2026-12-24/tesla-driver-drunk-fatal-chp-officer-prosecutors-say",
+     "source": "LA Times California",
+     "take": "Prosecutors charge two motorists in a CHP officer's death \u2014 the case moves from crash scene to courtroom."
+    },
+    {
      "title": "Emergency declared at smoldering Chiquita Canyon landfill outside L.A.",
      "url": "https://www.latimes.com/environment/story/2026-12-24/newsom-declares-state-of-emergency-at-la-countys-smoldering-landfill",
      "source": "LA Times California",
-     "take": "Newsom's proclamation speeds air monitoring, health studies and hazardous-waste permitting after nearly five years of underground burning at Chiquita Canyon."
-    },
-    {
-     "title": "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
-     "url": "https://www.latimes.com/california/story/2026-12-24/bird-flu-threat-la-county-issues-health-order-as-new-cases-are-tied-to-live-poultry-markets",
-     "source": "LA Times California",
-     "take": "L.A. County is expanding protections for workers and customers at live bird markets after new H5 bird flu detections."
+     "take": "Newsom declares an emergency at the smoldering Chiquita Canyon landfill \u2014 neighbors have waited a long time for this level of response."
     },
     {
      "title": "Kelp forests off San Diego coast perish in seas warmed by El Ni\u00f1o: \u2018It\u2019s as if you clear cut a rainforest\u2019",
      "url": "https://calmatters.org/environment/2026/12/kelp-forest-san-diego-die-off/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "Kelp, urchins, seastars and abalone died off San Diego in what scientists call a generational disaster for marine life."
+     "take": "San Diego's kelp forests are dying off in El Ni\u00f1o-warmed seas \u2014 'clear-cutting a rainforest,' underwater and out of sight."
     },
     {
      "title": "California bans child marriage as new law takes effect, culminating decade-long push",
      "url": "https://calmatters.org/justice/2026/12/child-marriage-ban-new-law-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "California becomes the 18th state to prohibit marriage under 18, ending a decade-long push the ACLU had fought for years."
-    },
-    {
-     "title": "Santa Monica could relocate some of its homeless residents to working-class Bell",
-     "url": "https://www.latimes.com/california/story/2026-12-25/santa-monica-may-send-some-of-its-homeless-to-working-class-bell",
-     "source": "LA Times California",
-     "take": "As Santa Monica closes its Samoshel shelter, some residents could move to a Salvation Army shelter in Bell \u2014 a plan Bell officials oppose."
+     "take": "California's child-marriage ban takes effect, capping a decade-long push \u2014 the state closes one of its oldest loopholes."
     },
     {
      "title": "California encourages Colorado River states to follow its lead",
      "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
      "source": "NPR News",
-     "take": "California says it can cover a huge Colorado River water deficit for the seven basin states for a couple of years \u2014 the question is whether its long-term strategy works upstream."
+     "take": "California urges Colorado River states to follow its conservation lead \u2014 the river talks stay tense heading into the new year."
     }
    ]
   },
@@ -222,53 +240,23 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "2026 In Review: It Really Was The Year Of Agents!",
-     "url": "https://podcasts.apple.com/us/podcast/2026-in-review-it-really-was-the-year-of-agents/id1522960417?i=1000809400771&uo=4",
-     "source": "Big Technology Podcast",
-     "take": "Verdict: it really was the year of agents \u2014 Roy's Feb. 6 prediction landed as Claude Code and always-on agents spread from coding to knowledge work in eight months \u2022 Story of the year is Anthropic's rise: ~$4B revenue in 2025 to $30B+ in the first nine months of 2026, a successful IPO, and Claude Code as the driver \u2022 Shock of the year was Jensen Huang's reported affair and China chip controls \u2014 big, but backward-looking and not yet trajectory-changing \u2022 OpenAI matured a bit, Meta came back with Muse, ChatGPT hit a billion users, no AI device broke through, and Siri still disappointed"
-    },
-    {
-     "title": "Netherlands bans Meta smart glasses",
-     "url": "https://podcasts.apple.com/us/podcast/netherlands-bans-meta-smart-glasses/id135067274?i=1000809344837&uo=4",
+     "title": "The Happy Pod: The best stories of 2026",
+     "url": "https://podcasts.apple.com/us/podcast/the-happy-pod-the-best-stories-of-2026/id135067274?i=1000809410703&uo=4",
      "source": "Global News Podcast",
-     "take": "A Dutch court banned Meta smart-glasses sales over secret filming \u2014 the 'pervert glasses' case \u2014 and barred using Dutch residents' videos to train AI; Meta will appeal \u2022 Trump may decide within weeks on military action against Cuba, where the UN cites 900,000 people facing food insecurity \u2022 A suicide bomber killed 20+ at a funeral in Pakistan; a Russia-Ukraine 48-hour Christmas ceasefire is largely holding \u2022 A new study estimates Venezuela's earthquakes killed almost 35,000 \u2014 five times the official ~6,500 figure"
+     "take": "The year's happiest stories, in order: Ethiopian heart patient Mesfin now operates alongside the surgeon who saved him as a teen, on charity missions that have saved 400+ patients \u2022 Pints and Ponytails pub nights teach dads to braid their daughters' hair \u2014 the point is the conversations \u2022 Best friends Mina and Minal, both adopted from Mumbai, learned from a DNA test that they're 100% biological sisters \u2022 A Canadian mom's keyboard tattoo lets her non-verbal son type messages on her forearm \u2014 115M views and a dozen copycat parents"
     },
     {
-     "title": "Compounding and the Long Game: Masters in Business with Charles Ellis",
-     "url": "https://podcasts.apple.com/us/podcast/compounding-and-the-long-game-masters-in-business/id730188152?i=1000809368093&uo=4",
-     "source": "Masters in Business",
-     "take": "Ellis's program for 99% of investors: understand compounding, use your real time horizon (often 50 years to average spending), hold low-cost index funds and leave them alone \u2022 About 90% of active funds fall short of their benchmark over 20 years; alternatives' expected edge has fallen from 200-250 bps to maybe 50 bps \u2022 Count home equity, Social Security and future earnings as stable assets \u2014 for long horizons he argues for 100% equities apart from a small emergency reserve \u2022 His new Great American Investments praises public investments like the GI Bill, NIH, national parks and the interstate system"
-    },
-    {
-     "title": "Danny Meyer on What It Takes to Scale a Restaurant",
-     "url": "https://podcasts.apple.com/us/podcast/danny-meyer-on-what-it-takes-to-scale-a-restaurant/id1056200096?i=1000809361472&uo=4",
-     "source": "Odd Lots",
-     "take": "How to scale, per Meyer: hire for Hospitality Quotient and teach skills after, put employees first (then guests, community, suppliers, investors last), keep it 80% consistent / 20% local, and ask 'What could possibly go right?' \u2022 Shake Shack learned scaling from Alshaya, which licensed 20 Middle East locations when there were only 3 \u2014 now in 22 countries \u2022 The original Shack subsidized Eleven Madison Park; Tabla closed after two years losing ~$500K a year \u2022 About 60% of Shake Shack's grocery basket is beef-linked, and it began buying beef futures in the last year to hedge"
-    },
-    {
-     "title": "We Blind Smell-Tested the Best (and Worst) Celebrity and Athlete Fragrances (PTFO Vault)",
-     "url": "https://podcasts.apple.com/us/podcast/we-blind-smell-tested-the-best-and-worst/id1685093486?i=1000809368757&uo=4",
-     "source": "Pablo Torre Finds Out",
-     "take": "Best overall: David Beckham Instinct (~$19-$20) \u2014 'go buy it right now'; also on the medal stand: Jennifer Lopez Still ($26.23) and Donald Trump Fight Fight Fight, despite a potent opening \u2022 Worst-smelling: Cristiano Ronaldo CR7 Origins \u2014 gasoline-like and 'really, really heinous' \u2022 Worst deal: Taylor Swift Wonderstruck, $59.99 for a travel size \u2014 scaled to the Trump bottle it would cost $400 \u2022 Will Levis's Hellmann's mayo fragrance surprisingly smelled like a luxury hotel lobby"
-    },
-    {
-     "title": "OC coasts stand up to King Tide test, Emergency declaration over Chiquita Canyon landfill, Big Bear bald eagle mating attempt\u2014 Morning Edition",
-     "url": "https://podcasts.apple.com/us/podcast/oc-coasts-stand-up-to-king-tide-test-emergency-declaration/id1508035189?i=1000809388812&uo=4",
-     "source": "The LA Report",
-     "take": "OC coasts passed the king-tide test \u2014 Newport Beach peaked just above eight feet, with sandbags and raised seawalls holding; next high tide ~9:15 a.m. \u2022 Newsom declared an emergency over Chiquita Canyon landfill, adding air monitoring and a health study; Supervisor Barger still wants state help with housing and purifiers \u2022 A new law requires the first respiratory protection standards for wildland firefighters \u2022 Lakers host LeBron's 76ers at 2 p.m. without Doncic (quad); Rams at Seahawks at 5:15, a win ties Seattle at 9-6"
-    },
-    {
-     "title": "Christmas Storm Clears, US-China Extend Trade Truce, Winter Viruses Surge",
-     "url": "https://podcasts.apple.com/us/podcast/christmas-storm-clears-us-china-extend-trade-truce/id1222114325?i=1000809371572&uo=4",
-     "source": "Up First",
-     "take": "Christmas storm is clearing after flooding, ground stops and outages \u2014 100,000+ without power in Maine and ~40,000 in the New York area, with a possible nor'easter Monday \u2022 U.S.-China trade truce extended six months after Trump and Xi met for the fourth time this year; Congress passed chip restrictions Trump signaled he will sign \u2022 A flu/COVID/RSV 'triple-demic' is likely nearing peak: flu has sickened at least 10 million, hospitalized 140,000 and killed 7,800 \u2022 Vaccination, testing for antivirals, masking in crowded indoor places and cracking windows at gatherings are the advice"
+     "title": "All they want for Christmas is a vote in Congress",
+     "url": "https://podcasts.apple.com/us/podcast/all-they-want-for-christmas-is-a-vote-in-congress/id1057255460?i=1000806974815&uo=4",
+     "source": "NPR Politics Podcast",
+     "take": "About 4 million Americans in DC and five territories have non-voting delegates \u2014 they can vote in committee and introduce bills but can't vote on the floor or sign discharge petitions \u2022 Most delegates say statehood is a distraction from simply having a say; DC is the exception, with 86% backing statehood \u2022 The panel's likeliest path to change: Justice Gorsuch's openness to overturning the Insular Cases, not a Congress with no partisan incentive to act"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-25T09:05:14.970720-08:00",
+  "fetched_at": "2026-12-25T13:04:48.948600-08:00",
   "dates": [
    "2025-12-26",
    "2025-12-29",

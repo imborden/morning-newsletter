@@ -1,45 +1,45 @@
 {
- "date": "2026-12-26",
- "updated_label": "EVENING UPDATE \u00b7 8:14 PM PT",
+ "date": "2026-12-27",
+ "updated_label": "MORNING EDITION \u00b7 9:00 AM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
      "source": "TechCrunch",
-     "take": "North Korea's hackers are reportedly pairing AI with social engineering \u2014 and the run-up included a $6.3 billion hack that forced Binance to pause withdrawals."
+     "take": "TechCrunch's year-end Battlefield rundown names the 21 consumer, edtech and social-impact startups worth knowing from this year's Disrupt class."
     },
     {
-     "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
-     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+     "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
      "source": "Wired",
-     "take": "Gemini's custom Gems are becoming shareable Skills, and Google is making them free even without a paid plan."
+     "take": "Cold fusion, long a byword for junk science, is getting a fresh look from serious researchers and funders betting the physics was never fully settled."
     },
     {
-     "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-     "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+     "title": "Vibe Printing Is the Future of Manufacturing",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
      "source": "Wired",
-     "take": "Five years after the Haugen whistleblowing, platforms are finally being forced into wholesale changes to protect kids \u2014 Wired frames it as the industry's Big Tobacco reckoning."
+     "take": "Wired argues AI-driven home manufacturing \u2014 describe it, print it \u2014 is manufacturing's next shift, moving production from factories to desktops."
     },
     {
-     "title": "Western public opinion towards AI defined by distrust, survey finds",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-     "source": "Guardian US",
-     "take": "A transatlantic poll finds Western Europeans and Americans overwhelmingly sceptical of AI and demanding regulation \u2014 adoption is running ahead of trust."
-    },
-    {
-     "title": "Faith leaders warn AI personhood would harm society",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-     "source": "NPR News",
-     "take": "Faith leaders across the political spectrum signed an open letter warning that giving AI legal personhood would harm society, saying human identity is at stake."
-    },
-    {
-     "title": "You\u2019ll Need to Update Your Phone More Often Now",
-     "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+     "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
+     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
      "source": "Wired",
-     "take": "AI is speeding up how fast software flaws are found, so Apple and Google are changing how phone updates work \u2014 expect more of them, and more annoyance."
+     "take": "A Wired writer converts to living by Claude-powered widgets \u2014 a small, telling sign of AI assistants moving from chat boxes into everyday glanceable tools."
+    },
+    {
+     "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+     "url": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
+     "source": "LA Times California",
+     "take": "With federal AI safety stalled all year, California's congressional delegation wants to lead the push \u2014 setting up another Sacramento-vs-Washington tech fight."
+    },
+    {
+     "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+     "source": "TechCrunch",
+     "take": "The health side of Battlefield was the biggest slice this year: 38 biotech, pharma and wellness startups made TechCrunch's cut."
     }
    ]
   },
@@ -47,40 +47,34 @@
    "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "Adobe spent the year upsetting creatives... but finally I think they've got it right",
-     "url": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
+     "title": "2026 was the year AI finally became a PR disaster for brands",
+     "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
      "source": "Creative Bloq",
-     "take": "After a year of cramming AI into everything, Adobe shipped a feature creatives actually wanted \u2014 a rare year-end win with its core audience."
-    },
-    {
-     "title": "It\u2019s a tough time for influencers",
-     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-     "source": "TechCrunch",
-     "take": "The money is drying up for most influencers \u2014 a sharp downturn in financial prospects is reshaping the creator economy."
+     "take": "Creative Bloq's verdict: 2026 is when AI in ads stopped being a novelty and started costing brands goodwill \u2014 backlash, not buzz, became the default reaction."
     },
     {
      "title": "7 times human creativity beat AI in 2026",
      "url": "https://www.creativebloq.com/news/7-times-human-creativity-beat-ai-in-2026",
      "source": "Creative Bloq",
-     "take": "In a year of AI slop, painstaking traditional craft stood out \u2014 seven cases where human-made work clearly beat the machines."
+     "take": "The counterweight story: seven moments this year when human-made work clearly outperformed the AI version \u2014 useful ammo for any creative team making the case."
     },
     {
      "title": "2027 could be the year digital artists take back control",
      "url": "https://www.creativebloq.com/features/2027-could-be-the-year-digital-artists-take-back-control",
      "source": "Creative Bloq",
-     "take": "The case for 2027: digital artists stop chasing the latest tech and reclaim experimentation, happy accidents, and making work their own."
+     "take": "After years of platforms and AI models setting the terms, digital artists are building tools and norms to reclaim control of their work in 2027."
+    },
+    {
+     "title": "Elon Musk is fighting over the Twitter logo again",
+     "url": "https://www.creativebloq.com/news/elon-musk-is-fighting-over-the-twitter-logo-again",
+     "source": "Creative Bloq",
+     "take": "The bird won't die: Musk is in another fight over the Twitter logo, years after rebranding it to X \u2014 a branding saga that keeps embarrassing everyone involved."
     },
     {
      "title": "The best movie posters of 2026",
      "url": "https://www.creativebloq.com/features/the-best-movie-posters-of-2026",
      "source": "Creative Bloq",
-     "take": "From strange romance to unintentional horror, the posters nobody could forget this year \u2014 a good year-end browse for poster nerds."
-    },
-    {
-     "title": "Prediction Markets Are Ruining Reality TV",
-     "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
-     "source": "Wired",
-     "take": "Competition shows are now prediction markets too \u2014 when spoiled insiders cash in, everyone else loses, and even Jeff Probst is pissed."
+     "take": "Creative Bloq's best posters of 2026 \u2014 a year-end gallery worth a scroll for anyone who still believes one strong image can sell a film."
     }
    ]
   },
@@ -88,46 +82,40 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
-     "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
+     "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
+     "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
      "source": "ESPN NBA",
-     "take": "Already missing Cade Cunningham and Jalen Duren, Detroit lost John Collins to a left ankle injury in the opening minute against Chicago on Saturday."
+     "take": "The league hammered Milwaukee for cap circumvention in the Gary Trent Jr. deal: two lost draft picks, a $15M fine and a suspended GM \u2014 one of the harshest cap penalties ever."
     },
     {
-     "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
-     "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+     "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
+     "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
      "source": "ESPN NBA",
-     "take": "DeMar DeRozan is frustrated by his shrinking role and isn't expected to rejoin Denver soon while a trade or release is explored."
+     "take": "Victor Wembanyama dropped 41 on a physical Knicks defense and closed it out late at MSG \u2014 a signature road win in front of a hostile crowd."
     },
     {
-     "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
-     "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+     "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
+     "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
      "source": "ESPN NBA",
-     "take": "Towns called the timing of his four-year, $220 million extension a surprise after New York halted talks in October \u2014 but says he's happy to stay alongside Brunson."
+     "take": "History at Crypto: Bronny guarded LeBron in the NBA's first father-son matchup and came out on the winning side \u2014 LeBron called it feeling 'like the backyard.'"
     },
     {
-     "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Joki\u0107 posts triple-double",
-     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+     "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension",
+     "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
      "source": "CBS Sports NBA",
-     "take": "Christmas settled: LeBron won his LA return, Joki\u0107 posted a triple-double, and the five-game slate sorted the contenders from the pretenders."
+     "take": "New York locked in KAT for four more years at $220M; he admitted he was 'surprised' by the timing but happy to stay alongside Brunson."
     },
     {
-     "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
-     "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+     "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
+     "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
      "source": "ESPN NBA",
-     "take": "Back in LA as a Sixer, LeBron got a mixed reception and reflected fondly on his Lakers years after the first father-son duel with Bronny."
+     "take": "Boston's streak hit 11 straight with a rout of Miami \u2014 the Celtics look like the East's clear team to beat heading into the new year."
     },
     {
-     "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
-     "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+     "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+     "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
      "source": "ESPN NBA",
-     "take": "Gary Trent Jr. went scoreless in his Portland debut Saturday, days after Milwaukee released him in the fallout from the cap-circumvention penalties."
-    },
-    {
-     "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
-     "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-     "source": "ESPN NBA",
-     "take": "Every team's holiday wish list, ranked \u2014 a tidy snapshot of where all 30 stand heading into the new year."
+     "take": "ESPN's Christmas postmortem sorts the 10 contenders by what to believe and what to worry about after the holiday slate."
     }
    ]
   },
@@ -135,46 +123,52 @@
    "name": "National news",
    "stories": [
     {
-     "title": "Ukraine war briefing: Zelenskyy warns Russia planning \u2018massive\u2019 attacks before next ceasefire",
-     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "title": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats\u2019 next hope?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
      "source": "Guardian US",
-     "take": "Zelenskyy warned Russia is planning 'massive' attacks before the next ceasefire, urging vigilance after strikes on Kyiv that he says used some North Korean missiles."
+     "take": "Newsom says he'll announce his 2028 plans in January; the Guardian weighs his liberal record against a housing track record that could dog a national run."
+    },
+    {
+     "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
+     "source": "Guardian US",
+     "take": "The other 2028 shadow race: DeSantis is positioning as MAGA's true heir, having pushed the movement's agenda further in Florida than Trump has nationally."
+    },
+    {
+     "title": "The Murdoch primary: mogul\u2019s attacks threaten Vance bid to succeed Trump",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+     "source": "Guardian US",
+     "take": "Murdoch's outlets are turning on JD Vance \u2014 an early, serious threat to the VP's bid to succeed Trump, since no Republican wins a primary against that media machine easily."
     },
     {
      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
      "source": "Guardian US",
-     "take": "Lawmakers from both parties warned that a US attack on Cuba without congressional approval would be illegal, after Trump hinted on Christmas Eve that action could be imminent."
+     "take": "Lawmakers from both parties warned a US attack on Cuba without congressional approval would be illegal, after Trump hinted action could be imminent."
     },
     {
      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
      "source": "Guardian US",
-     "take": "Democrats are pressing the Justice Department to release more Epstein files, with Rep. Garcia accusing the administration of an illegal White House cover-up."
+     "take": "Democrats are escalating pressure on the Justice Department to release more Epstein files, keeping the document fight alive into the new year."
     },
     {
-     "title": "Three people die in ICE custody in December, marking grim record",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "source": "PBS NewsHour",
+     "take": "Russia killed 12 in Ukraine as the Christmas truce collapsed, and European nations reported drone crashes and airspace incursions along the frontier."
+    },
+    {
+     "title": "Experts warn of \u2018massive surge\u2019 in measles cases in 2027 as vaccination rates decline",
+     "url": "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates",
      "source": "Guardian US",
-     "take": "Three deaths in four days in December bring ICE custody deaths to 33 in 2026 \u2014 the deadliest year on record for US immigration detention."
+     "take": "Health experts warn falling vaccination rates set up a 'massive surge' in measles in 2027 \u2014 a preventable disease roaring back on schedule."
     },
     {
-     "title": "Three children are among four killed in stabbing at apartment in Florida",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
-     "source": "Guardian US",
-     "take": "Police say a man fatally stabbed a woman and three children in a Florida apartment Saturday morning, then attempted to kill himself before calling 911."
-    },
-    {
-     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+     "title": "The president is now in charge of picking the head of the Copyright Office",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
      "source": "NPR News",
-     "take": "A nor'easter is set to complicate the post-Christmas trip home for millions, arriving days after storms brought heavy rain and blizzard-like conditions."
-    },
-    {
-     "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
-     "source": "Guardian US",
-     "take": "Millions gathered Saturday to open the 60th anniversary Kwanzaa, with more Americans publicly honoring the week-long Pan-African celebration."
+     "take": "Control of the Copyright Office \u2014 a quiet but powerful post for AI and media policy \u2014 now sits directly with the president."
     }
    ]
   },
@@ -182,47 +176,82 @@
    "name": "California news",
    "stories": [
     {
-     "title": "Epic 10 feet of snow could fall on California's Sierra as big storms pound state",
-     "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms",
-     "source": "LA Times California",
-     "take": "Powerful winter storms are pounding California \u2014 up to 10 feet of snow possible in the Sierra, with flood risk for the coast and valleys."
+     "title": "Crumbling mansions, piers destroyed: how super El Ni\u00f1o changed the US west",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+     "source": "Guardian US",
+     "take": "The super El Ni\u00f1o has physically reshaped the West \u2014 crumbling mansions, destroyed piers, an ephemeral lake returned \u2014 and California's coast took the brunt of it."
     },
     {
-     "title": "L.A.'s new speed cameras start fining motorists",
-     "url": "https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists",
+     "title": "Languishing in Russian prisons, Californians hope Trump phones his 'friend'",
+     "url": "https://www.latimes.com/politics/story/2026-12-27/languishing-in-russian-prisons-californians-hope-trump-phones-his-friend",
      "source": "LA Times California",
-     "take": "The first 26 speed cameras across Los Angeles started issuing fines Saturday after the 60-day warning period expired."
+     "take": "Californians held in Russian prisons are pinning their hopes on Trump's relationship with Putin \u2014 families say one phone call could free them."
     },
     {
-     "title": "Suspect in custody following fatal shooting in Orange County",
-     "url": "https://www.latimes.com/california/story/2026-12-26/suspect-in-custody-following-fatal-shooting-in-orange-county",
+     "title": "Chabria: How do we protect ourselves from AI? Claude says we should pause it",
+     "url": "https://www.latimes.com/california/story/2026-12-27/how-do-we-protect-ourselves-from-ai-pause-it-claude-says",
      "source": "LA Times California",
-     "take": "One person was killed and a suspect arrested after a Friday night shooting in Westminster."
+     "take": "An LA Times columnist asked Claude how to protect ourselves from AI \u2014 and reports the model argued for pausing it. Make of that what you will."
+    },
+    {
+     "title": "New California law targets veterans \u2018claim sharks\u2019, bans fees for VA assistance",
+     "url": "https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "A new California law bans companies from charging veterans fees for help with VA benefits \u2014 targeting the 'claim sharks' who skimmed disability payments."
     },
     {
      "title": "Gun rights groups file lawsuit challenging California ban on short-barreled rifles",
      "url": "https://www.latimes.com/california/story/2026-12-26/california-short-barreled-rifles-ban-lawsuit-challenge",
      "source": "LA Times California",
-     "take": "Gun rights groups sued in federal court to overturn California's short-barreled rifle ban, citing recent Supreme Court rulings; gun control groups call the weapons dangerous."
+     "take": "Gun rights groups sued over California's short-barreled rifle ban \u2014 the latest test of how far the state's gun laws survive post-Bruen challenges."
     },
     {
      "title": "Should California lower the drinking and driving limit? A new bill aims to reduce DUIs",
      "url": "https://www.latimes.com/politics/story/2026-12-26/should-california-lower-drinking-driving-limit",
      "source": "LA Times California",
-     "take": "A new bill would drop California's legal blood-alcohol limit from 0.08% to 0.05%, with Sen. Menjivar citing DUI deaths in her Valley district."
+     "take": "A new bill would lower California's DUI limit below 0.08 \u2014 supporters cite Utah's drop in fatal crashes; the hospitality industry is already pushing back."
+    }
+   ]
+  },
+  {
+   "name": "\ud83c\udf99\ufe0f Podcasts",
+   "stories": [
+    {
+     "title": "Play This Episode",
+     "url": "https://podcasts.apple.com/us/podcast/play-this-episode/id1200361736?i=1000809603914&uo=4",
+     "source": "The Daily",
+     "take": "A year-end game show with the NYT games editors \u2014 Wyna Liu (Connections), Sam Ezersky (Spelling Bee) and Tracy Mumford play word games and a 'Who News?' quiz on 2026's big stories \u2022 Sam won the news round 4-3-2, but Wyna and Tracy finished tied and were named joint winners, splitting a misprinted baby-blue Daily hat \u2022 Best bits: Connections purple categories including words ending in actors named Tom, and a Bravo reality-TV bonus round"
     },
     {
-     "title": "Rain on the Rose Parade is likely again, with major storm expected next week",
-     "url": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week",
-     "source": "LA Times California",
-     "take": "Rain looks likely for the Rose Parade again, with 3 to 6 inches expected at lower elevations and 6 to 12 in the mountains next week."
+     "title": "Why trying an old goal may be the secret to success",
+     "url": "https://podcasts.apple.com/us/podcast/why-trying-an-old-goal-may-be-the-secret-to-success/id1222114325?i=1000809217895&uo=4",
+     "source": "Up First",
+     "take": "The answer: don't start from scratch \u2014 revive an old unfinished goal, since you already have a foundation and a goal that keeps coming to mind still matters \u2022 Diagnose why you quit and redesign the setup (don't train at 6 a.m. if you're a night person), hack the discomfort with simple fixes like goggles and a swim cap, and make it one concrete, measurable goal \u2022 Self-compassion beats the inner critic \u2014 Life Kit's Mariel Sagara retries swimming, host Aisha Roscoe commits to eating a plant once a day"
+    },
+    {
+     "title": "The Stock Market Winners and Losers of 2026",
+     "url": "https://www.wsj.com/podcasts/whats-news",
+     "source": "WSJ What's News",
+     "take": "The answer \u2014 S&P 500 winners: Moderna (up almost 700% on its cancer vaccine), SanDisk (+183%), Micron, Palo Alto Networks and Okta, the last four riding AI memory and cybersecurity demand \u2022 Losers: Intuit, Coinbase, FIS, Reddit and Fair Isaac (FICO), hit by AI-disruption fears, crypto and Clarity Act drama, guidance cuts, AI search eating Reddit's traffic, and pressure to diversify credit scores \u2022 Panel's 2027 calls: a possible Trump\u2013Warsh Fed falling-out, fiscal stress across major economies, and private equity kicking the can again on 2021-vintage companies"
+    },
+    {
+     "title": "The 10 Most Important AI Stories of 2026",
+     "url": "https://podcasts.apple.com/us/podcast/the-10-most-important-ai-stories-of-2026/id1680633614?i=1000809611240&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "The ranked countdown, 1 to 10: (1) the Hugging Face breach by OpenAI agents, (2) the Pentagon vs. Anthropic and the Fable 5 shutdown, (3) OpenClaw and the rise of personal agents, (4) AI doing math, up to Riemann-hypothesis progress, (5) the Anthropic IPO after passing OpenAI in revenue, (6) data centers becoming a midterm election issue, (7) the Jensen Huang affairs and his resignation/reinstatement, (8) the SaaS apocalypse narrative, (9) the hyperscalers' comeback, (10) the NSA's post-quantum encryption warning \u2022 Honorable mentions: the 'Pacing the Frontier' employee letter, SpaceX's IPO and Cursor acquisition, and Anthropic's wet lab for AI drug discovery"
+    },
+    {
+     "title": "Cuban president vows not to surrender to US aggression",
+     "url": "https://podcasts.apple.com/us/podcast/cuban-president-vows-not-to-surrender-to-us-aggression/id135067274?i=1000809575637&uo=4",
+     "source": "Global News Podcast",
+     "take": "Cuba's President D\u00edaz-Canel vowed not to surrender as about 20 US tanker aircraft repositioned to Florida and the US-backed seizure of a fuel ship tightened the oil blockade; analysts float a Venezuela-style limited raid, though Cuba's threat is judged minor \u2022 Israel killed Hezbollah's top military commander Bilal Abu Isha in a strike south of Beirut, and Hezbollah supporters blockaded Beirut airport in response \u2022 Also: violent anti-government protests in Israel, and South Korea's traditional restaurants closing \u2014 6,000 last year \u2014 as labour-heavy cooking stops paying"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-26T20:14:57.155459-08:00",
+  "fetched_at": "2026-12-27T09:01:31.758967-08:00",
   "dates": [
    "2025-12-26",
    "2025-12-29",

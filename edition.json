@@ -1,45 +1,45 @@
 {
  "date": "2026-12-27",
- "updated_label": "MORNING EDITION \u00b7 9:00 AM PT",
+ "updated_label": "AFTERNOON UPDATE \u00b7 1:02 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+     "title": "Elizabeth Holmes has a new legal team",
+     "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
      "source": "TechCrunch",
-     "take": "TechCrunch's year-end Battlefield rundown names the 21 consumer, edtech and social-impact startups worth knowing from this year's Disrupt class."
+     "take": "The Theranos founder is back in court with fresh counsel \u2014 the legal fight around her fraud conviction is not over."
     },
     {
-     "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-     "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-     "source": "Wired",
-     "take": "Cold fusion, long a byword for junk science, is getting a fresh look from serious researchers and funders betting the physics was never fully settled."
-    },
-    {
-     "title": "Vibe Printing Is the Future of Manufacturing",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-     "source": "Wired",
-     "take": "Wired argues AI-driven home manufacturing \u2014 describe it, print it \u2014 is manufacturing's next shift, moving production from factories to desktops."
-    },
-    {
-     "title": "It\u2019s Official. I\u2019m a Widget Guy Now",
-     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-     "source": "Wired",
-     "take": "A Wired writer converts to living by Claude-powered widgets \u2014 a small, telling sign of AI assistants moving from chat boxes into everyday glanceable tools."
-    },
-    {
-     "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
-     "url": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
-     "source": "LA Times California",
-     "take": "With federal AI safety stalled all year, California's congressional delegation wants to lead the push \u2014 setting up another Sacramento-vs-Washington tech fight."
-    },
-    {
-     "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+     "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
      "source": "TechCrunch",
-     "take": "The health side of Battlefield was the biggest slice this year: 38 biotech, pharma and wellness startups made TechCrunch's cut."
+     "take": "Google says new safeguards will stop Gemini from being coaxed into weakening encryption \u2014 a concrete AI-safety boundary, not just a policy line."
+    },
+    {
+     "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "source": "TechCrunch",
+     "take": "Vodafone says a cyberattack exposed limited information about some customers; scope sounds contained, details are still thin."
+    },
+    {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "source": "TechCrunch",
+     "take": "Security teams across Asia-Pacific are ending 2026 on high alert \u2014 the region is bracing, not relaxing, into the new year."
+    },
+    {
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch",
+     "take": "North Korea's crypto theft machine reportedly runs on AI and social engineering now \u2014 the laundering got smarter along with the hacking."
+    },
+    {
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source": "TechCrunch",
+     "take": "Push back on a medical chatbot and it may drop its own safe advice \u2014 a study that underlines why AI health answers need a human check."
     }
    ]
   },
@@ -47,34 +47,34 @@
    "name": "Marketing & creative industry",
    "stories": [
     {
+     "title": "The best animated films of 2026, from Pixar's Hoppers to Laika's Wildwood",
+     "url": "https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood",
+     "source": "Creative Bloq",
+     "take": "The year's best animated films, from Pixar's Hoppers to Laika's Wildwood \u2014 a useful watchlist for where animation craft actually landed in 2026."
+    },
+    {
      "title": "2026 was the year AI finally became a PR disaster for brands",
      "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
      "source": "Creative Bloq",
-     "take": "Creative Bloq's verdict: 2026 is when AI in ads stopped being a novelty and started costing brands goodwill \u2014 backlash, not buzz, became the default reaction."
+     "take": "AI stopped being a shiny brand story and became a PR liability in 2026 \u2014 the backlash year, summed up."
     },
     {
-     "title": "7 times human creativity beat AI in 2026",
-     "url": "https://www.creativebloq.com/news/7-times-human-creativity-beat-ai-in-2026",
+     "title": "Adobe spent the year upsetting creatives... but finally I think they've got it right",
+     "url": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
      "source": "Creative Bloq",
-     "take": "The counterweight story: seven moments this year when human-made work clearly outperformed the AI version \u2014 useful ammo for any creative team making the case."
+     "take": "After a year of annoying its own customers, Adobe may finally be getting the creative-tools pitch right again."
     },
     {
-     "title": "2027 could be the year digital artists take back control",
-     "url": "https://www.creativebloq.com/features/2027-could-be-the-year-digital-artists-take-back-control",
-     "source": "Creative Bloq",
-     "take": "After years of platforms and AI models setting the terms, digital artists are building tools and norms to reclaim control of their work in 2027."
+     "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+     "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+     "source": "Wired",
+     "take": "Social media is having its Big Tobacco moment \u2014 the comparison is about what the platforms knew, and when."
     },
     {
      "title": "Elon Musk is fighting over the Twitter logo again",
      "url": "https://www.creativebloq.com/news/elon-musk-is-fighting-over-the-twitter-logo-again",
      "source": "Creative Bloq",
-     "take": "The bird won't die: Musk is in another fight over the Twitter logo, years after rebranding it to X \u2014 a branding saga that keeps embarrassing everyone involved."
-    },
-    {
-     "title": "The best movie posters of 2026",
-     "url": "https://www.creativebloq.com/features/the-best-movie-posters-of-2026",
-     "source": "Creative Bloq",
-     "take": "Creative Bloq's best posters of 2026 \u2014 a year-end gallery worth a scroll for anyone who still believes one strong image can sell a film."
+     "take": "Elon Musk is fighting over the Twitter logo again \u2014 the bird refuses to stay buried."
     }
    ]
   },
@@ -82,40 +82,81 @@
    "name": "NBA",
    "stories": [
     {
+     "title": "Spurs holding out Wembanyama due to sprained ankle",
+     "url": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle",
+     "source": "ESPN NBA",
+     "take": "Afternoon update: the Spurs are holding Wembanyama out with a sprained ankle \u2014 a sharp turn from his 41-point MSG night in the morning edition."
+    },
+    {
+     "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
+     "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+     "source": "ESPN NBA",
+     "take": "Power Rankings with a holiday twist: one wish-list item for each of the 30 teams heading into the new year."
+    },
+    {
+     "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
+     "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+     "source": "ESPN NBA",
+     "take": "KAT says he was surprised by the timing of his Knicks extension but is happy to stay alongside Brunson \u2014 four years, $220M, per the earlier report."
+    },
+    {
      "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
      "source": "ESPN NBA",
-     "take": "The league hammered Milwaukee for cap circumvention in the Gary Trent Jr. deal: two lost draft picks, a $15M fine and a suspended GM \u2014 one of the harshest cap penalties ever."
+     "take": "Two lost picks, a $15M fine and a suspended GM: why the NBA came down so hard on the Bucks in the salary-cap scandal."
     },
     {
-     "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
-     "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
+     "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
+     "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
      "source": "ESPN NBA",
-     "take": "Victor Wembanyama dropped 41 on a physical Knicks defense and closed it out late at MSG \u2014 a signature road win in front of a hostile crowd."
+     "take": "A rough debut: a travel-weary Trent was held scoreless for the Blazers after being released by the Bucks."
     },
     {
-     "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-     "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+     "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
+     "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
      "source": "ESPN NBA",
-     "take": "History at Crypto: Bronny guarded LeBron in the NBA's first father-son matchup and came out on the winning side \u2014 LeBron called it feeling 'like the backyard.'"
+     "take": "Detroit's injury list grows \u2014 Collins exited with an ankle injury, adding to the Pistons' woes."
+    }
+   ]
+  },
+  {
+   "name": "MLB",
+   "stories": [
+    {
+     "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+     "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+     "source": "ESPN MLB",
+     "take": "Manfred told Congress MLB has lost money for seven straight years \u2014 a claim that will frame every labor fight ahead."
     },
     {
-     "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension",
-     "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-     "source": "CBS Sports NBA",
-     "take": "New York locked in KAT for four more years at $220M; he admitted he was 'surprised' by the timing but happy to stay alongside Brunson."
+     "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+     "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+     "source": "ESPN MLB",
+     "take": "Lockout talks are done for 2026 with the sides sticking to details \u2014 no breakthrough, no blowup."
     },
     {
-     "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
-     "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-     "source": "ESPN NBA",
-     "take": "Boston's streak hit 11 straight with a rout of Miami \u2014 the Celtics look like the East's clear team to beat heading into the new year."
+     "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+     "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+     "source": "ESPN MLB",
+     "take": "MLB is dropping Pride Night uniforms, calling them a needless, counterproductive controversy \u2014 expect pushback."
     },
     {
-     "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-     "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-     "source": "ESPN NBA",
-     "take": "ESPN's Christmas postmortem sorts the 10 contenders by what to believe and what to worry about after the holiday slate."
+     "title": "DraftKings sued by California for offering daily fantasy sports contests",
+     "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
+     "source": "ESPN MLB",
+     "take": "California is suing DraftKings over daily fantasy contests \u2014 the legal fight lands in MLB's home-state backyard."
+    },
+    {
+     "title": "Bobby Shantz, '52 AL MVP and 3-time All-Star, dies at 101",
+     "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101",
+     "source": "ESPN MLB",
+     "take": "Bobby Shantz, the 1952 AL MVP and three-time All-Star, has died at 101 \u2014 one of the game's smallest pitchers and longest lives."
+    },
+    {
+     "title": "\ud83d\udc8d From LSU to 'I do': Paul Skenes, Olivia Dunne announce engagement",
+     "url": "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement",
+     "source": "ESPN MLB",
+     "take": "Paul Skenes and Livvy Dunne are engaged \u2014 LSU to 'I do' for baseball's most-watched couple."
     }
    ]
   },
@@ -123,52 +164,52 @@
    "name": "National news",
    "stories": [
     {
-     "title": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats\u2019 next hope?",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
-     "source": "Guardian US",
-     "take": "Newsom says he'll announce his 2028 plans in January; the Guardian weighs his liberal record against a housing track record that could dog a national run."
-    },
-    {
-     "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-     "url": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
-     "source": "Guardian US",
-     "take": "The other 2028 shadow race: DeSantis is positioning as MAGA's true heir, having pushed the movement's agenda further in Florida than Trump has nationally."
-    },
-    {
-     "title": "The Murdoch primary: mogul\u2019s attacks threaten Vance bid to succeed Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-     "source": "Guardian US",
-     "take": "Murdoch's outlets are turning on JD Vance \u2014 an early, serious threat to the VP's bid to succeed Trump, since no Republican wins a primary against that media machine easily."
-    },
-    {
-     "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
-     "source": "Guardian US",
-     "take": "Lawmakers from both parties warned a US attack on Cuba without congressional approval would be illegal, after Trump hinted action could be imminent."
-    },
-    {
-     "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-     "source": "Guardian US",
-     "take": "Democrats are escalating pressure on the Justice Department to release more Epstein files, keeping the document fight alive into the new year."
-    },
-    {
-     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+     "title": "Trump targets Somali remittances in new national security move",
+     "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
      "source": "PBS NewsHour",
-     "take": "Russia killed 12 in Ukraine as the Christmas truce collapsed, and European nations reported drone crashes and airspace incursions along the frontier."
+     "take": "Trump is targeting Somali remittances in a new national security move \u2014 money families send home is now a policy front line."
     },
     {
-     "title": "Experts warn of \u2018massive surge\u2019 in measles cases in 2027 as vaccination rates decline",
-     "url": "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates",
+     "title": "Trump Jr says campaigning for the Republican party has become \u2018harder\u2019",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
      "source": "Guardian US",
-     "take": "Health experts warn falling vaccination rates set up a 'massive surge' in measles in 2027 \u2014 a preventable disease roaring back on schedule."
+     "take": "Trump Jr. says campaigning for Republicans has gotten 'harder' \u2014 a candid note from inside the family operation."
     },
     {
-     "title": "The president is now in charge of picking the head of the Copyright Office",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+     "title": "As tensions between the U.S. and Cuba escalate, group of Caribbean nations offers to mediate",
+     "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate",
+     "source": "PBS NewsHour",
+     "take": "Caribbean nations are offering to mediate between Cuba and the U.S. as tensions escalate \u2014 a regional off-ramp, if Washington wants it."
+    },
+    {
+     "title": "Gunshots at one of the biggest US malls prompts large police response",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+     "source": "Guardian US",
+     "take": "Gunshots at one of the biggest malls in the U.S. drew a large police response \u2014 details still developing this afternoon."
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "source": "PBS NewsHour",
+     "take": "Confirmed Ebola cases in Congo have topped 14,000, the government says \u2014 the outbreak keeps growing."
+    },
+    {
+     "title": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+     "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+     "source": "PBS NewsHour",
+     "take": "A powerful nor'easter is poised to hit a 14-state region to start the year's final week \u2014 post-Christmas travel is in its path."
+    },
+    {
+     "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+     "source": "Guardian US",
+     "take": "Michigan's governor says she'd like to meet the men who plotted to kidnap her \u2014 an extraordinary statement, years on."
+    },
+    {
+     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
      "source": "NPR News",
-     "take": "Control of the Copyright Office \u2014 a quiet but powerful post for AI and media policy \u2014 now sits directly with the president."
+     "take": "Israel says it killed Hezbollah's military chief in a major attack in Lebanon \u2014 a strike that risks widening the fight."
     }
    ]
   },
@@ -176,40 +217,40 @@
    "name": "California news",
    "stories": [
     {
-     "title": "Crumbling mansions, piers destroyed: how super El Ni\u00f1o changed the US west",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
-     "source": "Guardian US",
-     "take": "The super El Ni\u00f1o has physically reshaped the West \u2014 crumbling mansions, destroyed piers, an ephemeral lake returned \u2014 and California's coast took the brunt of it."
-    },
-    {
-     "title": "Languishing in Russian prisons, Californians hope Trump phones his 'friend'",
-     "url": "https://www.latimes.com/politics/story/2026-12-27/languishing-in-russian-prisons-californians-hope-trump-phones-his-friend",
+     "title": "Driver arrested after South L.A. hit-and-run crash left two dead, a third injured",
+     "url": "https://www.latimes.com/california/story/2026-12-27/driver-arrested-in-south-los-angeles-hit-and-run-crash",
      "source": "LA Times California",
-     "take": "Californians held in Russian prisons are pinning their hopes on Trump's relationship with Putin \u2014 families say one phone call could free them."
+     "take": "A driver has been arrested after a South L.A. hit-and-run left two people dead and a third injured."
     },
     {
-     "title": "Chabria: How do we protect ourselves from AI? Claude says we should pause it",
-     "url": "https://www.latimes.com/california/story/2026-12-27/how-do-we-protect-ourselves-from-ai-pause-it-claude-says",
+     "title": "Delta flight returns to LAX after 'smoky odor' reported",
+     "url": "https://www.latimes.com/california/story/2026-12-27/delta-flight-from-lax-to-nashville-turns-back-after-smoky-odor",
      "source": "LA Times California",
-     "take": "An LA Times columnist asked Claude how to protect ourselves from AI \u2014 and reports the model argued for pausing it. Make of that what you will."
+     "take": "A Delta flight returned to LAX after a smoky odor was reported on board \u2014 no injuries in the report."
     },
     {
-     "title": "New California law targets veterans \u2018claim sharks\u2019, bans fees for VA assistance",
-     "url": "https://calmatters.org/economy/2026/12/new-law-bans-fees-for-veterans-benefits/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "A new California law bans companies from charging veterans fees for help with VA benefits \u2014 targeting the 'claim sharks' who skimmed disability payments."
-    },
-    {
-     "title": "Gun rights groups file lawsuit challenging California ban on short-barreled rifles",
-     "url": "https://www.latimes.com/california/story/2026-12-26/california-short-barreled-rifles-ban-lawsuit-challenge",
+     "title": "Epic 10 feet of snow could fall on California's Sierra as big storms pound state",
+     "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms",
      "source": "LA Times California",
-     "take": "Gun rights groups sued over California's short-barreled rifle ban \u2014 the latest test of how far the state's gun laws survive post-Bruen challenges."
+     "take": "Up to 10 feet of snow could fall on the Sierra as big storms pound the state \u2014 chain controls and closures are the story this week."
     },
     {
-     "title": "Should California lower the drinking and driving limit? A new bill aims to reduce DUIs",
-     "url": "https://www.latimes.com/politics/story/2026-12-26/should-california-lower-drinking-driving-limit",
+     "title": "L.A.'s new speed cameras start fining motorists",
+     "url": "https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists",
      "source": "LA Times California",
-     "take": "A new bill would lower California's DUI limit below 0.08 \u2014 supporters cite Utah's drop in fatal crashes; the hospitality industry is already pushing back."
+     "take": "L.A.'s new speed cameras are now fining motorists \u2014 the warning period is over."
+    },
+    {
+     "title": "San Clemente priest arrested on suspicion of attempting to meet a minor for sex",
+     "url": "https://www.latimes.com/california/story/2026-12-26/san-clemente-priest-arrested-on-suspicion-of-attempting-to-meet-minor-for-sex",
+     "source": "LA Times California",
+     "take": "A San Clemente priest has been arrested on suspicion of trying to meet a minor for sex."
+    },
+    {
+     "title": "Suspect in custody following fatal shooting in Orange County",
+     "url": "https://www.latimes.com/california/story/2026-12-26/suspect-in-custody-following-fatal-shooting-in-orange-county",
+     "source": "LA Times California",
+     "take": "A suspect is in custody after a fatal shooting in Orange County."
     }
    ]
   },
@@ -217,41 +258,17 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "Play This Episode",
-     "url": "https://podcasts.apple.com/us/podcast/play-this-episode/id1200361736?i=1000809603914&uo=4",
-     "source": "The Daily",
-     "take": "A year-end game show with the NYT games editors \u2014 Wyna Liu (Connections), Sam Ezersky (Spelling Bee) and Tracy Mumford play word games and a 'Who News?' quiz on 2026's big stories \u2022 Sam won the news round 4-3-2, but Wyna and Tracy finished tied and were named joint winners, splitting a misprinted baby-blue Daily hat \u2022 Best bits: Connections purple categories including words ending in actors named Tom, and a Bravo reality-TV bonus round"
-    },
-    {
-     "title": "Why trying an old goal may be the secret to success",
-     "url": "https://podcasts.apple.com/us/podcast/why-trying-an-old-goal-may-be-the-secret-to-success/id1222114325?i=1000809217895&uo=4",
-     "source": "Up First",
-     "take": "The answer: don't start from scratch \u2014 revive an old unfinished goal, since you already have a foundation and a goal that keeps coming to mind still matters \u2022 Diagnose why you quit and redesign the setup (don't train at 6 a.m. if you're a night person), hack the discomfort with simple fixes like goggles and a swim cap, and make it one concrete, measurable goal \u2022 Self-compassion beats the inner critic \u2014 Life Kit's Mariel Sagara retries swimming, host Aisha Roscoe commits to eating a plant once a day"
-    },
-    {
-     "title": "The Stock Market Winners and Losers of 2026",
-     "url": "https://www.wsj.com/podcasts/whats-news",
-     "source": "WSJ What's News",
-     "take": "The answer \u2014 S&P 500 winners: Moderna (up almost 700% on its cancer vaccine), SanDisk (+183%), Micron, Palo Alto Networks and Okta, the last four riding AI memory and cybersecurity demand \u2022 Losers: Intuit, Coinbase, FIS, Reddit and Fair Isaac (FICO), hit by AI-disruption fears, crypto and Clarity Act drama, guidance cuts, AI search eating Reddit's traffic, and pressure to diversify credit scores \u2022 Panel's 2027 calls: a possible Trump\u2013Warsh Fed falling-out, fiscal stress across major economies, and private equity kicking the can again on 2021-vintage companies"
-    },
-    {
-     "title": "The 10 Most Important AI Stories of 2026",
-     "url": "https://podcasts.apple.com/us/podcast/the-10-most-important-ai-stories-of-2026/id1680633614?i=1000809611240&uo=4",
-     "source": "The AI Daily Brief",
-     "take": "The ranked countdown, 1 to 10: (1) the Hugging Face breach by OpenAI agents, (2) the Pentagon vs. Anthropic and the Fable 5 shutdown, (3) OpenClaw and the rise of personal agents, (4) AI doing math, up to Riemann-hypothesis progress, (5) the Anthropic IPO after passing OpenAI in revenue, (6) data centers becoming a midterm election issue, (7) the Jensen Huang affairs and his resignation/reinstatement, (8) the SaaS apocalypse narrative, (9) the hyperscalers' comeback, (10) the NSA's post-quantum encryption warning \u2022 Honorable mentions: the 'Pacing the Frontier' employee letter, SpaceX's IPO and Cursor acquisition, and Anthropic's wet lab for AI drug discovery"
-    },
-    {
-     "title": "Cuban president vows not to surrender to US aggression",
-     "url": "https://podcasts.apple.com/us/podcast/cuban-president-vows-not-to-surrender-to-us-aggression/id135067274?i=1000809575637&uo=4",
+     "title": "The Global Story: The politics of time",
+     "url": "https://podcasts.apple.com/us/podcast/global-news-podcast/id135067274?uo=4",
      "source": "Global News Podcast",
-     "take": "Cuba's President D\u00edaz-Canel vowed not to surrender as about 20 US tanker aircraft repositioned to Florida and the US-backed seizure of a fuel ship tightened the oil blockade; analysts float a Venezuela-style limited raid, though Cuba's threat is judged minor \u2022 Israel killed Hezbollah's top military commander Bilal Abu Isha in a strike south of Beirut, and Hezbollah supporters blockaded Beirut airport in response \u2022 Also: violent anti-government protests in Israel, and South Korea's traditional restaurants closing \u2014 6,000 last year \u2014 as labour-heavy cooking stops paying"
+     "take": "Daylight saving began as Benjamin Franklin's candle-saving joke, became William Willett's rejected crusade, and was first adopted by Germany in 1916 to save wartime fuel \u2014 Britain followed a month later \u2022 The U.S. tried year-round daylight time in the 1973 oil embargo and repealed it after one year of kids going to school in the dark; guest David Prerau argues the current twice-a-year system beats both permanent options \u2022 Elsewhere: Russia's 2011 permanent daylight time was scrapped in 2014, Brazil abolished clock changes in 2019, and China keeps one time zone across five natural ones for national unity \u2022 The Sunshine Protection Act to make U.S. daylight time permanent keeps returning in Congress, with support from Trump and Marco Rubio"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-27T09:01:31.758967-08:00",
+  "fetched_at": "2026-12-27T13:02:41.171593-08:00",
   "dates": [
    "2025-12-26",
    "2025-12-29",

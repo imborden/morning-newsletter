@@ -1,45 +1,45 @@
 {
  "date": "2026-12-26",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:05 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:14 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
-     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
      "source": "TechCrunch",
-     "take": "Push back hard enough and AI chatbots drop their safe medical advice, a new study finds \u2014 a warning for anyone treating them like a doctor."
+     "take": "North Korea's hackers are reportedly pairing AI with social engineering \u2014 and the run-up included a $6.3 billion hack that forced Binance to pause withdrawals."
     },
     {
-     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+     "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+     "source": "Wired",
+     "take": "Gemini's custom Gems are becoming shareable Skills, and Google is making them free even without a paid plan."
+    },
+    {
+     "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+     "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+     "source": "Wired",
+     "take": "Five years after the Haugen whistleblowing, platforms are finally being forced into wholesale changes to protect kids \u2014 Wired frames it as the industry's Big Tobacco reckoning."
+    },
+    {
+     "title": "Western public opinion towards AI defined by distrust, survey finds",
+     "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
      "source": "Guardian US",
-     "take": "The adoption gap is the story: AI demos dazzle, but everyday use still lags far behind the hype and the spending."
+     "take": "A transatlantic poll finds Western Europeans and Americans overwhelmingly sceptical of AI and demanding regulation \u2014 adoption is running ahead of trust."
     },
     {
-     "title": "A look back at the European unicorns of 2026",
-     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-     "source": "TechCrunch",
-     "take": "Europe minted a fresh crop of billion-dollar startups in 2026 \u2014 TechCrunch rounds up the new unicorns and where they clustered."
-    },
-    {
-     "title": "2026 was the year AI pace-quitting became a thing",
-     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-     "source": "TechCrunch",
-     "take": "2026 was the year workers started 'pace-quitting' with AI \u2014 using the tools to slow down, not speed up, as burnout met automation."
-    },
-    {
-     "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-     "source": "TechCrunch",
-     "take": "From farm tech to clean energy, these 18 Disrupt Startup Battlefield picks show where climate and food innovation money is heading."
+     "title": "Faith leaders warn AI personhood would harm society",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+     "source": "NPR News",
+     "take": "Faith leaders across the political spectrum signed an open letter warning that giving AI legal personhood would harm society, saying human identity is at stake."
     },
     {
      "title": "You\u2019ll Need to Update Your Phone More Often Now",
      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
      "source": "Wired",
-     "take": "Software support windows are shrinking the useful life of phones \u2014 expect update prompts, and replacement cycles, to come faster."
+     "take": "AI is speeding up how fast software flaws are found, so Apple and Google are changing how phone updates work \u2014 expect more of them, and more annoyance."
     }
    ]
   },
@@ -47,34 +47,40 @@
    "name": "Marketing & creative industry",
    "stories": [
     {
+     "title": "Adobe spent the year upsetting creatives... but finally I think they've got it right",
+     "url": "https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right",
+     "source": "Creative Bloq",
+     "take": "After a year of cramming AI into everything, Adobe shipped a feature creatives actually wanted \u2014 a rare year-end win with its core audience."
+    },
+    {
      "title": "It\u2019s a tough time for influencers",
      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
      "source": "TechCrunch",
-     "take": "The creator middle class is getting squeezed \u2014 brand deals are scarcer and platforms pay less, even as influencer marketing keeps growing at the top."
+     "take": "The money is drying up for most influencers \u2014 a sharp downturn in financial prospects is reshaping the creator economy."
     },
     {
      "title": "7 times human creativity beat AI in 2026",
      "url": "https://www.creativebloq.com/news/7-times-human-creativity-beat-ai-in-2026",
      "source": "Creative Bloq",
-     "take": "Seven moments in 2026 when human-made work clearly beat the AI version \u2014 a useful counterweight for creative teams."
-    },
-    {
-     "title": "If this is the iPhone 20 design, Apple can count me in",
-     "url": "https://www.creativebloq.com/news/if-this-is-the-iphone-20-design-apple-can-count-me-in",
-     "source": "Creative Bloq",
-     "take": "A rumored iPhone 20 design is winning over skeptics early \u2014 bold enough, apparently, to convert even the cautious."
+     "take": "In a year of AI slop, painstaking traditional craft stood out \u2014 seven cases where human-made work clearly beat the machines."
     },
     {
      "title": "2027 could be the year digital artists take back control",
      "url": "https://www.creativebloq.com/features/2027-could-be-the-year-digital-artists-take-back-control",
      "source": "Creative Bloq",
-     "take": "2027 could be the year digital artists claw back control from platforms and AI pipelines, from tooling to rights."
+     "take": "The case for 2027: digital artists stop chasing the latest tech and reclaim experimentation, happy accidents, and making work their own."
     },
     {
      "title": "The best movie posters of 2026",
      "url": "https://www.creativebloq.com/features/the-best-movie-posters-of-2026",
      "source": "Creative Bloq",
-     "take": "The year's best movie posters prove print craft still cuts through \u2014 strong concepts, not just star faces and orange-blue gradients."
+     "take": "From strange romance to unintentional horror, the posters nobody could forget this year \u2014 a good year-end browse for poster nerds."
+    },
+    {
+     "title": "Prediction Markets Are Ruining Reality TV",
+     "url": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/",
+     "source": "Wired",
+     "take": "Competition shows are now prediction markets too \u2014 when spoiled insiders cash in, everyone else loses, and even Jeff Probst is pissed."
     }
    ]
   },
@@ -82,46 +88,46 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-     "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+     "title": "Pistons' Collins exits with ankle injury, adding to team's injury woes",
+     "url": "https://www.espn.com/nba/story/_/id/50888189/pistons-john-collins-exits-adding-team-injury-woes",
+     "source": "ESPN NBA",
+     "take": "Already missing Cade Cunningham and Jalen Duren, Detroit lost John Collins to a left ankle injury in the opening minute against Chicago on Saturday."
+    },
+    {
+     "title": "Sources: DeRozan, Nuggets exploring split amid frustration over his role",
+     "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
+     "source": "ESPN NBA",
+     "take": "DeMar DeRozan is frustrated by his shrinking role and isn't expected to rejoin Denver soon while a trade or release is explored."
+    },
+    {
+     "title": "KAT 'surprised' by timing of Knicks' extension, happy to stay with 'brother' Brunson",
+     "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+     "source": "ESPN NBA",
+     "take": "Towns called the timing of his four-year, $220 million extension a surprise after New York halted talks in October \u2014 but says he's happy to stay alongside Brunson."
+    },
+    {
+     "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Joki\u0107 posts triple-double",
+     "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
      "source": "CBS Sports NBA",
-     "take": "KAT is staying in New York: a four-year, $220 million extension locks him in alongside Brunson \u2014 expensive, but the Knicks chose continuity over flexibility."
+     "take": "Christmas settled: LeBron won his LA return, Joki\u0107 posted a triple-double, and the five-game slate sorted the contenders from the pretenders."
     },
     {
-     "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-     "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+     "title": "LeBron gets mixed reception but reflects fondly on time in L.A.",
+     "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
      "source": "ESPN NBA",
-     "take": "Bronny guarded LeBron \u2014 and got the better of him \u2014 in the NBA's first father-son duel, a Christmas moment that lived up to the billing."
+     "take": "Back in LA as a Sixer, LeBron got a mixed reception and reflected fondly on his Lakers years after the first father-son duel with Bronny."
     },
     {
-     "title": "Wemby battles through physical Knicks with 41, silences MSG in clutch",
-     "url": "https://www.espn.com/nba/story/_/id/50880361/wemby-battles-physical-knicks-defense-clutch-win",
-     "source": "ESPN NBA",
-     "take": "Wembanyama put up 41 against a physical Knicks defense and closed it out at MSG, silencing the Garden in the clutch."
-    },
-    {
-     "title": "Celtics run regular-season win streak to 11 with blowout victory over Heat",
-     "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-     "source": "ESPN NBA",
-     "take": "Boston's streak hits 11 with a blowout of Miami \u2014 the Celtics look like the East's clear standard again."
-    },
-    {
-     "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
-     "url": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
-     "source": "CBS Sports NBA",
-     "take": "The NFL owns Christmas now, and the NBA can't simply take it back \u2014 CBS lays out three ways Adam Silver could still fight for the day."
-    },
-    {
-     "title": "Inside one of the fastest Achilles recoveries in NBA history",
-     "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-     "source": "ESPN NBA",
-     "take": "Inside Donte DiVincenzo's comeback \u2014 one of the fastest Achilles recoveries in NBA history, and what it says about modern rehab."
-    },
-    {
-     "title": "Trent makes Blazers debut after being released by Bucks",
+     "title": "Travel-weary Trent held scoreless in Blazers debut after being released by Bucks",
      "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
      "source": "ESPN NBA",
-     "take": "Gary Trent Jr. landed in Portland fast, debuting for the Blazers right after Milwaukee released him in the cap-circumvention fallout."
+     "take": "Gary Trent Jr. went scoreless in his Portland debut Saturday, days after Milwaukee released him in the fallout from the cap-circumvention penalties."
+    },
+    {
+     "title": "\ud83d\udcc8 Power Rankings: The holiday wish list for each of the 30 teams",
+     "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+     "source": "ESPN NBA",
+     "take": "Every team's holiday wish list, ranked \u2014 a tidy snapshot of where all 30 stand heading into the new year."
     }
    ]
   },
@@ -129,46 +135,46 @@
    "name": "National news",
    "stories": [
     {
+     "title": "Ukraine war briefing: Zelenskyy warns Russia planning \u2018massive\u2019 attacks before next ceasefire",
+     "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks",
+     "source": "Guardian US",
+     "take": "Zelenskyy warned Russia is planning 'massive' attacks before the next ceasefire, urging vigilance after strikes on Kyiv that he says used some North Korean missiles."
+    },
+    {
+     "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+     "source": "Guardian US",
+     "take": "Lawmakers from both parties warned that a US attack on Cuba without congressional approval would be illegal, after Trump hinted on Christmas Eve that action could be imminent."
+    },
+    {
      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
      "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
      "source": "Guardian US",
-     "take": "Democrats are pressing the Justice Department to release more Epstein documents, keeping the fight over disclosure alive into the new year."
+     "take": "Democrats are pressing the Justice Department to release more Epstein files, with Rep. Garcia accusing the administration of an illegal White House cover-up."
     },
     {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-     "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-     "source": "PBS NewsHour",
-     "take": "Kyiv was hit with missiles hours after the Christmas truce ended, killing at least one \u2014 the ceasefire collapsed almost as soon as it expired."
-    },
-    {
-     "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-     "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-     "source": "PBS NewsHour",
-     "take": "A second deadly stampede at a Christmas food distribution in Nigeria killed 20 women, the latest tragedy around holiday aid events."
-    },
-    {
-     "title": "Storms pause as skies reload for early week impact on East and West coasts",
-     "url": "https://www.pbs.org/newshour/nation/storms-pause-as-skies-reload-for-early-week-impact-on-east-and-west-coasts",
-     "source": "PBS NewsHour",
-     "take": "A brief pause in the storms, but forecasters say both coasts reload early next week \u2014 travel and New Year's plans are in the path."
-    },
-    {
-     "title": "Why your electric bills have gone up so much in recent years",
-     "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
-     "source": "PBS NewsHour",
-     "take": "Why electric bills have climbed so fast: demand, grid costs and fuel prices are all pushing household power prices up at once."
-    },
-    {
-     "title": "The Murdoch primary: mogul\u2019s attacks threaten Vance bid to succeed Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+     "title": "Three people die in ICE custody in December, marking grim record",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
      "source": "Guardian US",
-     "take": "Rupert Murdoch's outlets are turning on JD Vance \u2014 a 'Murdoch primary' that could complicate the vice president's path to succeeding Trump."
+     "take": "Three deaths in four days in December bring ICE custody deaths to 33 in 2026 \u2014 the deadliest year on record for US immigration detention."
     },
     {
-     "title": "Ahead of 2028, Vance navigates the VP trap",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+     "title": "Three children are among four killed in stabbing at apartment in Florida",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
+     "source": "Guardian US",
+     "take": "Police say a man fatally stabbed a woman and three children in a Florida apartment Saturday morning, then attempted to kill himself before calling 911."
+    },
+    {
+     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
      "source": "NPR News",
-     "take": "Ahead of 2028, Vance is trying to escape the classic VP trap: stay loyal to Trump without owning every problem of the administration."
+     "take": "A nor'easter is set to complicate the post-Christmas trip home for millions, arriving days after storms brought heavy rain and blizzard-like conditions."
+    },
+    {
+     "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+     "source": "Guardian US",
+     "take": "Millions gathered Saturday to open the 60th anniversary Kwanzaa, with more Americans publicly honoring the week-long Pan-African celebration."
     }
    ]
   },
@@ -176,58 +182,47 @@
    "name": "California news",
    "stories": [
     {
-     "title": "Hit-and-run Westlake crash sends 3 to hospital; another pedestrian killed on Christmas",
-     "url": "https://www.latimes.com/california/story/2026-12-26/westlake-hit-and-run-crash",
+     "title": "Epic 10 feet of snow could fall on California's Sierra as big storms pound state",
+     "url": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms",
      "source": "LA Times California",
-     "take": "A hit-and-run in Westlake sent three people to the hospital, and another pedestrian was killed on Christmas \u2014 a grim holiday stretch on LA streets."
+     "take": "Powerful winter storms are pounding California \u2014 up to 10 feet of snow possible in the Sierra, with flood risk for the coast and valleys."
     },
     {
-     "title": "Rain on the Rose Parade is likely again, with major storm expected next week",
-     "url": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week",
+     "title": "L.A.'s new speed cameras start fining motorists",
+     "url": "https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists",
      "source": "LA Times California",
-     "take": "A major storm next week makes rain on the Rose Parade likely for the second straight year, with the heaviest rain around New Year's."
+     "take": "The first 26 speed cameras across Los Angeles started issuing fines Saturday after the 60-day warning period expired."
+    },
+    {
+     "title": "Suspect in custody following fatal shooting in Orange County",
+     "url": "https://www.latimes.com/california/story/2026-12-26/suspect-in-custody-following-fatal-shooting-in-orange-county",
+     "source": "LA Times California",
+     "take": "One person was killed and a suspect arrested after a Friday night shooting in Westminster."
+    },
+    {
+     "title": "Gun rights groups file lawsuit challenging California ban on short-barreled rifles",
+     "url": "https://www.latimes.com/california/story/2026-12-26/california-short-barreled-rifles-ban-lawsuit-challenge",
+     "source": "LA Times California",
+     "take": "Gun rights groups sued in federal court to overturn California's short-barreled rifle ban, citing recent Supreme Court rulings; gun control groups call the weapons dangerous."
     },
     {
      "title": "Should California lower the drinking and driving limit? A new bill aims to reduce DUIs",
      "url": "https://www.latimes.com/politics/story/2026-12-26/should-california-lower-drinking-driving-limit",
      "source": "LA Times California",
-     "take": "California may lower its DUI limit \u2014 a new bill aims to cut alcohol-related deaths by moving the legal threshold down."
+     "take": "A new bill would drop California's legal blood-alcohol limit from 0.08% to 0.05%, with Sen. Menjivar citing DUI deaths in her Valley district."
     },
     {
-     "title": "Suspects allegedly smashed van through store windows, grabbed $2.2 million in merchandise",
-     "url": "https://www.latimes.com/california/story/2026-12-25/burglars-smashed-van-through-store-windows-grabbed-merchandise",
+     "title": "Rain on the Rose Parade is likely again, with major storm expected next week",
+     "url": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week",
      "source": "LA Times California",
-     "take": "Burglars allegedly rammed a van through store windows and grabbed $2.2 million in merchandise in a smash-and-grab spree."
-    },
-    {
-     "title": "Landslide shuts down Pacific Coast Highway near Malibu",
-     "url": "https://www.latimes.com/california/story/2026-12-25/landslide-shuts-down-pacific-coast-highway-near-malibu",
-     "source": "LA Times California",
-     "take": "A landslide shut down PCH near Malibu, adding a road closure to the holiday storm cleanup list."
-    },
-    {
-     "title": "The Bald Eagle Bachelor: Shadow spotted spending time with two female birds",
-     "url": "https://www.latimes.com/environment/story/2026-12-26/bald-eagle-shadow-may-be-ready-for-mate-two-females-are-considering-it",
-     "source": "LA Times California",
-     "take": "Big Bear's famous bald eagle Shadow is courting two females at once \u2014 the valley's favorite bachelor may finally settle down."
-    }
-   ]
-  },
-  {
-   "name": "\ud83c\udf99\ufe0f Podcasts",
-   "stories": [
-    {
-     "title": "Storm next week, Speed camera tickets, Girl Scout dog cookies \u2014 Saturday Edition",
-     "url": "https://podcasts.apple.com/us/podcast/the-la-report/id1508035189?uo=4",
-     "source": "The LA Report",
-     "take": "A major storm hits SoCal next week \u2014 3 to 6 inches of rain for most areas, 6 to 10 in the mountains, with the brunt on New Year's Eve and Day and a rainy Rose Parade for the second straight year \u2022 LA's first 26 speed cameras start issuing real tickets as the warning period ends: 11+ mph over the limit costs $50 to $500 \u2022 Girl Scouts add Patch Pals dog treats \u2014 blueberry, human-consumable but made for dogs, sold online only starting January 12"
+     "take": "Rain looks likely for the Rose Parade again, with 3 to 6 inches expected at lower elevations and 6 to 12 in the mountains next week."
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-26T13:01:03.846906-08:00",
+  "fetched_at": "2026-12-26T20:14:57.155459-08:00",
   "dates": [
    "2025-12-26",
    "2025-12-29",

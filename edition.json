@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:05 PM PT",
+ "updated_label": "AFTERNOON UPDATE \u00b7 1:20 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
@@ -322,13 +322,37 @@
      "url": "https://podcasts.apple.com/us/podcast/different-continents-same-problems/id1057255460?i=1000808732259&uo=4",
      "source": "NPR Politics Podcast",
      "take": "The answer: yes \u2014 the center is fragmenting in Germany and France like in the U.S., driven by economics and governments not delivering; Le Pen polls ~32% in France, M\u00e9lenchon ~18%, and centrist David Lisnard is the only candidate polled to beat Le Pen in a runoff \u2022 Germany's AfD just won Saxony-Anhalt, the first far-right state win since the Nazi era, while both mainstream parties poll at historic lows \u2022 A Le Pen win would pull France from NATO's top command and stop Ukraine funding \u2014 'dilute, disrupt, and decouple' the EU \u2022 The counterweight: far-right governments that fail get voted out, as Orb\u00e1n was in Hungary"
+    },
+    {
+     "title": "Trump Defends Cuba Attack, Says Drones Posed Threat to US",
+     "url": "https://podcasts.apple.com/us/podcast/trump-defends-cuba-attack-says-drones-posed-threat-to-us/id326301337?i=1000809817206&uo=4",
+     "source": "Bloomberg Intelligence",
+     "take": "Bloomberg's defense analysts stress-test the strike rationale: the ~300 one-way drones hit at Havana could reach Key West in under 11 minutes at jet speeds, but Cuba's air defenses are 1950s\u201370s vintage and the real escalation risk is Russia and China \u2022 Cuba severed diplomatic ties (restored only in 2015), and Schumer says the Gang of Eight was never consulted \u2014 'this is a lie' \u2022 Former Deputy DNI Karen Gibson: the two U.S. goals are ending Cuba as a Russia/China/Iran intel platform and, slowly, ending Communist Party rule \u2022 Markets: NFJ's John Maury likes the 2027 setup, sees value's rotation persisting, and calls more Fed hikes 'chemotherapy for the economy'"
+    },
+    {
+     "title": "Debating 2027 AI Predictions with Kevin Roose",
+     "url": "https://podcasts.apple.com/us/podcast/debating-2027-ai-predictions-with-kevin-roose/id1680633614?i=1000809781737&uo=4",
+     "source": "The AI Daily Brief",
+     "take": "Both pick Anthropic as the best model by end of 2027 \u2014 ChatGPT's ~1.2B users are the 'consumer curse,' a distraction Anthropic doesn't have \u2022 The home-robot split: Roose signed up for a humanoid cleaning pilot and sees capable home robots in 2027; the host bets none in homes for 10 years, maybe ever \u2022 Personal agents get less useful in 2027 as Amazon, Google, and Apple wall off agent access; OpenAI's Ive device flops; no AI bubble burst \u2022 End-2027 top-3 market caps: Roose says Google, Amazon, Nvidia \u2014 the host says Anthropic, Nvidia, Amazon"
+    },
+    {
+     "title": "I Can\u2019t Believe It\u2019s Not Animal Cruelty!",
+     "url": "https://podcasts.apple.com/us/podcast/i-cant-believe-its-not-animal-cruelty/id1346207297?i=1000809827457&uo=4",
+     "source": "Today, Explained",
+     "take": "A California lawsuit targets dairy calf crates of ~13 square feet \u2014 'the size of a coffin' \u2014 under Penal Code \u00a7597t, which requires an 'adequate exercise area' but has never been enforced against a factory farm \u2022 The same law upheld convictions this year for keeping German shepherds in ~50 sq ft each \u2022 The industry says isolation protects calves from infection; welfare experts increasingly disagree \u2022 Second half: 'agricultural exceptionalism' \u2014 New Deal labor carve-outs and lax environmental enforcement (Iowa's cancer rates, nitrate runoff) still shield big agriculture"
+    },
+    {
+     "title": "Miles Davis, Ramones, Paul Simon\u2019s big anniversaries in 2026",
+     "url": "https://podcasts.apple.com/us/podcast/miles-davis-ramones-paul-simons-big-anniversaries-in-2026/id807752117?i=1000809834645&uo=4",
+     "source": "Press Play with Madeleine Brand",
+     "take": "Three anniversaries: Miles Davis's centenary, 50 years of the Ramones' debut, 40 years of Graceland \u2014 and 'Al' is Pierre Boulez, who mispronounced Paul Simon's name through a whole dinner party \u2022 Miles's nephew Vince Wilburn Jr.: the five-year hiatus ended with Miles critiquing Vince's Chicago band by phone for weeks, then flying them to New York to make The Man with the Horn \u2022 Producer Craig Leon made the Ramones' debut for ~$6,000 after realizing an album cost the same as two singles; they wanted hits and never called themselves punk \u2022 Kahn: Simon did his diligence on the apartheid boycott \u2014 consulted Belafonte and Quincy Jones, and the Johannesburg musicians invited him"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-28T13:05:52.823317-08:00",
+  "fetched_at": "2026-12-28T13:21:07.837173-08:00",
   "dates": [
    "2025-12-29",
    "2025-12-30",
@@ -918,7 +942,8 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM"
+      "12:55 PM",
+      "1:00 PM"
      ],
      "c": [
       363.2,
@@ -998,6 +1023,7 @@
       363.81,
       363.68,
       363.59,
+      364.05,
       363.99
      ]
     },
@@ -1422,7 +1448,7 @@
       738.3,
       738.03,
       737.85,
-      738.72,
+      738.65,
       738.64
      ]
     },

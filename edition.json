@@ -1,51 +1,57 @@
 {
- "date": "2026-12-29",
- "updated_label": "EVENING UPDATE \u00b7 8:26 PM PT",
+ "date": "2026-12-30",
+ "updated_label": "MORNING EDITION \u00b7 9:01 AM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
+     "title": "Geothermal promises to start reshaping the grid in 2027",
+     "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+     "source": "TechCrunch",
+     "take": "After a breakthrough year, geothermal is positioned to start changing the grid in 2027 \u2014 not just a niche clean-energy story anymore."
+    },
+    {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
      "source": "TechCrunch",
-     "take": "Alexandr Wang's private candor about Meta's AI position doesn't match the public pitch \u2014 a leak that lands at the worst moment for the company's AI narrative."
+     "take": "Meta's public AI optimism contrasts with a blunter private assessment from its chief AI officer \u2014 worth reading for the gap between pitch and plan."
     },
     {
-     "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
-     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-     "source": "Guardian US",
-     "take": "Hackers got code tied to Gemini 4 Hydrogen and 4 Carbon through an employee credential over Christmas \u2014 model IP is now a top-tier target."
-    },
-    {
-     "title": "Top AI leaders are set to testify before Congress as security fears grow",
-     "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow",
-     "source": "PBS NewsHour",
-     "take": "The leading AI CEOs head to a Democratic-led congressional panel in February \u2014 the Gemini code theft gives the hearing fresh ammunition."
-    },
-    {
-     "title": "Big tech backlash, and even more datacenters: predictions for 2027",
-     "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
-     "source": "Guardian US",
-     "take": "The 2027 outlook: Congress moves to rein in the tech giants, AI adoption keeps spreading anyway, and OpenAI goes public."
-    },
-    {
-     "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-     "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-     "source": "Guardian US",
-     "take": "A simple AI read of routine low-radiation CT calcium scans flags hidden heart inflammation early \u2014 researchers call it a potential game-changer."
-    },
-    {
-     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
      "source": "TechCrunch",
-     "take": "He Xiaopeng expects XPeng's humanoid robot business to out-earn its cars within three to four years \u2014 the EV maker's real bet is legs, not wheels."
+     "take": "Inference gets cheaper for users while building frontier models gets more expensive \u2014 the economics split that will shape who wins in AI."
     },
     {
-     "title": "The Worst Hacks of 2026",
-     "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "title": "Google says hacker stole Gemini 4 AI code in Christmas intrusion",
+     "url": "https://www.pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion",
+     "source": "PBS NewsHour",
+     "take": "Google says a hacker stole Gemini 4 code in a Christmas intrusion \u2014 a major security breach at the heart of its AI push."
+    },
+    {
+     "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+     "source": "Ars Technica",
+     "take": "Courts kept rejecting prediction markets' 'not gambling' argument in 2026 \u2014 the legal fight now defines how far they can grow."
+    },
+    {
+     "title": "Customers paid the price for smart gadget companies\u2019 growing pains in 2026",
+     "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+     "source": "Ars Technica",
+     "take": "When smart-home startups stumbled in 2026, customers were left with broken gadgets and dead services \u2014 a cautionary tale for connected devices."
+    },
+    {
+     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
      "source": "Wired",
-     "take": "Secret AI agent breaches, attacks on US water utilities, even the fridges \u2014 Wired's year-end rundown of the breaches that mattered."
+     "take": "AI agents browsing and acting for users create new privacy leaks that old tracking defenses were not built to stop."
+    },
+    {
+     "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+     "source": "Guardian US",
+     "take": "Congress is calling Musk, Zuckerberg, Altman and Amodei to testify on AI \u2014 a rare joint hearing with the industry's top leaders."
     }
    ]
   },
@@ -53,52 +59,52 @@
    "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "13 Execs on How AI Will Change TV in 2027",
-     "url": "https://www.adweek.com/convergent-tv/how-experts-see-ai-reshaping-the-tv-industry-in-2027/",
+     "title": "How Creators Became the Media Business in 2026",
+     "url": "https://www.adweek.com/media/creators-became-media-business-adweek-coverage-2026/",
      "source": "Adweek",
-     "take": "Thirteen TV execs see AI bringing efficiency and some viewer-friendly gains in 2027 \u2014 with plenty of doubt about how far it should go."
+     "take": "Creators did not just join the media business in 2026 \u2014 in many categories they became it, with brands and studios following their audiences."
     },
     {
-     "title": "With tech as an equalizer, how will independent agencies compete with holdcos in 2027?",
-     "url": "https://digiday.com/media-buying/with-tech-as-an-equalizer-how-do-independent-agencies-compete-with-holdcos-today/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "title": "The Biggest Moments in Creator Marketing in 2026, Month by Month",
+     "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/",
+     "source": "Adweek",
+     "take": "A month-by-month map of creator marketing's biggest deals and shifts in 2026 \u2014 useful context for where brand budgets move next."
+    },
+    {
+     "title": "6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More",
+     "url": "https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/",
+     "source": "Adweek",
+     "take": "Consolidation, sports rights and Netflix's struggles reshaped TV in 2026 \u2014 the six trends that set up 2027's fights."
+    },
+    {
+     "title": "OpenAI and Google\u2019s AI visibility tools cloud GEO cottage industry\u2019s future",
+     "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Cheap tech levels the tools, so indies can punch at holdco weight \u2014 the risk is they end up undercutting each other instead."
+     "take": "OpenAI and Google rolling AI-visibility tools into their own stacks threatens the cottage industry built to help brands show up in AI answers."
     },
     {
-     "title": "Blackletter, bespoke and built by hand: typography trends for 2027",
-     "url": "https://www.creativebloq.com/features/blackletter-bespoke-and-built-by-hand-typography-trends-for-2027",
-     "source": "Creative Bloq",
-     "take": "Type in 2027 goes handmade: blackletter, bespoke letterforms and visibly human craft as the counterweight to AI-polished design."
+     "title": "In 2027, the creator economy will redraw lines around AI",
+     "url": "https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+     "source": "Digiday",
+     "take": "The creator economy's next line-drawing is over AI \u2014 who discloses it, who owns it, and who gets paid when it is used."
     },
     {
-     "title": "2027 could be a huge year for video game art \u2013 here are 10 games I'm watching",
-     "url": "https://www.creativebloq.com/features/2027-could-be-a-huge-year-for-video-game-art-here-are-10-games-im-watching",
+     "title": "The best print advert of 2026 saw Ikea subvert its own design formula",
+     "url": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
      "source": "Creative Bloq",
-     "take": "Fable, Tomb Raider, Resident Evil and The Duskbloods headline a year where art direction and world-building are the selling point."
+     "take": "Ikea won best print ad of 2026 by subverting its own familiar design formula \u2014 a clean lesson in breaking your own template on purpose."
     },
     {
-     "title": "This free font is based on 50,000 people's handwriting",
-     "url": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
+     "title": "The best rebrand of 2026 was a beautiful \"reminder to touch grass\"",
+     "url": "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass",
      "source": "Creative Bloq",
-     "take": "Community Sans averages 50,000 people's handwriting into one free typeface \u2014 and you can vote on which letterforms make the cut."
+     "take": "The year's best rebrand succeeded by urging people offline \u2014 a reminder that restraint and nature can cut through digital noise."
     },
     {
      "title": "Sweetgreen steps up customization with celeb-backed marketing",
      "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
      "source": "Marketing Dive",
-     "take": "Tie-ups with Tinashe and Law Roach push Sweetgreen's customization story at younger audiences, per CCO Zipporah Allen."
-    },
-    {
-     "title": "Keep the Messy Middle Human ft. Ollie\u2019s Allison Stadd",
-     "url": "https://www.adweek.com/brand-marketing/keep-the-messy-middle-human-ft-ollies-allison-stadd/",
-     "source": "Adweek",
-     "take": "Ollie's Allison Stadd's rule for AI in brand work: AI should learn your brand before your brand learns AI."
-    },
-    {
-     "title": "5 controversial movie posters that went viral in 2026",
-     "url": "https://www.creativebloq.com/features/5-controversial-movie-posters-that-went-viral-in-2026",
-     "source": "Creative Bloq",
-     "take": "From hand-drawn delights to wonky Photoshop, five posters that got the internet talking this year \u2014 not always for the right reasons."
+     "take": "Sweetgreen is leaning into customization with celebrity-backed marketing \u2014 personalization as both product and campaign."
     }
    ]
   },
@@ -109,55 +115,43 @@
      "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
      "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
      "source": "ESPN NBA",
-     "take": "It's done: Anthony Davis is a Warrior and Draymond Green heads to Washington \u2014 Golden State's all-in move around what's left of Steph Curry's prime."
+     "take": "Blockbuster: Anthony Davis heads to the Warriors and Draymond Green to the Wizards in a four-player deal that gives Steph Curry one more title shot."
     },
     {
-     "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
-     "source": "CBS Sports NBA",
-     "take": "The return \u2014 Green, Porzi\u0146\u0123is, Moses Moody and an unprotected 2032 first \u2014 tells you both teams' timelines in one line."
-    },
-    {
-     "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
-     "source": "Guardian US",
-     "take": "Trading Draymond is the clearest sign yet Golden State will squeeze everything out of Curry's remaining prime \u2014 if Davis stays healthy."
-    },
-    {
-     "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
-     "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
-     "source": "CBS Sports NBA",
-     "take": "Don't buy the Washington jersey yet \u2014 Green's stay in the capital looks short, with another move the likelier outcome."
-    },
-    {
-     "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
-     "source": "CBS Sports NBA",
-     "take": "Boston's Brown gamble keeps paying off, Cooper Flagg has Dallas roaring into the top five, and Miami is cooling fast."
-    },
-    {
-     "title": "Blazers' Lillard to play after missing 14 games due to calf, blood clot concern",
-     "url": "https://www.espn.com/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play",
+     "title": "Doncic returns in style with NBA-leading 11th 40-point game as Lakers roll",
+     "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
      "source": "ESPN NBA",
-     "take": "Damian Lillard returns Tuesday against the Nets after 14 games out \u2014 the calf issue that raised blood-clot concerns has cleared."
+     "take": "Luka Doncic returned with his NBA-leading 11th 40-point game as the Lakers rolled \u2014 no rust after time out."
+    },
+    {
+     "title": "Flagg injures arm, then uses it to cap 39-point triple-double in Mavs' win",
+     "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
+     "source": "ESPN NBA",
+     "take": "Cooper Flagg hurt his arm, then finished a 39-point triple-double with it to cap the Mavericks' win \u2014 a statement game."
+    },
+    {
+     "title": "Lillard returns with 24 points in 26 minutes as Blazers beat Nets",
+     "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
+     "source": "ESPN NBA",
+     "take": "Damian Lillard returned with 24 points in 26 minutes as Portland beat Brooklyn \u2014 efficient and immediately central again."
     },
     {
      "title": "World leaders: Wembanyama, Antetokounmpo top early vote for NBA All-Star Game",
      "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote",
      "source": "ESPN NBA",
-     "take": "Wemby leads the West and Giannis the East in the first All-Star returns \u2014 LeBron is fighting just to start for a 22nd time."
+     "take": "Victor Wembanyama and Giannis Antetokounmpo lead the first round of All-Star fan voting for the 2027 game."
     },
     {
-     "title": "Feds: Ex-NBA player Jones sought to replace Billups as 'face' of poker scheme",
-     "url": "https://www.espn.com/nba/story/_/id/50914629/prosecutors-damon-jones-sought-chauncey-billups-role-poker-scheme",
-     "source": "ESPN NBA",
-     "take": "Prosecutors say Damon Jones offered to replace Chauncey Billups as the celebrity lure for rigged poker games, per a federal sentencing memo."
+     "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
+     "source": "CBS Sports NBA",
+     "take": "Boston keeps looking smart for the Jaylen Brown trade in the latest power rankings as the Celtics stay near the top entering 2027."
     },
     {
-     "title": "Nuggets release veteran DeRozan amid reduced role",
-     "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
+     "title": "The biggest lesson from the Bucks' salary cap scandal",
+     "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
      "source": "ESPN NBA",
-     "take": "Denver grants DeMar DeRozan his release less than halfway through his lone season there \u2014 a veteran scorer is suddenly on the market."
+     "take": "Milwaukee's salary-cap scandal \u2014 lost picks, a $15M fine and a suspended GM \u2014 is the cautionary lesson for every front office."
     }
    ]
   },
@@ -165,28 +159,40 @@
    "name": "MLB",
    "stories": [
     {
+     "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
+     "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+     "source": "ESPN MLB",
+     "take": "Rob Manfred told Congress MLB has lost money for seven straight years \u2014 a claim that will frame the labor and media fights ahead."
+    },
+    {
+     "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
+     "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
+     "source": "ESPN MLB",
+     "take": "MLB and the union wrapped 2026 lockout talks still stuck on details \u2014 no breakthrough, and the clock keeps running."
+    },
+    {
+     "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
+     "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
+     "source": "ESPN MLB",
+     "take": "MLB is ending Pride Night uniforms, citing controversy \u2014 a notable shift in how the league handles team celebrations."
+    },
+    {
+     "title": "Ranking nine players who would have been free agents this offseason: Jes\u00fas Luzardo, Garrett Crochet and more",
+     "url": "https://www.cbssports.com/mlb/news/mlb-free-agency-extensions-luzardo-crochet-kirk/",
+     "source": "CBS Sports MLB",
+     "take": "Ranking the nine stars who would have been free agents this winter, led by Jes\u00fas Luzardo and Garrett Crochet, shows how much talent stayed put."
+    },
+    {
      "title": "Three MLB relievers expected to convert to starters in 2027, plus one wild card: Inside the experiments",
      "url": "https://www.cbssports.com/mlb/news/mlb-relievers-to-starters-conversion-2027-didier-fuentes-luis-medina-grant-taylor-mason-miller/",
      "source": "CBS Sports MLB",
-     "take": "Didier Fuentes, Luis Medina and Grant Taylor get stretched out as starters in 2027, with Mason Miller the wild card \u2014 and the lockout freeze makes every conversion trickier."
+     "take": "Three relievers are trying the hard conversion to starter in 2027, plus one wild card \u2014 inside experiments that could reshape rotations."
     },
     {
-     "title": "The number that will decide 2027 for all 15 National League teams",
-     "url": "https://www.espn.com/mlb/story/_/id/50868014/national-league-2027-stat-make-break",
+     "title": "Bobby Shantz, '52 AL MVP and 3-time All-Star, dies at 101",
+     "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101",
      "source": "ESPN MLB",
-     "take": "One stat per NL club that will make or break its 2027 \u2014 the fastest honest preview of the season ahead."
-    },
-    {
-     "title": "One stat that will make or break 2027 for all 15 AL teams",
-     "url": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break",
-     "source": "ESPN MLB",
-     "take": "The AL companion: the single number that defines each club's ceiling and floor next year."
-    },
-    {
-     "title": "David Ortiz claims he was victim in loan scheme that used his name to target teenage baseball prospects",
-     "url": "https://www.cbssports.com/mlb/news/david-ortiz-predatory-loan-scheme-interest-rates-dominican-republic/",
-     "source": "CBS Sports MLB",
-     "take": "Ortiz says his name was used without his knowledge in a Dominican loan scheme offering predatory rates to teenage prospects and their families."
+     "take": "Bobby Shantz, the 1952 AL MVP and three-time All-Star, has died at 101 \u2014 one of baseball's last links to that era."
     }
    ]
   },
@@ -194,58 +200,52 @@
    "name": "National news",
    "stories": [
     {
-     "title": "US isolated as UN security council members condemn attack on Cuba",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "title": "Cuba\u2019s president vows defiance against Trump administration pressure and casts doubt on US reason for attack \u2013 live",
+     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
      "source": "Guardian US",
-     "take": "At the emergency session, allies joined rivals in denouncing the Havana strikes as a breach of international law \u2014 Washington stood alone."
+     "take": "Cuba's president vowed defiance after U.S. strikes and cast doubt on Washington's drone justification \u2014 live updates as the standoff widens."
     },
     {
-     "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+     "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "source": "NPR News",
+     "take": "Trump promised a 'free Cuba' to Latin American allies as he defended the strikes \u2014 the administration's case in its own words."
+    },
+    {
+     "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "source": "NPR News",
+     "take": "Lawmakers are questioning whether Cuba's drones posed the threat Trump cited \u2014 skepticism is now bipartisan in parts of Congress."
+    },
+    {
+     "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
      "source": "Guardian US",
-     "take": "A judge finds firms paying $100,000 a month to get Trump's market-moving posts before the public likely violates the constitution."
+     "take": "Ukraine was hit by a huge missile and drone attack even as Trump said Putin wants peace \u2014 the gap between diplomacy talk and the war on the ground."
     },
     {
      "title": "Three killed as nor\u2019easter hits US east coast while powerful storms threaten west",
      "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
      "source": "Guardian US",
-     "take": "Fallen trees killed three in Virginia and New York as the nor'easter hit \u2014 and California braces for significant flooding from the other coast's storm."
+     "take": "Three people were killed as a nor'easter hit the East Coast while powerful storms also threatened the West \u2014 a coast-to-coast weather emergency."
     },
     {
-     "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
-     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+     "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
      "source": "Guardian US",
-     "take": "Russia struck Kyiv early Wednesday, hours before a planned holiday truce and prisoner swap \u2014 day 1,771 of the war."
+     "take": "A judge found Trump probably violated the Constitution with Truth Social posts fed to Wall Street \u2014 a new legal front over market-moving posts."
     },
     {
-     "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+     "title": "As Democrats prepare to take Congress, can they rein in Trump over Cuba?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
      "source": "Guardian US",
-     "take": "The Gaza toll passes 75,000 since 2023, with about 85 killed in airstrikes and shootings since December 10 despite Israel's change of government."
+     "take": "As Democrats prepare to take Congress, the Cuba strikes become an early test of whether they can rein in Trump's use of force."
     },
     {
-     "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
-     "source": "Guardian US",
-     "take": "Holmes's lawyers say prosecutors withheld critical data from the defense \u2014 they're asking a court to void her 10-year fraud sentence."
-    },
-    {
-     "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action \u2013 report",
-     "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-     "source": "Guardian US",
-     "take": "61 brand-new accounts bet $17,000 on a US strike hours before it happened \u2014 an analytics firm flags a textbook insider-trading pattern."
-    },
-    {
-     "title": "Brush fire on Hawaii\u2019s Big Island threatens homes and forces evacuations",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-     "source": "Guardian US",
-     "take": "The fire has grown past 1,000 acres and is encroaching on dozens of homes \u2014 evacuations are under way on the Big Island."
-    },
-    {
-     "title": "China nearing completion of new military runway in disputed South China Sea",
-     "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
-     "source": "Guardian US",
-     "take": "The two-mile Antelope Reef runway, on track for 2027, would let Beijing control a strategic waterway and squeeze Vietnam, experts say."
+     "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-designating-oklahomas-1921-tulsa-race-massacre-site-a-national-monument",
+     "source": "PBS NewsHour",
+     "take": "Trump signed the bill making Oklahoma's 1921 Tulsa Race Massacre site a national monument."
     }
    ]
   },
@@ -253,52 +253,46 @@
    "name": "California news",
    "stories": [
     {
-     "title": "Caltrans urges SoCal drivers to stay off roads, warns of particularly hazardous routes",
-     "url": "https://www.latimes.com/california/story/2026-12-29/caltrans-to-southern-california-drivers-try-avoid-driving-in-rain",
+     "title": "Catastrophic rain feared as L.A. New Year's storm forecast worsens considerably",
+     "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
      "source": "LA Times California",
-     "take": "Caltrans tells LA and Ventura county drivers to stay home: heavy rain starts Wednesday morning and runs through New Year's Day afternoon."
+     "take": "Catastrophic rain is feared in L.A. as the New Year's storm forecast worsens \u2014 flooding and mudslide risk are rising fast, so plan around it."
+    },
+    {
+     "title": "Rare 'high risk' warning issued for L.A. area Friday as massive storm forecast worsens",
+     "url": "https://www.latimes.com/california/story/2026-12-29/storm-slams-northern-part-of-state-as-socal-forecast-becomes-more-dire",
+     "source": "LA Times California",
+     "take": "A rare 'high risk' warning is in effect for the L.A. area Friday as the massive storm intensifies \u2014 the most serious alert of this system so far."
     },
     {
      "title": "Rose Parade faces a 'life-threatening' storm. Officials say they will decide on plans within 24 hours",
      "url": "https://www.latimes.com/california/story/2026-12-29/la-me-rain-rose-parade",
      "source": "LA Times California",
-     "take": "Tournament of Roses officials say they're more prepared than ever \u2014 but the call on the parade comes within 24 hours as the storm bears down."
+     "take": "The Rose Parade faces a life-threatening storm, with officials set to decide within 24 hours whether the New Year's Day tradition can go ahead."
     },
     {
-     "title": "Downtown L.A. party among SoCal New Year's Eve celebrations canceled due to incoming storms",
-     "url": "https://www.latimes.com/california/story/2026-12-29/downtown-la-new-years-celebration-canceled-due-to-incoming-storms",
-     "source": "LA Times California",
-     "take": "The Gloria Molina Grand Park New Year's Eve celebration is off \u2014 the latest casualty of the incoming El Ni\u00f1o storms."
-    },
-    {
-     "title": "L.A. to provide shelter from oncoming storm at city recreation, senior centers",
-     "url": "https://www.latimes.com/california/story/2026-12-29/la-to-provide-shelter-from-storm-at-city-recreation-senior-centers",
-     "source": "LA Times California",
-     "take": "Winter shelter beds open at North Hollywood Senior Center, Stoner Recreation Center in Sawtelle and Manchester Square in South LA."
+     "title": "The new California laws that could affect your life in 2027",
+     "url": "https://calmatters.org/newsletter/new-california-laws-for-2027/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "source": "CalMatters",
+     "take": "New California laws taking effect in 2027 could affect daily life on housing, work and consumer costs \u2014 the practical rundown."
     },
     {
      "title": "A new California law restricts ICE\u2019s use of electric shock gloves. Will it hold up in court?",
      "url": "https://calmatters.org/politics/2026/12/california-ice-electric-shock-gloves-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "From January 1, federal immigration agents and local police in California can't use gloves that deliver electric jolts \u2014 a court fight is expected."
+     "take": "California's new law restricts ICE's use of electric shock gloves \u2014 whether it survives in court is the open question."
     },
     {
-     "title": "New law targets RVs on streets in Los Angeles, Alameda counties",
-     "url": "https://calmatters.org/housing/homelessness/2026/12/new-rv-law-2027/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "The law covers abandoned RVs only, its author says \u2014 activists worry it will be used to push RV-dwellers onto the street."
-    },
-    {
-     "title": "Magic Mountain to demolish X2 coaster after deaths, injury lawsuits",
-     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-29/magic-mountain-x2-roller-coaster-demolition",
+     "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
+     "url": "https://www.latimes.com/california/story/2026-12-30/snap-inc-owner-of-snapchat-to-pay-up-to-500-million-to-resolve-states-child-safety-claims",
      "source": "LA Times California",
-     "take": "Six Flags has applied to demolish X2, the Valencia coaster closed for good in September after injury lawsuits and hospitalizations."
+     "take": "Snap will pay up to $500 million to resolve states' child-safety claims over Snapchat \u2014 one of the largest social-media settlements yet."
     },
     {
-     "title": "Rocket rolls through streets of Long Beach en route to space launch",
-     "url": "https://www.latimes.com/california/story/2026-12-29/rocket-rolls-through-streets-of-long-beach-en-route-to-space-launch",
-     "source": "LA Times California",
-     "take": "Relativity Space's giant Terran R crawled through Long Beach streets to the port \u2014 space hardware as a traffic event."
+     "title": "California\u2019s most scenic highway is crumbling into the Pacific. Can it survive?",
+     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+     "source": "Guardian US",
+     "take": "California's most scenic highway is crumbling into the Pacific \u2014 engineers are racing erosion to keep the coastal route alive."
     }
    ]
   },
@@ -306,35 +300,53 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "The Linda Lindas, Annabelle Gurwitch, and other 2026 faves",
-     "url": "https://podcasts.apple.com/us/podcast/the-linda-lindas-annabelle-gurwitch-and-other-2026-faves/id807752117?i=1000810008541&uo=4",
-     "source": "Press Play with Madeleine Brand",
-     "take": "Annabelle Gurwitch \u2014 5+ years living with stage 4 lung cancer on a once-a-day targeted pill \u2014 talks about her book 'The End of My Life is Killing Me' and why she calls herself a 'cancer slacker,' not a warrior \u2022 The Linda Lindas revisit viral 'Racist, Sexist Boy' and their third album 'Gotta Get Out,' including 'Closer,' partly written with Paramore's Hayley Williams \u2022 Former LA Public Library reference librarian Glenn Creason (42 years at Central Branch) recalls the pre-Google desk: up to 100 calls a day, bar bets, and regulars Octavia Butler and Bobby Fischer"
+     "title": "Think Baseball Is Boring? The Savannah Bananas Are Here to Fix That. (Encore)",
+     "url": "https://www.nytimes.com/the-daily",
+     "source": "The Daily",
+     "take": "The answer: Banana Ball fixes boring baseball with 11 fans-first rules \u2014 fan-caught foul balls are outs, walks become sprints until every defender touches the ball, no stepping out or bunting, and trick plays are rewarded \u2022 Constant spectacle on top: dances, skits, a player on stilts, a flaming bat and backflip catches, with sellouts and a ticket wait list in the millions \u2022 The baseball is real \u2014 pitchers in the high 80s/low 90s, frequent homers, no scripted results \u2014 described as rock music to traditional baseball's classical"
     },
     {
-     "title": "Dangerous erosion at San Onofre State Beach, Extreme weather hits Southern California this week, and the Jay-Z Super Bowl halftime show seeks cast members.\u2014 Afternoon Edition",
-     "url": "https://podcasts.apple.com/us/podcast/dangerous-erosion-at-san-onofre-state-beach-extreme/id1508035189?i=1000810014307&uo=4",
+     "title": "Trump\u2019s Case For Attacking Cuba, UN Meeting On Cuba Strikes, Future Of TPS",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6095995/trumps-case-for-attacking-cuba-un-meeting-on-cuba-strikes-future-of-tps",
+     "source": "Up First",
+     "take": "Trump says Cuba was weaponizing drones, missiles and explosive submersibles and spying on the U.S. \u2022 Experts say the pictured drones look like modified commercial/hobby models with easily jammed signals and unreliable range \u2014 the White House showed only four photos and gave no counts or software details \u2022 Analysts say a boat-launch could threaten shipping near Cuba, but did not pose a pressing threat requiring strikes; the March intelligence assessment mentioned only migration for Cuba"
+    },
+    {
+     "title": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6081334/can-you-trust-youre-getting-the-same-grocery-prices-as-someone-else-encore",
+     "source": "The Indicator from Planet Money",
+     "take": "The answer: No \u2014 in the researchers' Instacart experiment, 75% of items were offered at different prices to different shoppers for the same item from the same store \u2022 Differences looked random, by assigned group, with no evidence stores targeted by demographics \u2022 After the December report, Instacart said it was ending price testing immediately"
+    },
+    {
+     "title": "The Truth About How AI Is Changing Work \u2014 With Molly Graham",
+     "url": "https://podcasts.apple.com/us/podcast/the-truth-about-how-ai-is-changing-work-with-molly-graham/id1522960417?i=1000810105483&uo=4",
+     "source": "Big Technology Podcast",
+     "take": "The answer: AI is not eliminating jobs en masse \u2014 unemployment has not risen as AI improved and recent grad unemployment was 5.2% \u2022 The real effect is quieter: firms hold headcount steady, do not backfill, and expand without adding staff while individual jobs are reshaped \u2022 Adoption is still early \u2014 only 6% of adults use AI daily for work \u2014 so there is more time to adapt than doom predictions suggest"
+    },
+    {
+     "title": "US isolated at emergency UN meeting on Cuba",
+     "url": "http://www.bbc.co.uk/programmes/p0pwlkyn",
+     "source": "Global News Podcast",
+     "take": "The U.S. was isolated at an emergency UN Security Council meeting, with many members condemning the Havana strikes as a breach of international law \u2022 Cuba called the attack a criminal act, severed diplomatic relations, and vowed to defend itself; the U.S. cited a one-way suicide drone threat \u2022 Russia expressed solidarity with Cuba, but concrete Russian security or economic help remains uncertain"
+    },
+    {
+     "title": "Massive storm arrives, LA Mayor Raman opens emergency shelters, Rose Parade considers delay\u2014 Morning Edition",
+     "url": "https://omny.fm/shows/la-report/massive-storm-arrives-la-mayor-raman-opens-emergency-shelters-rose-parade-considers-delay-morning-edition",
      "source": "The LA Report",
-     "take": "San Onofre State Beach is closed indefinitely after 29-year-old surfer Cole Gonia's spine was severed by a collapsing embankment days before Christmas; State Parks hopes to move parking to the top of the bluff \u2022 Winter storm watch from Thursday for the San Bernardino Mountains and Eastern San Gabriel: up to 2 feet of snow at high elevations, snow as low as 4,000 feet including the Grapevine, with New Year's Eve mountain roads the most dangerous \u2022 Jay-Z's Super Bowl halftime show at SoFi Stadium is hiring field cast: at least 5'9\", 9 days of rehearsals, $18.47/hour for structured movements and blocking"
+     "take": "A powerful storm brings 3 to 8 inches of rain to coasts/valleys through Friday, up to 16 inches in foothills/mountains, with flood watches and burn-scar evacuation warnings \u2022 L.A. opened three emergency shelters (North Hollywood, Sawtelle, South LA) with 142 beds, up from 54 last storm \u2022 Rose Parade officials will decide this evening on a delay; the Rose Bowl game is still scheduled"
     },
     {
-     "title": "It's been a year of power struggles",
-     "url": "https://podcasts.apple.com/us/podcast/its-been-a-year-of-power-struggles/id201853034?i=1000810031800&uo=4",
-     "source": "Marketplace",
-     "take": "Energy was weaponized across 2026 \u2014 contests over Venezuela, Cuba, Iran, Russia and Ukraine shifted to who controls access to energy and on what terms, with poor countries' food security hit hardest \u2022 Bond yields climbed worldwide on sticky-inflation fears; JPMorgan's Alex Wolff said the US attack on Cuba revived supply-chain fears, and the 10-year Treasury yield rose to 5.07% \u2022 Getting a real estate license in New York takes just 77 hours of classes and a 75-question exam, yet typical newer agents earn only ~$8,000 a year among 1.4 million Realtors \u2022 Brazil, source of 63 million coffee bags a year and facing 70 extra heat days annually since 2021, is betting on drought-tolerant Catwai SH3, which survived 45 days without water"
-    },
-    {
-     "title": "Burn scar evacuation warnings, Medi-Cal work rules, NYE celebrations canceled \u2014 Evening Edition",
-     "url": "https://podcasts.apple.com/us/podcast/burn-scar-evacuation-warnings-medi-cal-work-rules-nye/id1508035189?i=1000810043859&uo=4",
-     "source": "The LA Report",
-     "take": "Evacuation warnings are in effect for burn scar areas ahead of the storm \u2014 6 PM for the Palisades, Hearst, Sunset and Eaton fire scars, 8 AM in Sierra Madre \u2014 with rainfall at about 200% of normal raising mudslide and debris-flow risk \u2022 New federal Medi-Cal work rules start January 1 for beneficiaries ages 19\u201364, with more than 750,000 people in LA County potentially affected; a proposed hold-harmless period would give people until June 30 to comply \u2022 Gloria Molina Grand Park's New Year's Eve LA celebration is canceled \u2014 no live performances or midnight countdown \u2022 Santa Fe 3751, a 99-year-old steam locomotive, is moving from Southern California to Albuquerque, driven by rising storage costs"
+     "title": "Russia bombards Ukraine before New Year ceasefire",
+     "url": "http://www.bbc.co.uk/programmes/p0pwp4hx",
+     "source": "Global News Podcast",
+     "take": "Russia bombarded Ukraine ahead of a New Year ceasefire starting tonight through Jan. 1 \u2014 one killed outside Kyiv, 200+ miners trapped then rescued in Kryvyi Rih, blackouts in Kharkiv and Kyiv \u2022 A 700-prisoner swap via Belarus is under way over two days, and Trump said he hopes the truce builds trust toward lasting peace, though Zelensky warned of more attacks on energy infrastructure \u2022 Also: at least 25 killed in Himalayan avalanches after record snowfall, Kering shares fell after its CEO was caught calling Gucci's top customers pathological and saying they are milked 'like cows,' and the MH370 search resumed for 60 days"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-29T20:26:49.134322-08:00",
+  "fetched_at": "2026-12-30T09:02:48.294912-08:00",
   "dates": [
    "2025-12-30",
    "2025-12-31",
@@ -924,8 +936,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       363.8,
@@ -1005,7 +1016,6 @@
       362.72,
       362.68,
       362.6,
-      362.76,
       362.76
      ]
     },
@@ -1349,8 +1359,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       738.27,
@@ -1430,8 +1439,7 @@
       736.14,
       736.05,
       735.9,
-      736.25,
-      736.27
+      736.25
      ]
     },
     "dayHigh": 738.67,
@@ -1774,8 +1782,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       678.25,
@@ -1827,7 +1834,7 @@
       675.52,
       675.12,
       674.59,
-      674.48,
+      674.44,
       674.2,
       674.42,
       674.84,
@@ -1855,8 +1862,7 @@
       674.53,
       674.27,
       673.94,
-      674.66,
-      674.72
+      674.66
      ]
     },
     "dayHigh": 679.33,
@@ -2199,8 +2205,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       344.54,
@@ -2280,8 +2285,7 @@
       343.44,
       343.39,
       343.69,
-      343.41,
-      343.4
+      343.38
      ]
     },
     "dayHigh": 345.18,
@@ -2624,8 +2628,7 @@
       "12:40 PM",
       "12:45 PM",
       "12:50 PM",
-      "12:55 PM",
-      "1:00 PM"
+      "12:55 PM"
      ],
      "c": [
       142.87,
@@ -2705,8 +2708,7 @@
       139.93,
       139.76,
       139.9,
-      140.1,
-      140.11
+      140.1
      ]
     },
     "dayHigh": 143.15,

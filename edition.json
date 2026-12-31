@@ -1,57 +1,57 @@
 {
  "date": "2026-12-30",
- "updated_label": "AFTERNOON UPDATE \u00b7 2:44 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:24 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
+     "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+     "source": "NPR News",
+     "take": "A hacker got Google's powerful AI code and federal investigators are now hunting the attacker \u2014 the year's most alarming AI theft, with the code's reach still unclear."
+    },
+    {
      "title": "Meta AI chief apologizes for saying AI is superior to \u2018stupid\u2019 humans, using slur",
      "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
      "source": "Guardian US",
-     "take": "Meta's AI chief apologized after calling humans 'stupid' and using a slur at a private event \u2014 a self-inflicted PR hit at the center of Meta's AI push."
+     "take": "Meta's AI chief apologized for calling humans 'stupid' and using a slur \u2014 a self-inflicted PR wound right as Meta sells a sunny AI story in public."
     },
     {
-     "title": "Is Kalshi stacked against the little guy?",
-     "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
      "source": "TechCrunch",
-     "take": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge \u2014 the fairness question prediction markets keep dodging."
+     "take": "In private, Meta's chief AI officer painted a far darker picture than the company's public pitch \u2014 the gap is the story heading into 2027."
+    },
+    {
+     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+     "source": "Wired",
+     "take": "AI agents are opening privacy holes in entirely new ways, Wired warns \u2014 they act on your behalf, and they leak like it too."
     },
     {
      "title": "The worst hacks, breaches, and cyberattacks of 2026",
      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
      "source": "TechCrunch",
-     "take": "From the massive DOGE data breach to compromised critical infrastructure, this is the year's damage list \u2014 and a reminder of how exposed federal systems were."
+     "take": "TechCrunch's year-end tally of 2026's worst hacks and breaches is a grim reminder of how much damage one bad year can stack up."
     },
     {
-     "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-     "source": "NPR News",
-     "take": "Federal investigators are hunting the hacker who stole Google's Gemini AI code in a Christmas intrusion \u2014 the breach story is still unfolding."
-    },
-    {
-     "title": "The Trump Administration doesn't have a science policy; it has four",
-     "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+     "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
      "source": "Ars Technica",
-     "take": "Ars finds the Trump administration's science policy is really four competing approaches at once \u2014 more confused, and more consequential, than a single agenda."
+     "take": "Prediction markets spent 2026 insisting they aren't gambling \u2014 judges kept ruling that, legally, yes they are."
     },
     {
      "title": "Geothermal promises to start reshaping the grid in 2027",
      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
      "source": "TechCrunch",
-     "take": "After a breakthrough year, geothermal is positioned to start changing the grid in 2027 \u2014 not just a niche clean-energy story anymore."
+     "take": "Geothermal is the quiet energy bet to watch: TechCrunch says it starts reshaping the grid in 2027, not someday."
     },
     {
-     "title": "How to get the AI pop-ups in your Google Docs to go away",
-     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-     "source": "TechCrunch",
-     "take": "A practical one: how to turn off the 'write with Gemini' pop-ups in Google Docs if you want your documents back."
-    },
-    {
-     "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-     "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-     "source": "TechCrunch",
-     "take": "Oura Ring 5 versus RingConn Gen 3, head to head \u2014 the differences that decide which health tracker actually fits your life."
+     "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+     "url": "https://www.pbs.org/newshour/nation/snap-settles-with-dozens-of-states-as-social-media-faces-growing-pushback-from-parents-and-lawmakers",
+     "source": "PBS NewsHour",
+     "take": "Snap settled with dozens of states and will pay up to $500 million over child-safety claims \u2014 social media's pushback from parents and lawmakers just got a price tag."
     }
    ]
   },
@@ -59,52 +59,52 @@
    "name": "Marketing & creative industry",
    "stories": [
     {
-     "title": "The best designs I saw this year weren\u2019t on screens... and we can all learn something from that",
-     "url": "https://www.creativebloq.com/news/the-best-designs-i-saw-this-year-werent-on-screens-and-we-can-all-learn-something-from-that",
-     "source": "Creative Bloq",
-     "take": "The design work that stayed with this writer in 2026 had to be seen in person \u2014 a useful counterweight to another year of screen-first creative."
-    },
-    {
-     "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
-     "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
-     "source": "Adweek",
-     "take": "Albertsons Media Collective and Razorfish are merging retail media with merchandising \u2014 trade dollars are now media dollars, with data attached."
-    },
-    {
-     "title": "This brand responded brilliantly after people roasted its new logo design",
-     "url": "https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design",
-     "source": "Creative Bloq",
-     "take": "Caixa turned the roasting of its new logo into a positive message for everyone \u2014 the rare rebrand backlash that became the campaign."
-    },
-    {
-     "title": "Kering CEO apologizes for saying Gucci's biggest spenders were milked 'like cows'",
-     "url": "https://www.pbs.org/newshour/arts/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows",
-     "source": "PBS NewsHour",
-     "take": "Kering's CEO apologized after saying Gucci's top customers were 'milked like cows' \u2014 a luxury brand crisis in a single quote."
-    },
-    {
      "title": "OpenAI and Google\u2019s AI visibility tools cloud GEO cottage industry\u2019s future",
      "url": "https://digiday.com/media-buying/openai-and-googles-ai-visibility-tools-cloud-geo-cottage-industrys-future/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "OpenAI and Google's own AI visibility tools cloud the future of the GEO cottage industry that grew up around zero-click search \u2014 can the intermediaries stay necessary?"
+     "take": "OpenAI and Google's own AI visibility tools are clouding the future of the GEO cottage industry that sprang up to game AI answers."
     },
     {
      "title": "In 2027, the creator economy will redraw lines around AI",
      "url": "https://digiday.com/media/in-2027-the-creator-economy-will-redraw-lines-around-ai/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "In 2027 the creator economy redraws its AI lines \u2014 moving away from generating the work and toward running the operation around it."
+     "take": "Digiday's 2027 call: the creator economy redraws its lines around AI \u2014 who discloses, who doesn't, and who gets paid."
     },
     {
-     "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
-     "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
-     "source": "Creative Bloq",
-     "take": "AI briefs, disappearing junior jobs, and artists crossing into 3D \u2014 2026 was a strange, restructuring year to be a digital artist."
+     "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
+     "url": "https://www.adweek.com/brand-marketing/retail-media-meets-merchandising-how-albertsons-media-collective-and-razorfish-are-driving-sales/",
+     "source": "Adweek",
+     "take": "Albertsons Media Collective and Razorfish are merging retail media with merchandising to drive actual sales, not just impressions."
+    },
+    {
+     "title": "The Biggest Moments in Creator Marketing in 2026, Month by Month",
+     "url": "https://www.adweek.com/social-marketing/biggest-moments-creator-marketing-2026-month-by-month/",
+     "source": "Adweek",
+     "take": "Adweek's month-by-month replay of creator marketing in 2026 \u2014 the deals, flops and formats that defined the year."
+    },
+    {
+     "title": "6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More",
+     "url": "https://www.adweek.com/convergent-tv/trends-changed-tv-2026-consolidation-sports-netflix/",
+     "source": "Adweek",
+     "take": "Consolidation, sports rights and Netflix's struggles top the six trends that changed TV in 2026."
     },
     {
      "title": "The best print advert of 2026 saw Ikea subvert its own design formula",
      "url": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
      "source": "Creative Bloq",
-     "take": "The best print ad of 2026 was Ikea subverting its own design formula \u2014 it tricked you into looking a second longer."
+     "take": "The year's best print ad was Ikea subverting its own design formula \u2014 proof print still lands when the idea is sharp."
+    },
+    {
+     "title": "This brand responded brilliantly after people roasted its new logo design",
+     "url": "https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design",
+     "source": "Creative Bloq",
+     "take": "Roasted for its new logo, this brand answered brilliantly instead of retreating \u2014 a small masterclass in taking the joke and winning it."
+    },
+    {
+     "title": "The best designs I saw this year weren\u2019t on screens... and we can all learn something from that",
+     "url": "https://www.creativebloq.com/news/the-best-designs-i-saw-this-year-werent-on-screens-and-we-can-all-learn-something-from-that",
+     "source": "Creative Bloq",
+     "take": "The best designs of the year weren't on screens at all \u2014 Creative Bloq's case for learning from the physical world again."
     }
    ]
   },
@@ -112,52 +112,46 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
-     "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green",
-     "source": "ESPN NBA",
-     "take": "The blockbuster is real: Anthony Davis to the Warriors, Draymond Green to the Wizards in a four-player trade that reshapes both franchises."
-    },
-    {
      "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
      "source": "CBS Sports NBA",
-     "take": "What comes next for both teams after the Davis-Green blockbuster \u2014 the trade is the start of the roster questions, not the end."
+     "take": "The blockbuster is done \u2014 Anthony Davis to the Warriors, Draymond Green to Washington \u2014 and now both teams have to live with what comes next."
     },
     {
-     "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
-     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/",
+     "title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
+     "url": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/",
      "source": "CBS Sports NBA",
-     "take": "Did the Warriors owe Curry this swing? Golden State finally made its big move \u2014 the case for going all-in while his window is open."
+     "take": "Draymond may not stick in Washington: a trade or buyout aren't his only options, and his next move is already the league's favorite rumor."
     },
     {
      "title": "Doncic returns in style with NBA-leading 11th 40-point game as Lakers roll",
      "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
      "source": "ESPN NBA",
-     "take": "Doncic returned with his NBA-leading 11th 40-point game as the Lakers rolled past the Rockets \u2014 no rust, just volume."
+     "take": "Luka Don\u010di\u0107 returned with his NBA-leading 11th 40-point game as the Lakers rolled past Houston \u2014 no rust, just a statement."
     },
     {
      "title": "Flagg injures arm, then uses it to cap 39-point triple-double in Mavs' win",
      "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
      "source": "ESPN NBA",
-     "take": "Flagg hurt his arm, then used it to finish a 39-point triple-double in the Mavs' win \u2014 the rookie keeps topping himself."
-    },
-    {
-     "title": "Lillard returns with 24 points in 26 minutes as Blazers beat Nets",
-     "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-     "source": "ESPN NBA",
-     "take": "Lillard returned with 24 points in 26 minutes as Portland beat Brooklyn \u2014 a careful, effective comeback night."
+     "take": "Cooper Flagg hurt his arm, then used it to cap a 39-point triple-double in Dallas's win \u2014 the rookie keeps topping himself."
     },
     {
      "title": "NBA Power Rankings: Where all 30 teams stand entering 2027",
      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
      "source": "ESPN NBA",
-     "take": "Where all 30 teams stand entering 2027 \u2014 the power rankings reset for the new year."
+     "take": "ESPN's power rankings heading into 2027 set the league's pecking order \u2014 the contenders have separated from the pack."
     },
     {
-     "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
-     "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
-     "source": "CBS Sports NBA",
-     "take": "Acuff Jr. stays No. 1 in the rookie rankings, and Mikel Brown Jr. enters the list for the first time."
+     "title": "Rockets' Durant, VanVleet to sit out Wednesday vs. Warriors",
+     "url": "https://www.espn.com/nba/story/_/id/50923142/rockets-durant-vanvleet-sit-wednesday-vs-warriors",
+     "source": "ESPN NBA",
+     "take": "Houston sat Kevin Durant and Fred VanVleet against the Warriors on Wednesday, thinning a marquee matchup before tip-off."
+    },
+    {
+     "title": "Points rankings: Where Anthony Davis lands after the trade",
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/49960162/fantasy-basketball-points-league-rankings-2026-27-nba-season",
+     "source": "ESPN NBA",
+     "take": "Fantasy fallout from the Davis trade: where AD, Sarr and Dybantsa land in the updated points rankings."
     }
    ]
   },
@@ -165,46 +159,46 @@
    "name": "MLB",
    "stories": [
     {
-     "title": "Ranking nine players who would have been free agents this offseason: Jes\u00fas Luzardo, Garrett Crochet and more",
-     "url": "https://www.cbssports.com/mlb/news/mlb-free-agency-extensions-luzardo-crochet-kirk/",
-     "source": "CBS Sports MLB",
-     "take": "Ranking the nine players who would have been free agents this winter \u2014 Luzardo, Crochet and more \u2014 and who left money on the table with extensions."
-    },
-    {
      "title": "Manfred, in letter to Congress, says MLB has lost money for seven years",
      "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
      "source": "ESPN MLB",
-     "take": "Manfred told Congress MLB has lost money for seven straight years while defending the push for a salary cap \u2014 expect the union to contest every word."
+     "take": "Rob Manfred told Congress MLB has lost money for seven straight years \u2014 a striking claim to make in writing, mid-lockout fight."
     },
     {
      "title": "Sources: MLB, union stick to details as lockout talks end for 2026",
      "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
      "source": "ESPN MLB",
-     "take": "The league and union held their final lockout talks of the year with no movement toward a deal \u2014 2026 ends where the standoff started."
+     "take": "MLB and the union stuck to the details as lockout talks wrapped for 2026 \u2014 no breakthrough, and the clock keeps running."
     },
     {
      "title": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
      "source": "ESPN MLB",
-     "take": "MLB will no longer allow Pride Night uniforms or hats, citing 'needless, counterproductive controversy' \u2014 a policy shift the Dodgers and Giants had led on."
+     "take": "MLB ended Pride Night uniforms, citing 'needless, counterproductive controversy' \u2014 a retreat that will draw its own controversy."
     },
     {
-     "title": "Sources: Angels significantly pare down candidate list for head of baseball ops",
-     "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
-     "source": "ESPN MLB",
-     "take": "The Angels' new ownership has pared down its list for head of baseball operations \u2014 the front-office search is narrowing."
+     "title": "Ranking nine players who would have been free agents this offseason: Jes\u00fas Luzardo, Garrett Crochet and more",
+     "url": "https://www.cbssports.com/mlb/news/mlb-free-agency-extensions-luzardo-crochet-kirk/",
+     "source": "CBS Sports MLB",
+     "take": "Nine stars who would have headlined free agency \u2014 Jes\u00fas Luzardo and Garrett Crochet among them \u2014 ranked, after extensions took them off the market."
     },
     {
      "title": "Bobby Shantz, '52 AL MVP and 3-time All-Star, dies at 101",
      "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101",
      "source": "ESPN MLB",
-     "take": "Bobby Shantz, the 1952 AL MVP and the last living Philadelphia Athletic, has died at 101."
+     "take": "Bobby Shantz, the 1952 AL MVP and three-time All-Star, died at 101 \u2014 one of the last links to postwar baseball gone."
     },
     {
      "title": "Our favorite baseball games of 2026: From WBC thrillers to MLB playoff drama",
      "url": "https://www.espn.com/mlb/story/_/id/50910813/favorite-baseball-games-playoffs-wbc",
      "source": "ESPN MLB",
-     "take": "From WBC thrillers to playoff drama, ESPN's favorite baseball games of 2026 \u2014 the moments that will stick for decades."
+     "take": "ESPN's favorite games of 2026, from WBC thrillers to playoff drama \u2014 a good year-end rewind for baseball fans."
+    },
+    {
+     "title": "\ud83d\udc8d From LSU to 'I do': Paul Skenes, Olivia Dunne announce engagement",
+     "url": "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement",
+     "source": "ESPN MLB",
+     "take": "Paul Skenes and Olivia Dunne announced their engagement \u2014 LSU's power couple makes it official."
     }
    ]
   },
@@ -212,52 +206,52 @@
    "name": "National news",
    "stories": [
     {
-     "title": "Cuba\u2019s foreign minister criticizes Trump\u2019s \u2018Shield of Americas\u2019 meeting as \u2018buying complicity\u2019",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "source": "Guardian US",
-     "take": "Cuba's foreign minister called Trump's 'Shield of Americas' meeting an attempt at 'buying complicity' \u2014 Havana is pushing back in public as pressure builds."
+     "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+     "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+     "source": "PBS NewsHour",
+     "take": "Trump formally notified Congress that the Cuba strikes were 'limited, measured, planned' \u2014 even as global criticism of the attack keeps growing and he doubles down."
     },
     {
-     "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+     "title": "Trump reportedly mulling new attacks on Iran",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+     "source": "Guardian US",
+     "take": "Trump is reportedly weighing new attacks on Iran \u2014 a second front under consideration while the Cuba fallout is still unfolding."
+    },
+    {
+     "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
      "source": "Guardian US",
-     "take": "Ukraine was hit by a huge missile and drone attack even as Trump said Putin wants peace \u2014 the gap between the statements and the strikes keeps widening."
+     "take": "Ukraine was hit by a huge missile and drone barrage shortly before a holiday ceasefire was set to start \u2014 timing that says plenty."
+    },
+    {
+     "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+     "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+     "source": "Guardian US",
+     "take": "Fed minutes show officials eyeing further rate hikes over stubborn inflation \u2014 the easing cycle may not be coming as soon as markets hoped."
+    },
+    {
+     "title": "\u2018A day of reckoning\u2019: landmark report condemns failures to investigate abuse at Epstein\u2019s New Mexico ranch",
+     "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+     "source": "Guardian US",
+     "take": "A landmark report calls it a 'day of reckoning': officials failed to investigate abuse at Epstein's New Mexico ranch despite staff seeing young women there."
     },
     {
      "title": "Trump designates site of Tulsa race massacre as a national monument",
      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
      "source": "Guardian US",
-     "take": "Trump designated the site of the 1921 Tulsa race massacre a national monument \u2014 formal recognition for one of America's worst racist attacks."
+     "take": "Trump designated the site of the Tulsa race massacre a national monument \u2014 a notable preservation move for one of America's darkest chapters."
     },
     {
-     "title": "Pope Leo urges US and Cuba to open \u2018sincere dialogue\u2019 after Havana strike",
-     "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
-     "source": "Guardian US",
-     "take": "Pope Leo urged the US and Cuba to open 'sincere dialogue' after the Havana strike \u2014 the Vatican joins the calls for talks over escalation."
-    },
-    {
-     "title": "Cuba detains and harasses dissenters after U.S. strike, rights groups say, fueling fear of a crackdown",
-     "url": "https://www.pbs.org/newshour/world/cuba-seeks-to-intimidate-dissenters-in-wake-of-u-s-strike-fueling-fear-of-a-wider-crackdown",
+     "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+     "url": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas",
      "source": "PBS NewsHour",
-     "take": "Rights groups say Cuba is detaining and harassing dissenters after the US strike, fueling fear of a wider crackdown."
+     "take": "Democrats promising to get tough on data centers face their big test in booming Texas, where the building spree isn't slowing."
     },
     {
-     "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
-     "url": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
+     "title": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
+     "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
      "source": "PBS NewsHour",
-     "take": "Democrats vow to investigate Trump \u2014 PBS lays out what Congress actually can and can't do with that power."
-    },
-    {
-     "title": "Global temperatures rise again as record-breaking El Ni\u00f1o wreaks havoc",
-     "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-     "source": "Guardian US",
-     "take": "Global temperatures rose again as a record-breaking El Ni\u00f1o wreaks havoc \u2014 the climate backdrop to this week's storms on both coasts."
-    },
-    {
-     "title": "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
-     "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
-     "source": "PBS NewsHour",
-     "take": "The UN enters 2027 with a caretaker chief and deeply divided major powers \u2014 uncharted waters for the institution."
+     "take": "Greece's social media ban for children under 15 takes effect New Year's Day \u2014 the latest country to draw a hard age line online."
     }
    ]
   },
@@ -265,46 +259,46 @@
    "name": "California news",
    "stories": [
     {
-     "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
-     "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
-     "source": "Guardian US",
-     "take": "A huge storm slammed California, flooding towns and prompting Yosemite to close \u2014 and Southern California is next in line."
+     "title": "For first time ever, the Rose Parade has been postponed due to weather",
+     "url": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
+     "source": "LA Times California",
+     "take": "For the first time ever, the Rose Parade has been postponed \u2014 a potentially life-threatening storm forced the call as L.A. fire survivors brace for evacuations again."
     },
     {
-     "title": "Catastrophic rain feared as L.A. New Year's storm forecast worsens considerably",
-     "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
+     "title": "Heavy rain and wind batters Bay Area as flooding brings widespread disruption",
+     "url": "https://www.latimes.com/science/story/2026-12-30/heavy-rain-wind-batters-bay-area-as-flooding-brings-widespread-disruption",
      "source": "LA Times California",
-     "take": "The Weather Service now calls the Wednesday-through-Friday SoCal storm 'extreme and rare,' with thunderstorms likely from New Year's Eve into New Year's Day."
+     "take": "Heavy rain and wind battered the Bay Area, with flooding bringing widespread disruption as the same storm system pushes south."
     },
     {
-     "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
-     "url": "https://www.latimes.com/california/story/2026-12-30/snap-inc-owner-of-snapchat-to-pay-up-to-500-million-to-resolve-states-child-safety-claims",
+     "title": "2 women are killed as 3 family members are hit by alleged DUI driver after Christmas gathering",
+     "url": "https://www.latimes.com/california/story/2026-12-30/driver-charged-with-hit-and-run-felonies-in-two-deaths",
      "source": "LA Times California",
-     "take": "Santa Monica-based Snap will pay up to $500 million and add teen safety features to settle child safety claims from nearly 40 states."
+     "take": "Two women were killed and a third family member hit by an alleged DUI driver after a Christmas gathering \u2014 the driver faces hit-and-run felonies."
+    },
+    {
+     "title": "Justice Department sues to block more California laws aimed at reining in federal agents",
+     "url": "https://www.latimes.com/california/story/2026-12-30/justice-department-sues-to-block-more-california-laws-aimed-at-reining-in-federal-agents",
+     "source": "LA Times California",
+     "take": "The Justice Department sued to block more California laws aimed at reining in federal agents \u2014 the state-federal fight escalates again."
     },
     {
      "title": "The new California laws that could affect your life in 2027",
      "url": "https://calmatters.org/newsletter/new-california-laws-for-2027/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "New California laws taking effect Friday touch what you eat, how you can be buried, and what your social media apps look like \u2014 the full rundown."
+     "take": "CalMatters' rundown of the new California laws taking effect in 2027 that could actually affect your life \u2014 worth a skim before January 1."
     },
     {
-     "title": "Becerra wants the rich to \u2018pay their fair share.\u2019 Will the Legislature do it?",
-     "url": "https://calmatters.org/politics/2026/12/tax-the-rich-becerra-california-legislature/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "Incoming Gov. Becerra campaigned on taxing the rich \u2014 but he'll need a Legislature that so far has no concrete plan to go along."
-    },
-    {
-     "title": "California toddlers in aid program get 90 cents a day for produce. White House says that\u2019s too much",
-     "url": "https://calmatters.org/commentary/2026/12/california-toddlers-wic-produce-cuts/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "source": "CalMatters",
-     "take": "California toddlers in WIC get 90 cents a day for produce \u2014 the White House says that's too much, and Congress may cut it."
-    },
-    {
-     "title": "L.A.'s film permit agency comes under scrutiny as location shoots continue to decline",
-     "url": "https://www.latimes.com/california/story/2026-12-30/l-a-s-film-permit-agency-comes-under-fire-as-location-shoots-decline",
+     "title": "Driver taken to hospital after her car collides with Metro train in Palms",
+     "url": "https://www.latimes.com/california/story/2026-12-30/driver-hospitalized-tesla-metro-train-collision-in-palms",
      "source": "LA Times California",
-     "take": "FilmLA is under scrutiny as location shoots keep declining \u2014 a council push to renegotiate its contract and shift the city's approach to production."
+     "take": "A driver was hospitalized after her car collided with a Metro train in Palms \u2014 a rough afternoon on the Westside."
+    },
+    {
+     "title": "Suddenly smashed with a metal pipe: Unprovoked WeHo, Santa Monica assaults linked to one suspect",
+     "url": "https://www.latimes.com/california/story/2026-12-30/west-hollywood-pipe-attack-suspect-confirmed-in-santa-monica-attacks",
+     "source": "LA Times California",
+     "take": "Unprovoked metal-pipe assaults in West Hollywood and Santa Monica have been linked to one suspect \u2014 police are asking for help finding him."
     }
    ]
   },
@@ -312,41 +306,35 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "A 2027 AI Strategy Playbook for Your Team",
-     "url": "https://podcasts.apple.com/us/podcast/the-ai-daily-brief-artificial-intelligence-news/id1680633614?uo=4",
-     "source": "The AI Daily Brief",
-     "take": "The playbook: (1) Audit 2026 on one page \u2014 place the company on the maturity map (Establish \u2192 Accelerate \u2192 Value) and decide stop/start/continue; (2) Set ambitious but attainable goals tied to business outcomes, measure outcomes not usage, and fund it \u2014 at least ~50% more token budget than 2026 and ~5\u201310% of headcount building/enabling AI; (3) Build in-house only for competitive advantage, buy when a vendor moves faster, and give builders a governed path to production; (4) Fund agent infrastructure and a verified knowledge foundation, redesign processes instead of bolting AI onto old org boxes, and design human-in-the-loop autonomy per process; (5) Build resilience \u2014 Plan B/C/D and multi-vendor options for critical work \u2014 and bring people along through managers and champions \u2022 2027 is framed as the 'year of value': hype is giving way to hard ROI questions from CFOs after 2026's costs rose \u2022 The diagnosis: individuals and small teams see gains, but company-level impact lags because saved time refills with other work and output grows faster than people can check it"
+     "title": "New year will bring higher minimum wage (in some states)",
+     "url": "https://podcasts.apple.com/us/podcast/new-year-will-bring-higher-minimum-wage-in-some-states/id201853034?i=1000810200218&uo=4",
+     "source": "Marketplace",
+     "take": "16 states raise minimum wages Friday and Michigan becomes the 18th state at $15+ \u2014 more than double the federal $7.25, unchanged since 2009, with advocates now pushing $25 indexed to inflation \u2022 The Santa Claus rally is fizzling (markets down a third straight day) and Fed minutes showed unanimous support for the December rate hike, with more increases likely \u2022 Build America, Buy America rules are stalling HUD housing because locks, HVAC and solar fasteners aren't fully U.S.-made \u2022 Pantone's 2027 Color of the Year is Aqua Splash, a watery blue-green"
     },
     {
-     "title": "Our second 2028 Republican presidential candidate draft",
-     "url": "https://podcasts.apple.com/us/podcast/our-second-2028-republican-presidential-candidate-draft/id1057255460?i=1000810006220&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "The draft order: 1. J.D. Vance (picked by Ashley Lopez), 2. Marco Rubio (Deepa Shivaram), 3. Ron DeSantis (Miles Parks), 4. Sarah Huckabee Sanders (Parks), 5. Josh Hawley (Shivaram), 6. Ted Cruz (Lopez); dark horses: Glenn Youngkin, Marjorie Taylor Greene and Donald Trump Jr. \u2022 Bottom line: Vance is the obvious frontrunner as Trump's loyal vice president, but any Republican tied to a deeply unpopular president has a hard road \u2014 and it's too soon to say whether Rubio has moved ahead of Vance \u2022 The hosts call the GOP bench 'dire' after Trump sucked up all the air for 10 years, and say serious Republicans may sit out a possible 'burned year'"
+     "title": "Three of Press Play's favorite comedians in 2026",
+     "url": "https://podcasts.apple.com/us/podcast/three-of-press-plays-favorite-comedians-in-2026/id807752117?i=1000810172125&uo=4",
+     "source": "Press Play with Madeleine Brand",
+     "take": "The three favorites: Shang Wang (Netflix special 'Purple'), Chloe Radcliffe (Comedy Central's 'Eyes Down Here') and Graham K (YouTube's 'Pete and Me') \u2022 Wang builds meticulous jokes from mundane moments \u2014 a stuck kitchen drawer, a toothbrush's color \u2014 and argues for kind, present comedy over cruel comedy \u2022 Radcliffe opens with the birthmark on her face she can't hide, and how self-image shapes how others see us \u2022 Graham K's special is about his autistic brother Pete \u2014 no resentment, and his son will always have Pete as a buddy"
     },
     {
-     "title": "Investors Hunt for Clues About 2027\u2019s Rate Hikes",
-     "url": "https://www.wsj.com/podcasts/whats-news",
-     "source": "WSJ What's News",
-     "take": "Investors are parsing the Fed's December minutes for when 2027 rate hikes start and how many come; the consensus stays hawkish, though Fundstrat's Tom Lee predicts a dovish turn if oil falls and tariff effects wane \u2022 Snap will pay up to $500 million to settle dozens of states' claims that Snapchat's addictive features endangered minors, with teen time caps and autoplay limits expected to take effect February 1 \u2022 SpaceX applied to launch 'Lunar Link' \u2014 more than 600 satellites for Earth\u2013moon communications \u2022 The physical-AI race: China's edge is its supply chain and short R&D-to-manufacturing loop, with Chinese industrial spending as high as $5 trillion from 2019\u20132024, while the US bans most advanced robot imports on security grounds"
+     "title": "New laws regulating political influencers, New Year's Eve cancellations, and What's the timeline for the LAX people mover \u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/new-laws-regulating-political-influencers-new-years/id1508035189?i=1000810178718&uo=4",
+     "source": "The LA Report",
+     "take": "LAX people mover timeline: no opening date \u2014 it's 99.7% done, but the testing deadline slipped to February 6, then it needs 30 straight largely issue-free days plus ~6 weeks of volunteer rides and state permitting; it missed the World Cup and will miss the Super Bowl \u2022 A new state law makes it a misdemeanor (up to a year in jail, $1,000 fine) for paid political influencers to skip paid-post disclaimers, starting January 1 \u2022 Marina del Rey and Grand Park canceled their New Year's Eve events ahead of the storm"
     },
     {
-     "title": "Gucci Owner\u2019s CEO Says Sorry for Calling Customers \u2018Crazies\u2019",
-     "url": "https://podcasts.apple.com/us/podcast/gucci-owners-ceo-says-sorry-for-calling-customers-crazies/id326301337?i=1000810150455&uo=4",
-     "source": "Bloomberg Intelligence",
-     "take": "Kering's CEO apologized on LinkedIn after leaked town-hall audio had him calling Gucci's top clients 'crazies' who were 'milked like cows'; Gucci is about half the group's profit and its Q3 sales tumbled on weak China demand, so the remarks land mid-turnaround \u2022 Defense analyst Wayne Sanders on the US strike on Cuba: Iranian help with Cuban drones was documented in a July State Department report, and the limited strike read as a shot across the bow \u2014 more advanced drones were likely not at the site hit \u2022 Cuba's UN ambassador categorically denied Trump's claim of talks, called the attack illegal, and said 123 countries condemned it \u2022 Jackson Hole's CEO says skiers are booking later this year and labor is the resort's biggest cost"
-    },
-    {
-     "title": "The airplane seat conundrum",
-     "url": "https://podcasts.apple.com/us/podcast/the-airplane-seat-conundrum/id1346207297?i=1000810164579&uo=4",
-     "source": "Today, Explained",
-     "take": "The conundrum is whether reclining is acceptable: a rights-based view ('I paid for a seat with a button') clashes with a norms-based view (ask first) \u2014 New Yorker writer Joshua Rothman argues airlines effectively sold the same space twice, so there is no rule, only passenger judgment \u2022 The research: seat width matters more than legroom \u2014 one inch of width is worth about four inches of legroom in self-reported comfort \u2014 and opinion has flipped, with about 77% now saying reclining is wrong versus roughly 50-50 two decades ago \u2022 Rothman's takeaway is humility: don't rush to judge the person in front of you, who may have reasons you can't see"
+     "title": "Rose Parade postponed, New elect education commissioner, Snapchat settlement \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/rose-parade-postponed-new-elect-education-commissioner/id1508035189?i=1000810213235&uo=4",
+     "source": "The LA Report",
+     "take": "The Rose Parade is postponed for the first time ever; organizers hope for Saturday with an update tomorrow at noon, while the Rose Bowl game stays at 5 p.m. Friday \u2022 Former LAUSD deputy superintendent Carla Estrada was named California's first Education Commissioner, pending Senate confirmation \u2022 Snapchat's parent settles child safety claims for about $350 million to nearly 40 states, with default teen time limits added \u2022 L.A. reversed course on the Woodland Hills golf course \u2014 no longer mountain lion habitat, clearing nearly 400 homes"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-30T14:43:51.873113-08:00",
+  "fetched_at": "2026-12-30T20:25:35.797897-08:00",
   "dates": [
    "2025-12-31",
    "2026-01-02",
@@ -1021,7 +1009,7 @@
       359.52
      ]
     },
-    "dayHigh": 363.23,
+    "dayHigh": 363.34,
     "dayLow": 358.2,
     "hi52": 385.12,
     "lo52": 310.4

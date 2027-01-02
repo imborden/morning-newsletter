@@ -1,57 +1,45 @@
 {
  "date": "2027-01-01",
- "updated_label": "AFTERNOON UPDATE \u00b7 1:03 PM PT",
+ "updated_label": "EVENING UPDATE \u00b7 8:18 PM PT",
  "sections": [
   {
    "name": "Tech & AI",
    "stories": [
     {
+     "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "source": "Ars Technica",
+     "take": "Physical AI had a huge year, but Ars sees warning signs of a slowdown \u2014 the robot boom may be running ahead of what the hardware can deliver."
+    },
+    {
      "title": "SPACs are back, and robot makers are lining up to use them",
      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
      "source": "TechCrunch",
-     "take": "Robot makers are lining up SPAC deals \u2014 the blank-check boom is back, this time with hardware attached."
+     "take": "Robot makers are lining up SPAC deals to go public \u2014 the blank-check boom is back, this time with hardware attached."
     },
     {
      "title": "Inside the lobbying war over the US AI laws",
      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
      "source": "Guardian US",
-     "take": "The fight over America's AI laws is now a full lobbying war, with states and Washington pulling in opposite directions."
-    },
-    {
-     "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
-     "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
-     "source": "PBS NewsHour",
-     "take": "Beijing's draft AI law calls for strict controls on 'extreme risks' \u2014 China is writing hard rules while the US debates them."
+     "take": "The fight over America's AI rules is now a full lobbying war, with states and Washington pulling in opposite directions."
     },
     {
      "title": "\u2018We demand accountability\u2019: how a wave of lawsuits took on AI chatbots\u2019 harms in 2026",
      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
      "source": "Guardian US",
-     "take": "A wave of lawsuits over AI chatbot harms in 2026 is forcing the accountability question the industry has dodged."
+     "take": "A wave of 2026 lawsuits over AI chatbot harms is forcing the accountability question the industry has dodged."
+    },
+    {
+     "title": "The government squeezes in one more startup stake before 2027",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "source": "TechCrunch",
+     "take": "Washington squeezed in one more startup stake before 2027 \u2014 the government's venture portfolio keeps growing."
     },
     {
      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
      "source": "Ars Technica",
      "take": "Ars profiles the NSA's 'Queens of Code' \u2014 the hidden figures behind the agency's top-secret computing history."
-    },
-    {
-     "title": "The 17 Best EVs Coming in 2027",
-     "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
-     "source": "Wired",
-     "take": "Wired's rundown of the 17 best EVs coming in 2027 is the clearest map yet of where the electric market is headed."
-    },
-    {
-     "title": "How to speak AI: \u2018meat proxy\u2019, \u2018agentic\u2019 and 38 more terms for surviving our new reality",
-     "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
-     "source": "Guardian US",
-     "take": "The Guardian's glossary of 40 AI terms \u2014 from 'meat proxy' to 'agentic' \u2014 is a useful cheat sheet for surviving the new vocabulary."
-    },
-    {
-     "title": "How to regain control of your feed if you\u2019re sticking with social media",
-     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-     "source": "TechCrunch",
-     "take": "TechCrunch's practical guide to regaining control of your feed if you're staying on social media in 2027."
     }
    ]
   },
@@ -62,43 +50,31 @@
      "title": "From agent ads to human loyalty: Publishers make their 2027 bold calls",
      "url": "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Publishers' 2027 calls: agent-made ads on one side, human loyalty as the scarce asset on the other."
+     "take": "Publishers' bold calls for 2027 run from agent ads to human loyalty \u2014 everyone expects AI agents to reshape how audiences are reached."
     },
     {
      "title": "Why indie agencies are handing over their operation to AI agents",
      "url": "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
      "source": "Digiday",
-     "take": "Indie agencies are handing operations \u2014 not just creative tasks \u2014 to AI agents to stay lean against the holdcos."
+     "take": "Indie agencies are handing their operations over to AI agents \u2014 the back office is the first thing to go agentic."
     },
     {
      "title": "3 ways GTA 6\u2019s shadow will shape game design in 2027, according to indie devs",
      "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
      "source": "Creative Bloq",
-     "take": "Indie devs say GTA 6's shadow will shape game design in 2027 \u2014 scale, secrecy and launch timing all bend around it."
+     "take": "Indie devs say GTA 6's shadow will shape game design all through 2027, whether studios like it or not."
     },
     {
      "title": "14 animated movies you'll want to watch in 2027",
      "url": "https://www.creativebloq.com/features/14-animated-movies-youll-want-to-watch-in-2027",
      "source": "Creative Bloq",
-     "take": "Creative Bloq's 14 animated movies to watch in 2027 \u2014 a useful watchlist for where animation is heading this year."
+     "take": "Fourteen animated movies worth your time in 2027 \u2014 a strong year on paper for animation."
     },
     {
      "title": "Don't get FOMO: 3 essential design events to add to your 2027 calendar",
      "url": "https://www.creativebloq.com/features/dont-get-fomo-3-essential-design-events-to-add-to-your-2027-calendar",
      "source": "Creative Bloq",
-     "take": "Three essential design events for 2027 calendars \u2014 the conferences worth the travel, picked early."
-    },
-    {
-     "title": "Planet Fitness enlists \u2018SNL\u2019 talent for New Year\u2019s ads highlighting humor",
-     "url": "https://www.marketingdive.com/news/planet-fitness-enlists-snl-talent-for-new-years-ads-highlighting-humor/886677/",
-     "source": "Marketing Dive",
-     "take": "Planet Fitness leans on SNL talent and humor for New Year's \u2014 the January gym wars are won on jokes, not equipment."
-    },
-    {
-     "title": "2026 was the year AI plagiarism became a real problem in art and design",
-     "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
-     "source": "Creative Bloq",
-     "take": "AI plagiarism moved from artist complaint to documented design-industry problem in 2026 \u2014 clients and platforms still lack a fix."
+     "take": "Three design events to get on the 2027 calendar now, before the FOMO sets in."
     }
    ]
   },
@@ -106,52 +82,46 @@
    "name": "NBA",
    "stories": [
     {
-     "title": "The Warriors just went all-in for another title: Why they traded for AD",
-     "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-     "source": "ESPN NBA",
-     "take": "Golden State went all-in: the Warriors traded for Anthony Davis to chase one more title with Curry."
+     "title": "Warriors GM Mike Dunleavy goes scorched earth on Kristaps Porzi\u0146\u0123is: 'He left us high and dry'",
+     "url": "https://www.cbssports.com/nba/news/warriors-mike-dunleavy-kristaps-porzingis/",
+     "source": "CBS Sports NBA",
+     "take": "Warriors GM Mike Dunleavy went scorched earth on Porzi\u0146\u0123is \u2014 'He left us high and dry' \u2014 as the fallout from the Davis trade keeps spreading."
     },
     {
-     "title": "Warriors-Wizards trade grades: Why one team gets the edge ... barely",
-     "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+     "title": "LeBron opens new year by breaking own record for oldest triple-double",
+     "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
      "source": "ESPN NBA",
-     "take": "Warriors-Wizards trade grades give one side the edge \u2014 barely \u2014 in the Davis deal's fallout."
+     "take": "LeBron opened the new year by breaking his own record for the oldest triple-double \u2014 the longevity bar moves again."
+    },
+    {
+     "title": "Steph 'still a little numb' after Warriors' trade of Draymond",
+     "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
+     "source": "ESPN NBA",
+     "take": "Steph says he's 'still a little numb' after the Warriors traded Draymond \u2014 the end of an era is sinking in slowly."
+    },
+    {
+     "title": "New Warrior Davis hoping to pull off 'something special' with Golden State",
+     "url": "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors",
+     "source": "ESPN NBA",
+     "take": "Anthony Davis says he wants to pull off 'something special' with Golden State \u2014 the new Warrior is talking big."
     },
     {
      "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
      "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
      "source": "ESPN NBA",
-     "take": "Porzingis will forgo nearly $20M in a buyout, while Draymond Green's future with the Wizards stays in limbo."
+     "take": "Porzi\u0146\u0123is will forgo nearly $20M in a buyout, while Draymond Green sits in limbo with the Wizards."
     },
     {
-     "title": "Warriors plan to retire Green's No. 23; Curry calls Draymond 'immortal forever'",
-     "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
+     "title": "Lingering arm injury keeps Flagg out of Mavericks-Rockets matchup",
+     "url": "https://www.espn.com/nba/story/_/id/50941790/mavericks-rule-cooper-flagg-arm-rockets",
      "source": "ESPN NBA",
-     "take": "The Warriors plan to retire Green's No. 23 \u2014 Curry called Draymond 'immortal forever.'"
+     "take": "A lingering arm injury keeps Cooper Flagg out of the Mavericks-Rockets matchup."
     },
     {
-     "title": "Sources: Kushner, Iger sign Lakers purchase agreement for full $12.5 billion",
-     "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+     "title": "Nuggets' Dunn suspended one game after flagrant on Wolves' Gobert",
+     "url": "https://www.espn.com/nba/story/_/id/50942409/nuggets-kris-dunn-suspended-1-game-nba",
      "source": "ESPN NBA",
-     "take": "Kushner and Iger have signed the Lakers purchase agreement at the full $12.5 billion valuation."
-    },
-    {
-     "title": "\ud83d\udcc8 Power Rankings: Where all 30 teams stand entering 2027",
-     "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
-     "source": "ESPN NBA",
-     "take": "ESPN's Power Rankings reset all 30 teams entering 2027 \u2014 the standings to argue with at the halfway turn."
-    },
-    {
-     "title": "NBA bold predictions for 2027: A busy trade deadline, Cooper Flagg's liftoff, a surprising champ and more",
-     "url": "https://www.cbssports.com/nba/news/nba-bold-predictions-2027/",
-     "source": "CBS Sports NBA",
-     "take": "CBS's 2027 NBA bold predictions: a busy trade deadline, Cooper Flagg's liftoff and a surprising champion."
-    },
-    {
-     "title": "Seven big questions that will shape the NBA season in 2027",
-     "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
-     "source": "ESPN NBA",
-     "take": "Seven big questions will shape the NBA season in 2027, from contenders' health to the trade market."
+     "take": "The Nuggets' Kris Dunn draws a one-game suspension for his flagrant on Rudy Gobert."
     }
    ]
   },
@@ -162,13 +132,13 @@
      "title": "Bold predictions for MLB in 2027: A shortened season (but not that short), an Aaron Judge surprise and more",
      "url": "https://www.cbssports.com/mlb/news/mlb-bold-predictions-2027/",
      "source": "CBS Sports MLB",
-     "take": "CBS's 2027 MLB bold predictions include a shortened season \u2014 but not that short \u2014 and an Aaron Judge surprise."
+     "take": "CBS's bold 2027 calls: a shortened season (but not that short) and an Aaron Judge surprise."
     },
     {
      "title": "MLB lockout updates: Latest on where CBA negotiations stand",
      "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand",
      "source": "ESPN MLB",
-     "take": "ESPN's lockout update tracks where CBA negotiations stand \u2014 the season's biggest story is still off the field."
+     "take": "The lockout watch continues \u2014 ESPN's latest on where the CBA negotiations actually stand."
     }
    ]
   },
@@ -176,58 +146,58 @@
    "name": "National news",
    "stories": [
     {
-     "title": "Five people rushed to hospital after truck explodes on Manhattan street",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+     "title": "Middle East crisis live: Iran\u2019s supreme leader Mojtaba Khamenei reportedly targeted; US deploys \u2018mother of all bombs\u2019 in attacks",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
      "source": "Guardian US",
-     "take": "Five people were rushed to hospital after a truck exploded on a Manhattan street \u2014 a chaotic New Year's Day scene in New York."
+     "take": "The Guardian's live coverage: Iran's supreme leader Mojtaba Khamenei was reportedly targeted, and the US dropped its most powerful non-nuclear bomb \u2014 the 'mother of all bombs' \u2014 on an island in the Strait of Hormuz."
     },
     {
-     "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
-     "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+     "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+     "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
      "source": "PBS NewsHour",
-     "take": "Trump signed a bill to tackle the repair backlog at national parks and forests \u2014 a rare bipartisan-style lands measure."
+     "take": "The US and Israel launched heavy strikes on Iran, with Trump calling its Revolutionary Guard a 'cancer' that 'must be eradicated.'"
     },
     {
-     "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-     "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+     "source": "NPR News",
+     "take": "Cuba is showing its strike damage while US intelligence stops short of calling the threat imminent \u2014 the two stories don't quite line up."
+    },
+    {
+     "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+     "source": "Guardian US",
+     "take": "A JetBlue plane slid partially off a Florida runway after a nose gear failure \u2014 no word yet of serious injuries."
+    },
+    {
+     "title": "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
+     "url": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says",
      "source": "PBS NewsHour",
-     "take": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba and Iran."
+     "take": "A propane tank on a truck's makeshift stove is blamed for the Manhattan explosion that injured eight."
+    },
+    {
+     "title": "\u2018Making a Murderer\u2019 subject Brendan Dassey\u2019s life sentence commuted by Wisconsin governor",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+     "source": "Guardian US",
+     "take": "Wisconsin's governor commuted 'Making a Murderer' subject Brendan Dassey's life sentence."
     },
     {
      "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
      "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
      "source": "Guardian US",
-     "take": "Chief Justice John Roberts used his end-of-year message to warn of the dangers of threats against judges."
+     "take": "Chief Justice John Roberts used his end-of-year message to warn about threats against judges."
     },
     {
-     "title": "Virginia governor declares state of emergency to tackle cyber threats",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+     "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year\u2019s truce ends",
+     "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends",
      "source": "Guardian US",
-     "take": "Virginia's governor declared a state of emergency to tackle cyber threats \u2014 states are now front-line cyber responders."
-    },
-    {
-     "title": "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
-     "url": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey",
-     "source": "PBS NewsHour",
-     "take": "Wisconsin's governor shortened the prison sentence of 'Making a Murderer' subject Brendan Dassey."
-    },
-    {
-     "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-     "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
-     "source": "Guardian US",
-     "take": "Ukraine says Russia violated the New Year ceasefire, killing six people \u2014 the truce did not hold into 2027."
+     "take": "Kyiv and Moscow are accusing each other of multiple ceasefire violations as the New Year's truce ends."
     },
     {
      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
      "source": "Guardian US",
-     "take": "Israeli strikes in Gaza killed at least 20 Palestinians \u2014 the new year opened with the war still grinding on."
-    },
-    {
-     "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
-     "source": "PBS NewsHour",
-     "take": "Trump boosted tariffs on autos from Canada to 35% \u2014 the latest protectionist move reignites the trade fight with Ottawa."
+     "take": "Israeli strikes in Gaza killed at least 20 Palestinians, per the Guardian."
     }
    ]
   },
@@ -235,52 +205,52 @@
    "name": "California news",
    "stories": [
     {
-     "title": "California starts new year drenched by powerful winter storm",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-     "source": "Guardian US",
-     "take": "California started the new year drenched by a powerful winter storm \u2014 rain, flooding and mountain snow statewide."
+     "title": "Flooding, rescues, mud as Southern California bears brunt of storm",
+     "url": "https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal",
+     "source": "LA Times California",
+     "take": "Flooding, rescues and mud across Southern California as the storm bears down \u2014 the LA Times' rolling picture of a rough New Year's Day."
     },
     {
      "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
      "source": "Guardian US",
-     "take": "The Rose Bowl was postponed for the first time as flooding and a tornado threat battered Southern California."
+     "take": "The Rose Bowl was postponed for the first time in its history as flooding and a tornado threat battered Southern California; Texas\u2013Wake Forest now kicks off Saturday at 1 p.m."
     },
     {
-     "title": "The nightmare after the storm: Water damage, mold, insurance. Here are the basics",
-     "url": "https://www.latimes.com/california/story/2027-01-01/nightmare-after-storm-water-damage-mold-insurance-heres-basics",
+     "title": "Sinkhole opens up in Studio City; residents and pets rescued in Topanga amid strong storm",
+     "url": "https://www.latimes.com/california/story/2026-12-31/sinkhole-studio-city-el-nino-storm",
      "source": "LA Times California",
-     "take": "The LA Times' practical guide to what comes after the storm: water damage, mold and insurance claims."
+     "take": "A sinkhole opened in Studio City and residents and pets were rescued in Topanga as the storm kept coming."
+    },
+    {
+     "title": "California supreme court blocks Newsom\u2019s mass commutations for death row inmates",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+     "source": "Guardian US",
+     "take": "California's Supreme Court blocked Newsom's mass commutations for death row inmates \u2014 he wanted all 548 sentences reduced; he says he'll still commute 167."
+    },
+    {
+     "title": "Newsom opts California into federal school choice program dividing Democrats",
+     "url": "https://www.pbs.org/newshour/nation/newsom-opts-california-into-federal-school-choice-program-dividing-democrats",
+     "source": "PBS NewsHour",
+     "take": "Newsom opted California into Trump's federal school choice program, dividing Democrats."
+    },
+    {
+     "title": "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
+     "url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies",
+     "source": "LA Times California",
+     "take": "Stewart Brand, the 'Whole Earth Catalog' futurist who inspired a generation of technologists, has died."
+    },
+    {
+     "title": "Los Lobos co-founder Louie P\u00e9rez dies at 73 after a stroke",
+     "url": "https://www.pbs.org/newshour/arts/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+     "source": "PBS NewsHour",
+     "take": "Los Lobos co-founder Louie P\u00e9rez, the East LA band's primary lyricist, has died at 73 after a stroke."
     },
     {
      "title": "Here\u2019s what Californians should expect in 2027",
      "url": "https://calmatters.org/politics/2027/01/ca-2027-outlook/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "source": "CalMatters",
-     "take": "CalMatters' 2027 outlook: what Californians should expect on politics, costs and policy this year."
-    },
-    {
-     "title": "Amid lax federal oversight, California sued a slate of big companies in 2026",
-     "url": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026",
-     "source": "LA Times California",
-     "take": "Amid lax federal oversight, California sued a slate of big companies in 2026 \u2014 the state is filling the enforcement gap."
-    },
-    {
-     "title": "California Supreme Court rejects Newsom's request to commute hundreds of death sentences",
-     "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling",
-     "source": "LA Times California",
-     "take": "The California Supreme Court rejected Newsom's request to commute hundreds of death sentences."
-    },
-    {
-     "title": "How the Democratic Socialists of America built a political powerhouse in Los Angeles",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/los-angeles-democratic-socialists-of-america",
-     "source": "Guardian US",
-     "take": "How the Democratic Socialists of America built a political powerhouse in Los Angeles \u2014 a movement now shaping city politics."
-    },
-    {
-     "title": "Appreciation: Louie P\u00e9rez of Los Lobos sang and wrote in the key of L.A.",
-     "url": "https://www.latimes.com/entertainment-arts/music/story/2027-01-01/louie-perez-los-lobos-appreciation",
-     "source": "LA Times California",
-     "take": "An appreciation of Louie P\u00e9rez of Los Lobos, who sang and wrote in the key of L.A. \u2014 a defining voice of the city is gone."
+     "take": "CalMatters' rundown of what Californians should actually expect in 2027."
     }
    ]
   },
@@ -288,17 +258,29 @@
    "name": "\ud83c\udf99\ufe0f Podcasts",
    "stories": [
     {
-     "title": "The Politics Podcast Game Show",
-     "url": "https://podcasts.apple.com/us/podcast/the-politics-podcast-game-show/id1057255460?i=1000810015111&uo=4",
-     "source": "NPR Politics Podcast",
-     "take": "Elena Moore beat Barbara Sprunt 13\u201312 to win the first-ever game show, taking bragging rights as the prize \u2022 Round 1 went 6\u20132 to Elena on U.S. history basics \u2014 Supremacy Clause, Madison, the Federalist Papers, the Hatch Act, Jamestown and Seneca Falls \u2022 Round 2 tightened it to 9\u20138 on presidential trivia, from Macaroni the pony and William Henry Harrison to Mary Todd Lincoln's s\u00e9ances and Gerald Ford turning down the Lions and Packers \u2022 The double-points TV bonus round covered Tina Fey's Palin, Selina Meyer, Big Block of Cheese Day and Fitzgerald Grant; neither got Tom Kirkman's HUD job in Designated Survivor"
+     "title": "Will 2027 see an oil demand rebound?",
+     "url": "https://podcasts.apple.com/us/podcast/marketplace/id201853034?uo=4",
+     "source": "Marketplace",
+     "take": "The answer: a partial rebound only \u2014 EIA expects demand back in 2027, Skip York sees ~2M barrels/day of recovery, Enverus sees just 0.5\u20131M, and 2026's ~2.5M barrel/day contraction won't be fully recovered, so demand could end 2027 below end-2025 levels \u2022 The economy grew ~2.25\u20132.5% in 2026 despite the Iran war, Fed hikes and stalled labor-force growth; Greg Ip says its cruising speed is now over 2% \u2022 The 2027 risk is inflation \u2014 new tariffs, possible renewed Iran attacks, and a Fed signaling at least one more hike \u2022 Honey: Americans eat ~2 lbs a year, double a decade ago, while US production has nearly halved"
+    },
+    {
+     "title": "Rose Bowl game postponed, LA Mayor Nithya Raman cautions residents on ongoing storm, 2027 Food predictions\u2014 Afternoon Edition",
+     "url": "https://podcasts.apple.com/us/podcast/rose-bowl-game-postponed-la-mayor-nithya-raman-cautions/id1508035189?i=1000810472674&uo=4",
+     "source": "The LA Report",
+     "take": "Rose Bowl postponed to Saturday, 1 p.m. kickoff for Texas vs. Wake Forest, with fans told to stay away from the stadium today \u2022 Storm still delivering up to an inch of rain an hour; Mayor Raman warns residents to stay alert even in lulls, with tornado and flash flood alerts live \u2022 Food writer Gav Chabron's 2027 predictions spotlight abalone going mainstream (tamales, aguachiles, omakase) and a frozen yogurt comeback"
+    },
+    {
+     "title": "Effects of today's downpour, CA Supreme Court rejects Newsom death row plan, Louie Perez of Los Lobos dies \u2014 Evening Edition",
+     "url": "https://podcasts.apple.com/us/podcast/effects-of-todays-downpour-ca-supreme-court-rejects/id1508035189?i=1000810495951&uo=4",
+     "source": "The LA Report",
+     "take": "Storm knocked out power to ~18,000 LA households; fallen trees hit Beverly Crest and Bel Air, and LADWP warns everyone to stay clear of downed lines \u2022 California Supreme Court rejected Newsom's plan to commute all 548 death row sentences; he'll still commute 167 \u2022 Los Lobos co-founder and lyricist Louie P\u00e9rez has died at 73 \u2022 Avila Pier lost ~30 feet and 20\u201330 pilings; Rose Parade route tips for Saturday inside"
     }
    ]
   }
  ],
  "markets": {
   "source": "Yahoo Finance",
-  "fetched_at": "2027-01-01T13:03:47.780967-08:00",
+  "fetched_at": "2027-01-01T20:19:20.641078-08:00",
   "dates": [
    "2026-01-02",
    "2026-01-05",
@@ -934,7 +916,7 @@
       354.26,
       354.23,
       354.98,
-      354.69,
+      354.68,
       354.6,
       354.56,
       354.51,
@@ -1338,7 +1320,7 @@
       722.71,
       722.41,
       722.09,
-      722.07,
+      722.05,
       721.8,
       721.01,
       721.43,
@@ -2626,7 +2608,7 @@
       134.81,
       134.66,
       134.45,
-      134.69,
+      134.68,
       134.58,
       134.29,
       134.24,
@@ -2669,7 +2651,7 @@
       134.46,
       134.37,
       134.56,
-      134.84,
+      134.78,
       134.85
      ]
     },
